@@ -24,7 +24,22 @@
     <tei:body>
       <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/qabbalat_shabbat">
         <tei:head xml:lang="he">קבלת שבת</tei:head>
+        <j:conditional xml:id="leaf_1">
+          <j:none>
+            <tei:fs type="opensiddur:holiday-aggregate">
+              <tei:f name="yom-tov">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+            <tei:fs type="opensiddur:holiday-aggregate">
+              <tei:f name="chol-hamoed">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:none>
+        </j:conditional>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/qabbalat_shabbat/yedid_nefesh"/>
+        <j:endConditional target="#leaf_1"/>
         <j:conditional xml:id="leaf_2">
           <j:none>
             <tei:fs type="opensiddur:holiday-aggregate">
