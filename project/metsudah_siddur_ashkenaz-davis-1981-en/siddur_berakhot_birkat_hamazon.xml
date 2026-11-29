@@ -284,25 +284,11 @@
           <tei:note type="instruction" xml:lang="en">
             <tei:hi rend="italic">When eating at your parents’ table, say:</tei:hi>
           </tei:note>
-          <j:all>
-            <tei:fs type="opensiddur:meal-context">
-              <tei:f name="guest">
-                <tei:binary value="true"/>
-              </tei:f>
-            </tei:fs>
-            <j:any>
-              <tei:fs type="opensiddur:meal-context">
-                <tei:f name="father-is-host">
-                  <tei:binary value="true"/>
-                </tei:f>
-              </tei:fs>
-              <tei:fs type="opensiddur:meal-context">
-                <tei:f name="mother-is-host">
-                  <tei:binary value="true"/>
-                </tei:f>
-              </tei:fs>
-            </j:any>
-          </j:all>
+          <tei:fs type="opensiddur:meal-context">
+            <tei:f name="guest">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
         </j:conditional>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yevarekh"/>
         <j:endConditional target="#when_9"/>
@@ -454,6 +440,11 @@
             <j:none>
               <tei:fs type="opensiddur:holiday-aggregate">
                 <tei:f name="yom-tov">
+                  <tei:binary value="true"/>
+                </tei:f>
+              </tei:fs>
+              <tei:fs type="opensiddur:holiday-aggregate">
+                <tei:f name="shabbat">
                   <tei:binary value="true"/>
                 </tei:f>
               </tei:fs>

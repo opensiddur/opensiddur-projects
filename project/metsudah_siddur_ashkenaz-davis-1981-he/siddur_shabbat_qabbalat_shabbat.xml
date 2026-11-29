@@ -25,11 +25,86 @@
       <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/qabbalat_shabbat">
         <tei:head xml:lang="he">קבלת שבת</tei:head>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/qabbalat_shabbat/yedid_nefesh"/>
+        <j:conditional xml:id="leaf_2">
+          <j:none>
+            <tei:fs type="opensiddur:holiday-aggregate">
+              <tei:f name="yom-tov">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+            <tei:fs type="opensiddur:holiday-aggregate">
+              <tei:f name="chol-hamoed">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:none>
+        </j:conditional>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/qabbalat_shabbat/psalm_95"/>
+        <j:endConditional target="#leaf_2"/>
+        <j:conditional xml:id="leaf_3">
+          <j:none>
+            <tei:fs type="opensiddur:holiday-aggregate">
+              <tei:f name="yom-tov">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+            <tei:fs type="opensiddur:holiday-aggregate">
+              <tei:f name="chol-hamoed">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:none>
+        </j:conditional>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/qabbalat_shabbat/psalm_96"/>
+        <j:endConditional target="#leaf_3"/>
+        <j:conditional xml:id="leaf_4">
+          <j:none>
+            <tei:fs type="opensiddur:holiday-aggregate">
+              <tei:f name="yom-tov">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+            <tei:fs type="opensiddur:holiday-aggregate">
+              <tei:f name="chol-hamoed">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:none>
+        </j:conditional>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/qabbalat_shabbat/psalm_97"/>
+        <j:endConditional target="#leaf_4"/>
+        <j:conditional xml:id="leaf_5">
+          <j:none>
+            <tei:fs type="opensiddur:holiday-aggregate">
+              <tei:f name="yom-tov">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+            <tei:fs type="opensiddur:holiday-aggregate">
+              <tei:f name="chol-hamoed">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:none>
+        </j:conditional>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/qabbalat_shabbat/psalm_98"/>
+        <j:endConditional target="#leaf_5"/>
+        <j:conditional xml:id="leaf_6">
+          <j:none>
+            <tei:fs type="opensiddur:holiday-aggregate">
+              <tei:f name="yom-tov">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+            <tei:fs type="opensiddur:holiday-aggregate">
+              <tei:f name="chol-hamoed">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:none>
+        </j:conditional>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/qabbalat_shabbat/psalm_99"/>
+        <j:endConditional target="#leaf_6"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/qabbalat_shabbat/psalm_29"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/qabbalat_shabbat/anna_bekhoach"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/qabbalat_shabbat/lekha_dodi"/>
