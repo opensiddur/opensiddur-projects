@@ -13,7 +13,7 @@
         </tei:respStmt>
       </tei:titleStmt>
       <tei:editionStmt>
-        <tei:edition>Opening front matter. Per-scan acceptance and review evidence are recorded in sources/marmorstein_yom_kippur_eve/batches/.</tei:edition>
+        <tei:edition>Documentary transcription. Per-scan acceptance and review evidence are recorded in sources/marmorstein_yom_kippur_eve/batches/.</tei:edition>
       </tei:editionStmt>
       <tei:publicationStmt>
         <tei:distributor>
@@ -110,7 +110,10 @@
       <j:endConditional target="#eve_front_s4"/>
     </tei:front>
     <tei:body>
-      <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve"/>
+      <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve">
+        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/kapparot@prayerbook_for_the_eve_of_atonement-heidenheim-1965-he"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hattarat_nedarim@prayerbook_for_the_eve_of_atonement-heidenheim-1965-he"/>
+      </tei:div>
     </tei:body>
   </tei:text>
 </tei:TEI>
