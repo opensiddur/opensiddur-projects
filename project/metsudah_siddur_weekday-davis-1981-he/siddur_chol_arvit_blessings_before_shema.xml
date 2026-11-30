@@ -25,7 +25,15 @@
       <tei:div corresp="urn:x-opensiddur:text:siddur:chol/arvit/blessings_before_shema">
         <tei:head xml:lang="he">ברכות לפני שמע</tei:head>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:vehu_rachum"/>
+        <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:barekhu/call/chol_shacharit_keriat_hatorah">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barekhu/call"/>
+        <j:endDeclare target="#variants_1"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barekhu/response"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:maariv_aravim"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ahavat_olam_arvit"/>

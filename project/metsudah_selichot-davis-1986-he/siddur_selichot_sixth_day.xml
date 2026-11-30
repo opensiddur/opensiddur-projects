@@ -24,9 +24,53 @@
     <tei:body>
       <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/sixth_day">
         <tei:head xml:lang="he">ליום שישי</tei:head>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ashrei"/>
-        <tei:note type="instruction" xml:lang="he">הש"ץ אומר חצי קדיש:</tei:note>
         <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:ashrei/selichot_second_day">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:ashrei/selichot_third_day">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:ashrei/selichot_fourth_day">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:ashrei/selichot_fifth_day">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:ashrei/selichot_sixth_day">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:ashrei/selichot_seventh_day">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:ashrei/selichot_erev_rosh_hashanah">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:ashrei/selichot_tzom_gedaliah">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:ashrei/selichot_penitential_second_day">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:ashrei/selichot_penitential_third_day">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:ashrei/selichot_penitential_fourth_day">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:ashrei/selichot_penitential_fifth_day">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:ashrei/selichot_erev_yom_kippur">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ashrei"/>
+        <j:endDeclare target="#variants_1"/>
+        <tei:note type="instruction" xml:lang="he">הש"ץ אומר חצי קדיש:</tei:note>
+        <j:declare xml:id="variants_2">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:kaddish/chatzi/selichot_tzom_gedaliah">
               <tei:binary value="false"/>
@@ -49,7 +93,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/chatzi"/>
-        <j:endDeclare target="#variants_1"/>
+        <j:endDeclare target="#variants_2"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:lekha_adonai_hatzedaqah"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shomea_tefillah"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tzedeq_umishpat_mekhon"/>
@@ -60,24 +104,6 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qiddemu_einay_ashmurot"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:adonai_boqer_tishma_qoli/repeat"/>
         <tei:note type="instruction" xml:lang="he">קהל ואח"כ חזן:</tei:note>
-        <j:declare xml:id="variants_2">
-          <tei:fs type="opensiddur:variant">
-            <tei:f name="urn:x-opensiddur:condition:prayer:selach_na/selichot_erev_rosh_hashanah">
-              <tei:binary value="false"/>
-            </tei:f>
-          </tei:fs>
-        </j:declare>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:selach_na"/>
-        <j:endDeclare target="#variants_2"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hatteh_elohai_oznekha"/>
-        <tei:note type="instruction" xml:lang="he">יז. על פי א"ב. חתום אליה בר שמעיה חזק:</tei:note>
-        <j:transclude type="external" target="urn:x-opensiddur:text:poem:eqra_beshimkha_lehachaziq_bekha"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:el_melekh_yoshev"/>
-        <tei:note type="instruction" xml:lang="he">קהל וחזן:</tei:note>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:vayaavor"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:adonai_elohei_tzevaot"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:selichot/rachamekha_rabbim/al_tavo"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:adonai_boqer_tishma_qoli/repeat"/>
         <j:declare xml:id="variants_3">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:selach_na/selichot_erev_rosh_hashanah">
@@ -87,7 +113,73 @@
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:selach_na"/>
         <j:endDeclare target="#variants_3"/>
+        <j:declare xml:id="variants_4">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:hatteh_elohai_oznekha/selichot_first_day_1166">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hatteh_elohai_oznekha"/>
+        <j:endDeclare target="#variants_4"/>
+        <tei:note type="instruction" xml:lang="he">יז. על פי א"ב. חתום אליה בר שמעיה חזק:</tei:note>
+        <j:transclude type="external" target="urn:x-opensiddur:text:poem:eqra_beshimkha_lehachaziq_bekha"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:el_melekh_yoshev"/>
+        <tei:note type="instruction" xml:lang="he">קהל וחזן:</tei:note>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:vayaavor"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:adonai_elohei_tzevaot"/>
+        <j:declare xml:id="variants_5">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:selichot/rachamekha_rabbim/al_tavo/selichot_third_day">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:selichot/rachamekha_rabbim/al_tavo/selichot_sixth_day">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:selichot/rachamekha_rabbim/al_tavo/selichot_seventh_day">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:selichot/rachamekha_rabbim/al_tavo/selichot_erev_rosh_hashanah_584">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:selichot/rachamekha_rabbim/al_tavo/selichot_erev_rosh_hashanah_812">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:selichot/rachamekha_rabbim/al_tavo/selichot_erev_rosh_hashanah_991">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:selichot/rachamekha_rabbim/al_tavo/selichot_erev_rosh_hashanah_2149">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:selichot/rachamekha_rabbim/al_tavo/selichot_erev_rosh_hashanah_3342">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:selichot/rachamekha_rabbim/al_tavo/selichot_erev_yom_kippur">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:selichot/rachamekha_rabbim/al_tavo"/>
+        <j:endDeclare target="#variants_5"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:adonai_boqer_tishma_qoli/repeat"/>
+        <j:declare xml:id="variants_6">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:selach_na/selichot_erev_rosh_hashanah">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:selach_na"/>
+        <j:endDeclare target="#variants_6"/>
+        <j:declare xml:id="variants_7">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:hatteh_elohai_oznekha/selichot_first_day_1166">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hatteh_elohai_oznekha"/>
+        <j:endDeclare target="#variants_7"/>
         <tei:note type="instruction" xml:lang="he">יח. על פי א"ב. חתום בנימין.</tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:ayyeh_qinatekha_ugevurotekha"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:el_melekh_yoshev"/>
@@ -105,7 +197,7 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:el_melekh_yoshev"/>
         <tei:note type="instruction" xml:lang="he">קהל וחזן:</tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:vayaavor"/>
-        <j:declare xml:id="variants_4">
+        <j:declare xml:id="variants_8">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:al_tizkar_lanu/selichot_tzom_gedaliah">
               <tei:binary value="false"/>
@@ -113,11 +205,19 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_tizkar_lanu"/>
-        <j:endDeclare target="#variants_4"/>
+        <j:endDeclare target="#variants_8"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:zekhor_rachamekha"/>
+        <j:declare xml:id="variants_9">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:al_na_tashet/selichot_erev_rosh_hashanah">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_na_tashet"/>
+        <j:endDeclare target="#variants_9"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:zekhor_lanu_berit_avot"/>
-        <j:declare xml:id="variants_5">
+        <j:declare xml:id="variants_10">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:zekhor_lanu_berit_rishonim/selichot_erev_rosh_hashanah">
               <tei:binary value="false"/>
@@ -125,11 +225,19 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:zekhor_lanu_berit_rishonim"/>
-        <j:endDeclare target="#variants_5"/>
+        <j:endDeclare target="#variants_10"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aseh_immanu_kemah"/>
         <tei:note type="instruction" xml:lang="he">ש"ץ מתחיל בקול רם והצבור עונין אחריו פסוק אחר פסוק עד "ככלות כחנו אל תעזבנו"</tei:note>
         <tei:note type="instruction" xml:lang="he">פותחין הארון:</tei:note>
+        <j:declare xml:id="variants_11">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:shema_qolenu/selichot_erev_yom_kippur">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema_qolenu"/>
+        <j:endDeclare target="#variants_11"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amareinu_haazinah"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:viduy/introduction"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:ashamnu_mikol_am"/>
@@ -137,7 +245,7 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:leeineinu_ashuqu_amalenu"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ashamnu"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hirshanu_ufashanu_lakhen"/>
-        <j:declare xml:id="variants_6">
+        <j:declare xml:id="variants_12">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:meshiach_tzidqekha/selichot_second_day">
               <tei:binary value="false"/>
@@ -181,7 +289,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:meshiach_tzidqekha"/>
-        <j:endDeclare target="#variants_6"/>
+        <j:endDeclare target="#variants_12"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ezra_hasofer_amar"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:el_rachum_shimkha/extended"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:anenu"/>
@@ -199,7 +307,7 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:avinu_malkenu/chonnenu"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:vaanachnu_lo_neda"/>
         <tei:note type="instruction" xml:lang="he">הש"ץ אומר קדיש שלם עם תתקבל</tei:note>
-        <j:declare xml:id="variants_7">
+        <j:declare xml:id="variants_13">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:kaddish/chatzi/selichot_tzom_gedaliah">
               <tei:binary value="false"/>
@@ -222,7 +330,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/shalem"/>
-        <j:endDeclare target="#variants_7"/>
+        <j:endDeclare target="#variants_13"/>
       </tei:div>
     </tei:body>
   </tei:text>

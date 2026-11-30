@@ -58,8 +58,30 @@
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/23"/>
         <j:endDeclare target="#variants_2"/>
+        <j:declare xml:id="variants_3">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:kaddish/chatzi/kaddish_derabbanan">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:kaddish/chatzi/shabbat_minchah_uva_letziyyon">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/chatzi"/>
+        <j:endDeclare target="#variants_3"/>
+        <j:declare xml:id="variants_4">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:barekhu/call/shabbat_shacharit_torah_berikh_shemeh">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:barekhu/call/shabbat_minchah_berikh_shemeh">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barekhu/call"/>
+        <j:endDeclare target="#variants_4"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barekhu/response"/>
       </tei:div>
     </tei:body>

@@ -25,7 +25,15 @@
       <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/arvit/adon_olam">
         <tei:head xml:lang="en">Adon Olam</tei:head>
         <tei:note type="instruction" xml:lang="en">This hymn has been attributed to R' Shlomo ibn Gabirol who lived in Spain during the eleventh century. While praising God's omnipotence and providence, it clarifies the meaning of the name Adonoy so that before proceeding to pray, each worshiper understands the significance of the God he is addressing.</tei:note>
+        <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:poem:adon_olam/shabbat_arvit_adon_olam">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:adon_olam"/>
+        <j:endDeclare target="#variants_1"/>
       </tei:div>
     </tei:body>
   </tei:text>

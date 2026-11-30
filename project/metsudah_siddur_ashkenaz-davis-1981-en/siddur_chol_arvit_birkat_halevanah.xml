@@ -46,7 +46,15 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:anusah_leezrah/psalm_150/quotes/psalms_150"/>
         <j:endDeclare target="#variants_1"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tana_devei_rabbi"/>
+        <j:declare xml:id="variants_2">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:sefirat_haomer/psalm_67/chol_arvit_birkat_halevanah">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sefirat_haomer/psalm_67"/>
+        <j:endDeclare target="#variants_2"/>
         <tei:note type="instruction" xml:lang="en">
           <tei:hi rend="italic">עלינו is said, see p. 000.</tei:hi>
         </tei:note>

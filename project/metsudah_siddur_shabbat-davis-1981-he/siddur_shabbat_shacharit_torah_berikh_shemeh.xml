@@ -31,9 +31,20 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hakol"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:av_harachamim/hu_yerachem/text"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:vayaazor/text"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barekhu/call"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barekhu/response"/>
         <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:barekhu/call/shabbat_shacharit_torah_berikh_shemeh">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:barekhu/call/shabbat_minchah_berikh_shemeh">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barekhu/call"/>
+        <j:endDeclare target="#variants_1"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barekhu/response"/>
+        <j:declare xml:id="variants_2">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:birkhot_hatorah/asher_bachar/regalim_kiddush">
               <tei:binary value="false"/>
@@ -41,7 +52,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/asher_bachar"/>
-        <j:endDeclare target="#variants_1"/>
+        <j:endDeclare target="#variants_2"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/asher_natan"/>
       </tei:div>
     </tei:body>

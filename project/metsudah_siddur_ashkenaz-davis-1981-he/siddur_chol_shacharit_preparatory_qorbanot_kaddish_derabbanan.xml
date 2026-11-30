@@ -25,7 +25,18 @@
       <tei:div corresp="urn:x-opensiddur:text:siddur:chol/shacharit/preparatory/qorbanot/kaddish_derabbanan">
         <tei:head xml:lang="he">קדיש דרבנן</tei:head>
         <tei:note type="instruction" xml:lang="he">מה שאנו אומרין הקדיש בלשון תרגום, יש אומרים מפני המלאכים שלא יתקנאו בנו שאנו משבחים שבח נאה כזה ואם יבינו המלאכים זה יקטרגו עלינו, על כן אומרים אותו בלשון שלא יבינו, שאינן מכירין ארמית. ויש מפרשים הטעם לפי שהיו רגילין לומר אותו אחר הדרשה והיו שם עמי הארץ שאינן מכירין אלא ארמית שהוא לשונם לכן נהגו לאומרו בלשון שהכל מבינין בו (ע"פ טור או"ח נו)</tei:note>
+        <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:kaddish/chatzi/kaddish_derabbanan">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:kaddish/chatzi/kaddish_yatom">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/derabbanan"/>
+        <j:endDeclare target="#variants_1"/>
       </tei:div>
     </tei:body>
   </tei:text>

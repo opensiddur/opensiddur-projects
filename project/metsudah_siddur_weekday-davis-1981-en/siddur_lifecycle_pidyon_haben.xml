@@ -40,7 +40,15 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:zeh_tachat_zeh"/>
         <tei:note type="instruction" xml:lang="en">The Kohein hands the child to the father.</tei:note>
         <tei:note type="instruction" xml:lang="en">The Kohein then takes a cup of wine and says:</tei:note>
+        <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:borei_peri_hagafen/text/lifecycle_nissuin_28">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:borei_peri_hagafen/text"/>
+        <j:endDeclare target="#variants_1"/>
       </tei:div>
     </tei:body>
   </tei:text>

@@ -27,10 +27,37 @@
         <tei:note type="instruction" xml:lang="en">The following Psalms are recited from the Shabbos after Sukkos to the Shabbos before Pesach</tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/104"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/120"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/121"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/122"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/123"/>
         <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:bible:psalms/121/shabbat_minchah_psalms">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:bible:psalms/121/berakhot_birkat_halevanah">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/121"/>
+        <j:endDeclare target="#variants_1"/>
+        <j:declare xml:id="variants_2">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:bible:psalms/122/shabbat_minchah_psalms">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/122"/>
+        <j:endDeclare target="#variants_2"/>
+        <j:declare xml:id="variants_3">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:bible:psalms/123/shabbat_minchah_psalms">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/123"/>
+        <j:endDeclare target="#variants_3"/>
+        <j:declare xml:id="variants_4">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:bible:psalms/124/shabbat_minchah_psalms">
               <tei:binary value="true"/>
@@ -38,11 +65,19 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/124"/>
-        <j:endDeclare target="#variants_1"/>
+        <j:endDeclare target="#variants_4"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/125"/>
+        <j:declare xml:id="variants_5">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:birkat_hamazon/shir_hamaalot/shabbat_minchah_psalms">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/shir_hamaalot"/>
+        <j:endDeclare target="#variants_5"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/127"/>
-        <j:declare xml:id="variants_2">
+        <j:declare xml:id="variants_6">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:bible:psalms/128/chol_keriat_shema_al_hamittah">
               <tei:binary value="false"/>
@@ -50,10 +85,18 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/128"/>
-        <j:endDeclare target="#variants_2"/>
+        <j:endDeclare target="#variants_6"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/129"/>
         <tei:label xml:lang="en">Psalm 130</tei:label>
+        <j:declare xml:id="variants_7">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:bible:psalms/130/shabbat_minchah_psalms">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/130"/>
+        <j:endDeclare target="#variants_7"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/131"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/132"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/133"/>

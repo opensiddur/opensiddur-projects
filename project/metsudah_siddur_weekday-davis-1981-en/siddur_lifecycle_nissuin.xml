@@ -25,14 +25,30 @@
       <tei:div corresp="urn:x-opensiddur:text:siddur:lifecycle/nissuin">
         <tei:head xml:lang="en">Marriage Service</tei:head>
         <tei:note type="instruction" xml:lang="en">The following berachos are said under the marriage canopy</tei:note>
+        <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:borei_peri_hagafen/text/lifecycle_nissuin_28">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:borei_peri_hagafen/text"/>
+        <j:endDeclare target="#variants_1"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_erusin"/>
         <tei:note type="instruction" xml:lang="en">Both the groom and the bride drink from the cup.</tei:note>
         <tei:note type="instruction" xml:lang="en">The groom then consecrates his bride to him with a ring, in the presence of two appropriate witnesses, and says:</tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:harei_at_mequddeshet"/>
         <tei:note type="instruction" xml:lang="en">The kesubah (marriage contract) is read, after which the groom presents it to the bride.</tei:note>
         <tei:note type="instruction" xml:lang="en">A second cup of wine is poured, and the following "Seven Berachos" are recited.</tei:note>
+        <j:declare xml:id="variants_2">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:borei_peri_hagafen/text/lifecycle_nissuin_28">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:borei_peri_hagafen/text"/>
+        <j:endDeclare target="#variants_2"/>
         <tei:note type="instruction" xml:lang="en">After Birkas Hamazon the "Seven Berachos" begin here, and are followed by number 1 above.</tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sheva_berakhot/shehakol_bara"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sheva_berakhot/yotzer_haadam"/>

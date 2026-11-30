@@ -28,14 +28,33 @@
         <tei:note type="instruction" xml:lang="en">The <tei:hi rend="italic">Maariv</tei:hi> service was instituted to correspond to the Temple ritual of keeping on the altar the unconsumed parts of sacrifices that had been offered earlier in the day. These parts were kept on the altar at night so that they could be completely consumed by its fire. This ritual was applicable only if there actually were uncon- sumed parts of offerings.</tei:note>
         <tei:note type="instruction" xml:lang="en">Although the <tei:hi rend="italic">Maariv</tei:hi> service was instituted to correspond to this ritual, and may therefore seem to be non-obligatory (see <tei:hi rend="italic">Maseches Berachos</tei:hi> 27b), Rabbeinu Yitzchak Alfasi and all the other codifiers have ruled that <tei:hi rend="italic">Maariv</tei:hi> has been accepted and hallowed by custom, and is therefore an obligatory service.</tei:note>
         <tei:note type="instruction" xml:lang="en">The <tei:hi rend="italic">Shema</tei:hi> is preceded by two blessings and followed by two other blessings.</tei:note>
+        <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:vehu_rachum/shabbat_conclusion_barekhu">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:vehu_rachum"/>
+        <j:endDeclare target="#variants_1"/>
         <tei:note type="instruction" xml:lang="en">The Chazzan <tei:hi rend="italic">says:</tei:hi></tei:note>
+        <j:declare xml:id="variants_2">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:barekhu/call/shabbat_shacharit_torah_berikh_shemeh">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:barekhu/call/shabbat_minchah_berikh_shemeh">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barekhu/call"/>
+        <j:endDeclare target="#variants_2"/>
         <tei:note type="instruction" xml:lang="en">The congregation responds and the Chazzan repeats:</tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barekhu/response"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:maariv_aravim"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ahavat_olam_arvit"/>
-        <j:declare xml:id="variants_1">
+        <j:declare xml:id="variants_3">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:shema/shabbat_shacharit_baqqashot">
               <tei:binary value="false"/>
@@ -46,17 +65,20 @@
             <tei:f name="urn:x-opensiddur:condition:prayer:shema/chol_keriat_shema_al_hamittah">
               <tei:binary value="false"/>
             </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:shema/shabbat_conclusion_barekhu">
+              <tei:binary value="true"/>
+            </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema"/>
-        <j:endDeclare target="#variants_1"/>
+        <j:endDeclare target="#variants_3"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:emet_veemunah/mosheh"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:emet_veemunah/mi_khamokhah"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:emet_veemunah/malkhutekha"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:emet_veemunah/yimlokh"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:emet_veemunah/seal"/>
         <tei:note type="instruction" xml:lang="en">This is the second of the benedictions that follow the Sh'ma.</tei:note>
-        <j:declare xml:id="variants_2">
+        <j:declare xml:id="variants_4">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:hashkivenu/shabbat_conclusion_barekhu">
               <tei:binary value="true"/>
@@ -67,10 +89,18 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hashkivenu"/>
-        <j:endDeclare target="#variants_2"/>
+        <j:endDeclare target="#variants_4"/>
         <tei:note type="instruction" xml:lang="en">The following prayer was originally a compilation of eighteen verses instituted during the Gaonic era as a substitute for the <tei:hi rend="italic">Shemoneh Esrei.</tei:hi> According to Avudraham, the <tei:hi rend="italic">Shemoneh Esrei</tei:hi> was omitted because of decrees issued against the Jews that banned them from participating in the Evening Service. These eighteen verses, adopted in place of the <tei:hi rend="italic">Shemoneh Esrei,</tei:hi> have remained a part of the <tei:hi rend="italic">Maariv</tei:hi> service. Some Halachic commentaries maintain that these verses should not be included in <tei:hi rend="italic">Maariv,</tei:hi> because they constitute an interruption between the final blessing after Shema and the <tei:hi rend="italic">Shemoneh Esrei.</tei:hi></tei:note>
+        <j:declare xml:id="variants_5">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:barukh_adonai_leolam/shabbat_conclusion_barekhu">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barukh_adonai_leolam"/>
-        <j:declare xml:id="variants_3">
+        <j:endDeclare target="#variants_5"/>
+        <j:declare xml:id="variants_6">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:yehi_khevod/shabbat_conclusion_barekhu">
               <tei:binary value="true"/>
@@ -78,9 +108,20 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yehi_khevod"/>
-        <j:endDeclare target="#variants_3"/>
+        <j:endDeclare target="#variants_6"/>
         <tei:note type="instruction" xml:lang="en">The Chazzan recites the following half-Kaddish</tei:note>
+        <j:declare xml:id="variants_7">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:kaddish/chatzi/kaddish_derabbanan">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:kaddish/chatzi/shabbat_minchah_uva_letziyyon">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/chatzi"/>
+        <j:endDeclare target="#variants_7"/>
       </tei:div>
     </tei:body>
   </tei:text>

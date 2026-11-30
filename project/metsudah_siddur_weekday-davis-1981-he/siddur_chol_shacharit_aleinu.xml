@@ -37,16 +37,27 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:pittum_haqetoret_hatzori/rashbag"/>
         <j:endDeclare target="#variants_1"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tana_devei_eliyyahu"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/derabbanan"/>
         <j:declare xml:id="variants_2">
           <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:kaddish/chatzi/kaddish_derabbanan">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/derabbanan"/>
+        <j:endDeclare target="#variants_2"/>
+        <j:declare xml:id="variants_3">
+          <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/chol_arvit_aleinu">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/chol_minchah_aleinu">
               <tei:binary value="false"/>
             </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aleinu"/>
-        <j:endDeclare target="#variants_2"/>
+        <j:endDeclare target="#variants_3"/>
       </tei:div>
     </tei:body>
   </tei:text>

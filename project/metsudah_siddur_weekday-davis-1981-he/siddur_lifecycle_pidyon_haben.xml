@@ -28,7 +28,15 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_pidyon_haben"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shehecheyanu"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:zeh_tachat_zeh"/>
+        <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:borei_peri_hagafen/text/lifecycle_nissuin_28">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:borei_peri_hagafen/text"/>
+        <j:endDeclare target="#variants_1"/>
       </tei:div>
     </tei:body>
   </tei:text>

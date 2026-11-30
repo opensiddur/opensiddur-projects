@@ -30,7 +30,15 @@
         <tei:note type="instruction" xml:lang="en">The <tei:hi rend="italic">Shema</tei:hi> is preceded by two blessings and followed by two other blessings.</tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:vehu_rachum"/>
         <tei:note type="instruction" xml:lang="en">The <tei:hi rend="italic">Chazzan</tei:hi> says:</tei:note>
+        <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:barekhu/call/chol_shacharit_keriat_hatorah">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barekhu/call"/>
+        <j:endDeclare target="#variants_1"/>
         <tei:note type="instruction" xml:lang="en">The congregation responds and the Chazzan repeats:</tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barekhu/response"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:maariv_aravim"/>

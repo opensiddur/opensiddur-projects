@@ -26,7 +26,15 @@
         <tei:head xml:lang="he">יגדל</tei:head>
         <tei:note type="instruction" xml:lang="he">פיוט המיוסד על שלושה עשר עקרי האמונה. מיוחס לר' דניאל בן יהודה הרומי</tei:note>
         <tei:note type="description" xml:lang="he">מציאות השם</tei:note>
+        <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:poem:yigdal/shabbat_arvit_yigdal">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:yigdal"/>
+        <j:endDeclare target="#variants_1"/>
       </tei:div>
     </tei:body>
   </tei:text>

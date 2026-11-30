@@ -46,7 +46,15 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/150"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/150/6"/>
         <tei:note type="instruction" xml:lang="en">The following selected verses from <tei:hi rend="italic">Psalms</tei:hi> mark the close of the individual books of <tei:hi rend="italic">Psalms. Eitz Yoseif</tei:hi> notes that these verses may constitute a sort of blessing marking the close of the <tei:hi rend="italic">Pesukei Dezimrah.</tei:hi></tei:note>
+        <j:declare xml:id="variants_2">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:barukh_adonai_leolam/chol_arvit_blessings_after_shema">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barukh_adonai_leolam"/>
+        <j:endDeclare target="#variants_2"/>
         <tei:note type="instruction" xml:lang="en">The following selections are additions to the <tei:hi rend="italic">Pesukei Dezimrah.</tei:hi> The custom of reciting them is mentioned as early as the Gaonic era, specifically by Rav Amram Gaon.</tei:note>
         <tei:note type="instruction" xml:lang="en">The first four verses (1 Chronicles 29:10-13) relate David's blessing to God, when he presented the gold, silver, and jewels he amassed for the construction of the Holy Temple. It was a day of great rejoicing as, following David's example, the leaders and princes also presented generous gifts for the construction of the Temple.</tei:note>
         <tei:note type="instruction" xml:lang="en">These verses were incorporated into our daily prayers because they speak so eloquently of God's majesty, and of the Divine providence which is the source of the power, riches, might, and honor of all human beings.</tei:note>

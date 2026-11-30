@@ -55,9 +55,20 @@
         <j:endConditional target="#when_1"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/attah_vechartanu_mikol"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:vattitten_lanu_adonai"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/musaf/shabbat"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/28/16-19"/>
         <j:declare xml:id="variants_2">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:qorbanot/musaf/shabbat/shabbat_musaf_amidah">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:qorbanot/musaf/shabbat/regalim_musaf_qedushat_hayom">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/musaf/shabbat"/>
+        <j:endDeclare target="#variants_2"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/28/16-19"/>
+        <j:declare xml:id="variants_3">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom">
               <tei:binary value="true"/>
@@ -68,27 +79,47 @@
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_368">
               <tei:binary value="false"/>
             </tei:f>
-          </tei:fs>
-        </j:declare>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
-        <j:endDeclare target="#variants_2"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:vehiqravtem_isheh_olah"/>
-        <j:declare xml:id="variants_3">
-          <tei:fs type="opensiddur:variant">
-            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom">
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_142">
               <tei:binary value="false"/>
             </tei:f>
-            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_188">
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_165">
               <tei:binary value="false"/>
             </tei:f>
-            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_368">
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_206">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_221">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_238">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_253">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_270">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_285">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_302">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_317">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_334">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_349">
               <tei:binary value="false"/>
             </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
         <j:endDeclare target="#variants_3"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/28/26-27"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:vehiqravtem_isheh_olah"/>
         <j:declare xml:id="variants_4">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom">
@@ -100,12 +131,100 @@
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_368">
               <tei:binary value="false"/>
             </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_142">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_165">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_206">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_221">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_238">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_253">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_270">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_285">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_302">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_317">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_334">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_349">
+              <tei:binary value="false"/>
+            </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
         <j:endDeclare target="#variants_4"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/29/12-13"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/28/26-27"/>
         <j:declare xml:id="variants_5">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_188">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_368">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_142">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_165">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_206">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_221">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_238">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_253">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_270">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_285">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_302">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_317">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_334">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_349">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
+        <j:endDeclare target="#variants_5"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/29/12-13"/>
+        <j:declare xml:id="variants_6">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom">
               <tei:binary value="false"/>
@@ -116,27 +235,47 @@
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_368">
               <tei:binary value="false"/>
             </tei:f>
-          </tei:fs>
-        </j:declare>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
-        <j:endDeclare target="#variants_5"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/29/17"/>
-        <j:declare xml:id="variants_6">
-          <tei:fs type="opensiddur:variant">
-            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom">
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_142">
               <tei:binary value="false"/>
             </tei:f>
-            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_188">
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_165">
               <tei:binary value="false"/>
             </tei:f>
-            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_368">
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_206">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_221">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_238">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_253">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_270">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_285">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_302">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_317">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_334">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_349">
               <tei:binary value="false"/>
             </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
         <j:endDeclare target="#variants_6"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/29/20"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/29/17"/>
         <j:declare xml:id="variants_7">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom">
@@ -148,11 +287,46 @@
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_368">
               <tei:binary value="false"/>
             </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_142">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_165">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_206">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_221">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_238">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_253">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_270">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_285">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_302">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_317">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_334">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_349">
+              <tei:binary value="false"/>
+            </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
         <j:endDeclare target="#variants_7"/>
-        <tei:label xml:lang="he">ליום שני של חול המועד סוכות</tei:label>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/29/20"/>
         <j:declare xml:id="variants_8">
           <tei:fs type="opensiddur:variant">
@@ -165,11 +339,48 @@
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_368">
               <tei:binary value="false"/>
             </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_142">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_165">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_206">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_221">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_238">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_253">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_270">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_285">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_302">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_317">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_334">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_349">
+              <tei:binary value="false"/>
+            </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
         <j:endDeclare target="#variants_8"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/29/23"/>
+        <tei:label xml:lang="he">ליום שני של חול המועד סוכות</tei:label>
+        <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/29/20"/>
         <j:declare xml:id="variants_9">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom">
@@ -181,11 +392,46 @@
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_368">
               <tei:binary value="false"/>
             </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_142">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_165">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_206">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_221">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_238">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_253">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_270">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_285">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_302">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_317">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_334">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_349">
+              <tei:binary value="false"/>
+            </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
         <j:endDeclare target="#variants_9"/>
-        <tei:label xml:lang="he">ליום שלישי של חול המועד סוכות</tei:label>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/29/23"/>
         <j:declare xml:id="variants_10">
           <tei:fs type="opensiddur:variant">
@@ -198,11 +444,48 @@
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_368">
               <tei:binary value="false"/>
             </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_142">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_165">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_206">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_221">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_238">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_253">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_270">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_285">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_302">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_317">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_334">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_349">
+              <tei:binary value="false"/>
+            </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
         <j:endDeclare target="#variants_10"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/29/26"/>
+        <tei:label xml:lang="he">ליום שלישי של חול המועד סוכות</tei:label>
+        <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/29/23"/>
         <j:declare xml:id="variants_11">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom">
@@ -214,11 +497,46 @@
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_368">
               <tei:binary value="false"/>
             </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_142">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_165">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_206">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_221">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_238">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_253">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_270">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_285">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_302">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_317">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_334">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_349">
+              <tei:binary value="false"/>
+            </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
         <j:endDeclare target="#variants_11"/>
-        <tei:label xml:lang="he">ליום רביעי של חול המועד סוכות</tei:label>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/29/26"/>
         <j:declare xml:id="variants_12">
           <tei:fs type="opensiddur:variant">
@@ -231,11 +549,48 @@
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_368">
               <tei:binary value="false"/>
             </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_142">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_165">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_206">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_221">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_238">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_253">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_270">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_285">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_302">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_317">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_334">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_349">
+              <tei:binary value="false"/>
+            </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
         <j:endDeclare target="#variants_12"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/29/29"/>
+        <tei:label xml:lang="he">ליום רביעי של חול המועד סוכות</tei:label>
+        <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/29/26"/>
         <j:declare xml:id="variants_13">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom">
@@ -247,11 +602,46 @@
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_368">
               <tei:binary value="false"/>
             </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_142">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_165">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_206">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_221">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_238">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_253">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_270">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_285">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_302">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_317">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_334">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_349">
+              <tei:binary value="false"/>
+            </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
         <j:endDeclare target="#variants_13"/>
-        <tei:label xml:lang="he">להושענא רבה</tei:label>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/29/29"/>
         <j:declare xml:id="variants_14">
           <tei:fs type="opensiddur:variant">
@@ -264,11 +654,48 @@
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_368">
               <tei:binary value="false"/>
             </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_142">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_165">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_206">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_221">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_238">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_253">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_270">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_285">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_302">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_317">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_334">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_349">
+              <tei:binary value="false"/>
+            </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
         <j:endDeclare target="#variants_14"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/29/32"/>
+        <tei:label xml:lang="he">להושענא רבה</tei:label>
+        <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/29/29"/>
         <j:declare xml:id="variants_15">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom">
@@ -280,12 +707,100 @@
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_368">
               <tei:binary value="false"/>
             </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_142">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_165">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_206">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_221">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_238">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_253">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_270">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_285">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_302">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_317">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_334">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_349">
+              <tei:binary value="false"/>
+            </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
         <j:endDeclare target="#variants_15"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/29/35-36"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/29/32"/>
         <j:declare xml:id="variants_16">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_188">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_368">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_142">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_165">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_206">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_221">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_238">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_253">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_270">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_285">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_302">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_317">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_334">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_349">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
+        <j:endDeclare target="#variants_16"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/29/35-36"/>
+        <j:declare xml:id="variants_17">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom">
               <tei:binary value="false"/>
@@ -296,11 +811,47 @@
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_368">
               <tei:binary value="true"/>
             </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_142">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_165">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_206">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_221">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_238">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_253">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_270">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_285">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_302">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_317">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_334">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uminchatam_veniskeihem/regalim_musaf_qedushat_hayom_349">
+              <tei:binary value="false"/>
+            </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
-        <j:endDeclare target="#variants_16"/>
-        <j:declare xml:id="variants_17">
+        <j:endDeclare target="#variants_17"/>
+        <j:declare xml:id="variants_18">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/yismechu_vemalkhutekha/shabbat_shacharit_amidah">
               <tei:binary value="false"/>
@@ -317,7 +868,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yismechu_vemalkhutekha"/>
-        <j:endDeclare target="#variants_17"/>
+        <j:endDeclare target="#variants_18"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/vehassienu_hashem_eloheinu"/>
         <j:conditional xml:id="when_2">
           <tei:fs type="opensiddur:holiday-aggregate">
@@ -326,7 +877,7 @@
             </tei:f>
           </tei:fs>
         </j:conditional>
-        <j:declare xml:id="variants_18">
+        <j:declare xml:id="variants_19">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/retzeh_vimnuchatenu/regalim_amidah">
               <tei:binary value="false"/>
@@ -337,10 +888,10 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/retzeh_vimnuchatenu"/>
-        <j:endDeclare target="#variants_18"/>
+        <j:endDeclare target="#variants_19"/>
         <j:endConditional target="#when_2"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:besimchah_uvesason_moadei"/>
-        <j:declare xml:id="variants_19">
+        <j:declare xml:id="variants_20">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/avodah/retzeh/regalim_amidah">
               <tei:binary value="false"/>
@@ -351,9 +902,9 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/retzeh"/>
-        <j:endDeclare target="#variants_19"/>
+        <j:endDeclare target="#variants_20"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/vetechezeinah"/>
-        <j:declare xml:id="variants_20">
+        <j:declare xml:id="variants_21">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/shabbat_shacharit_amidah">
               <tei:binary value="false"/>
@@ -370,15 +921,35 @@
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/regalim_musaf_qedushat_hayom">
               <tei:binary value="true"/>
             </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/shabbat_arvit_amidah">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/shabbat_conclusion_amidah">
+              <tei:binary value="false"/>
+            </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim"/>
-        <j:endDeclare target="#variants_20"/>
+        <j:endDeclare target="#variants_21"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim_derabbanan"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/veal_kullam"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha"/>
+        <j:declare xml:id="variants_22">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:birkat_kohanim/regalim_amidah">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:birkat_kohanim/regalim_musaf_qedushat_hayom">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:birkat_kohanim/chol_keriat_shema_al_hamittah">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_kohanim"/>
-        <j:declare xml:id="variants_21">
+        <j:endDeclare target="#variants_22"/>
+        <j:declare xml:id="variants_23">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shalom/shabbat_arvit_amidah">
               <tei:binary value="false"/>
@@ -392,11 +963,17 @@
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shalom/regalim_musaf_qedushat_hayom">
               <tei:binary value="true"/>
             </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shalom/shabbat_shacharit_amidah">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shalom/shabbat_musaf_amidah">
+              <tei:binary value="false"/>
+            </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalom"/>
-        <j:endDeclare target="#variants_21"/>
-        <j:declare xml:id="variants_22">
+        <j:endDeclare target="#variants_23"/>
+        <j:declare xml:id="variants_24">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/elohai_netzor/shabbat_shacharit_amidah">
               <tei:binary value="false"/>
@@ -407,16 +984,19 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/elohai_netzor"/>
-        <j:endDeclare target="#variants_22"/>
-        <j:declare xml:id="variants_23">
+        <j:endDeclare target="#variants_24"/>
+        <j:declare xml:id="variants_25">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/yehi_ratzon/shabbat_shacharit_qorban_tamid">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/yehi_ratzon/shabbat_shacharit_qetoret">
               <tei:binary value="false"/>
             </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/>
-        <j:endDeclare target="#variants_23"/>
+        <j:endDeclare target="#variants_25"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/vearvah"/>
       </tei:div>
     </tei:body>

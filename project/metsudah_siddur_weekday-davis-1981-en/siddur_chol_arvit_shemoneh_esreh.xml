@@ -33,6 +33,12 @@
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/avot/chol_hamoed_musaf">
               <tei:binary value="false"/>
             </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/avot/chol_minchah_shemoneh_esreh">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/avot/chol_arvit_shemoneh_esreh">
+              <tei:binary value="true"/>
+            </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot"/>
@@ -44,6 +50,12 @@
             </tei:f>
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/gevurot/chol_hamoed_musaf">
               <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/gevurot/chol_minchah_shemoneh_esreh">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/gevurot/chol_arvit_shemoneh_esreh">
+              <tei:binary value="true"/>
             </tei:f>
           </tei:fs>
         </j:declare>
@@ -107,6 +119,9 @@
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/minim/chol_minchah_shemoneh_esreh">
               <tei:binary value="false"/>
             </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/minim/chol_arvit_shemoneh_esreh">
+              <tei:binary value="true"/>
+            </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/minim"/>
@@ -145,7 +160,18 @@
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/tefillah/opening"/>
         <j:endDeclare target="#variants_10"/>
+        <j:declare xml:id="variants_11">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/avodah/retzeh/chol_minchah_shemoneh_esreh">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/avodah/retzeh/chol_arvit_shemoneh_esreh">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/retzeh"/>
+        <j:endDeclare target="#variants_11"/>
         <tei:note type="instruction" xml:lang="en">On regular weekdays continue, “And may our eyes,” on p. 000.</tei:note>
         <j:conditional xml:id="when_1">
           <tei:note type="instruction" xml:lang="en">On Rosh Chodesh and on Chol HaMoed, the following prayer is added:</tei:note>
@@ -162,20 +188,26 @@
             </tei:fs>
           </j:any>
         </j:conditional>
-        <j:declare xml:id="variants_11">
+        <j:declare xml:id="variants_12">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:yaaleh_veyavo/berakhot_birkat_hamazon">
               <tei:binary value="false"/>
             </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:yaaleh_veyavo/chol_minchah_shemoneh_esreh">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:yaaleh_veyavo/chol_arvit_shemoneh_esreh">
+              <tei:binary value="true"/>
+            </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yaaleh_veyavo"/>
-        <j:endDeclare target="#variants_11"/>
+        <j:endDeclare target="#variants_12"/>
         <j:endConditional target="#when_1"/>
         <tei:note type="instruction" xml:lang="en">If you forgot to say this, see page 000.</tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/vetechezeinah"/>
         <tei:note type="instruction" xml:lang="en">At the words, <tei:hi rend="italic">We are thankful</tei:hi>, bend forward; at <tei:hi rend="italic">Adonoy</tei:hi> return to an upright position.</tei:note>
-        <j:declare xml:id="variants_12">
+        <j:declare xml:id="variants_13">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/chol_minchah_shemoneh_esreh">
               <tei:binary value="false"/>
@@ -186,7 +218,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim"/>
-        <j:endDeclare target="#variants_12"/>
+        <j:endDeclare target="#variants_13"/>
         <j:conditional xml:id="when_2">
           <tei:note type="instruction" xml:lang="en">(On Chanukah and Purim the following prayer is added. If you omitted it, you need not repeat the Shemoneh Esrei. If, however, you became aware of your omission before concluding the blessing, you should say it at that time, and conclude by saying, “ וְעַל כֻּלָּם , and for all the foregoing.”)</tei:note>
           <j:any>
@@ -228,7 +260,7 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/ukhetov"/>
         <tei:note type="instruction" xml:lang="en">If you forgot to say this, see page 000.</tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha"/>
-        <j:declare xml:id="variants_13">
+        <j:declare xml:id="variants_14">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shalom/chol_arvit_shemoneh_esreh">
               <tei:binary value="true"/>
@@ -242,10 +274,10 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalom"/>
-        <j:endDeclare target="#variants_13"/>
+        <j:endDeclare target="#variants_14"/>
         <tei:note type="instruction" xml:lang="en">The following is said by some in place of שים שלום on the previous page.</tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalom_rav_al"/>
-        <j:declare xml:id="variants_14">
+        <j:declare xml:id="variants_15">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/elohai_netzor/chol_minchah_shemoneh_esreh">
               <tei:binary value="false"/>
@@ -262,8 +294,28 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/elohai_netzor"/>
-        <j:endDeclare target="#variants_14"/>
+        <j:endDeclare target="#variants_15"/>
+        <j:declare xml:id="variants_16">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/yehi_ratzon/chol_shacharit_shemoneh_esreh">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/yehi_ratzon/chol_minchah_shemoneh_esreh">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/yehi_ratzon/chol_arvit_shemoneh_esreh">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/yehi_ratzon/rosh_chodesh_musaf">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/yehi_ratzon/chol_hamoed_musaf">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/>
+        <j:endDeclare target="#variants_16"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:malachi/3/4"/>
         <tei:note type="instruction" xml:lang="en">The Chazzan recites the half Kaddish, and the congregation then says, “May the pleasantness” and “and You Holy One,” found on p. 000.</tei:note>
       </tei:div>

@@ -36,7 +36,18 @@
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hadlaqat_ner_yom_kippur/blessing"/>
         <j:endDeclare target="#variants_1"/>
+        <j:declare xml:id="variants_2">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:shehecheyanu/berakhot_birkhot_hanehenin">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:shehecheyanu/sukkot_netilat_lulav">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shehecheyanu"/>
+        <j:endDeclare target="#variants_2"/>
       </tei:div>
     </tei:body>
   </tei:text>

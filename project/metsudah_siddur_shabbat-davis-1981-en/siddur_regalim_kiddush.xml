@@ -42,9 +42,23 @@
         <tei:note type="instruction" xml:lang="en">Recite quietly:</tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kiddush/vayekhulu"/>
         <j:endConditional target="#when_1"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:borei_peri_hagafen/text"/>
-        <tei:note type="instruction" xml:lang="en">(When reciting Kiddush<tei:hi rend="italic"> on challah</tei:hi>)</tei:note>
         <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:borei_peri_hagafen/text/berakhot_birkhot_hanehenin">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:borei_peri_hagafen/text/lifecycle_sheva_berakhot">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:borei_peri_hagafen/text/lifecycle_berit_milah">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:borei_peri_hagafen/text"/>
+        <j:endDeclare target="#variants_1"/>
+        <tei:note type="instruction" xml:lang="en">(When reciting Kiddush<tei:hi rend="italic"> on challah</tei:hi>)</tei:note>
+        <j:declare xml:id="variants_2">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:kiddush/savri/shabbat_day_meal_kiddush">
               <tei:binary value="false"/>
@@ -52,9 +66,9 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kiddush/savri"/>
-        <j:endDeclare target="#variants_1"/>
+        <j:endDeclare target="#variants_2"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hamotzi"/>
-        <j:declare xml:id="variants_2">
+        <j:declare xml:id="variants_3">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:birkhot_hatorah/asher_bachar/regalim_kiddush">
               <tei:binary value="true"/>
@@ -62,7 +76,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/asher_bachar"/>
-        <j:endDeclare target="#variants_2"/>
+        <j:endDeclare target="#variants_3"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:veromemanu_mikal_lashon"/>
         <tei:note type="instruction" xml:lang="en">On the first night of Sukkos, the berachah לישב בסוכה , (p. 000) is recited before the following berachah. On the second night, the berachos are said in the sequence as printed.</tei:note>
         <j:conditional xml:id="when_2">
@@ -75,7 +89,18 @@
             </tei:fs>
           </j:none>
         </j:conditional>
+        <j:declare xml:id="variants_4">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:shehecheyanu/berakhot_birkhot_hanehenin">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:shehecheyanu/sukkot_netilat_lulav">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shehecheyanu"/>
+        <j:endDeclare target="#variants_4"/>
         <j:endConditional target="#when_2"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:leshev_basukkah"/>
         <j:conditional xml:id="when_3">
@@ -95,7 +120,7 @@
         </j:conditional>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:borei_meorei_haesh"/>
         <j:endConditional target="#when_3"/>
-        <j:declare xml:id="variants_3">
+        <j:declare xml:id="variants_5">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:hamavdil_bein_qodesh_lechol/regalim_kiddush">
               <tei:binary value="true"/>
@@ -103,7 +128,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hamavdil_bein_qodesh_lechol"/>
-        <j:endDeclare target="#variants_3"/>
+        <j:endDeclare target="#variants_5"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hamavdil_bein_qodesh_leqodesh"/>
       </tei:div>
     </tei:body>

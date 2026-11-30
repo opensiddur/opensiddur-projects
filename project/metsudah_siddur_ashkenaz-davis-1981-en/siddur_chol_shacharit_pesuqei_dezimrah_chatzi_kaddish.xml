@@ -25,7 +25,18 @@
       <tei:div corresp="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/chatzi_kaddish">
         <tei:head xml:lang="en">Half Kaddish</tei:head>
         <tei:note type="description" xml:lang="en"><tei:hi rend="italic">The Half-Kaddish is recited by the Chazzan. Here, as elsewhere in the Liturgy, the Half-Kaddish marks the end of a distinct section of the prayers, in this case, the </tei:hi>Pesukei Dezimrah.<tei:hi rend="italic"> It is called the Half-Kaddish, the final three verses of the complete Kaddish having been omitted.</tei:hi></tei:note>
+        <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:kaddish/chatzi/kaddish_derabbanan">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:kaddish/chatzi/kaddish_yatom">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/chatzi"/>
+        <j:endDeclare target="#variants_1"/>
       </tei:div>
     </tei:body>
   </tei:text>

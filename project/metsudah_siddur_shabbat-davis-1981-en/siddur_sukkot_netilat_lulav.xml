@@ -35,7 +35,18 @@
             </tei:f>
           </tei:fs>
         </j:conditional>
+        <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:shehecheyanu/berakhot_birkhot_hanehenin">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:shehecheyanu/sukkot_netilat_lulav">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shehecheyanu"/>
+        <j:endDeclare target="#variants_1"/>
         <j:endConditional target="#when_1"/>
       </tei:div>
     </tei:body>

@@ -39,7 +39,15 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/149"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/150"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/150/6"/>
+        <j:declare xml:id="variants_2">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:barukh_adonai_leolam/chol_arvit_blessings_after_shema">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barukh_adonai_leolam"/>
+        <j:endDeclare target="#variants_2"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:vayvarekh_david"/>
       </tei:div>
     </tei:body>

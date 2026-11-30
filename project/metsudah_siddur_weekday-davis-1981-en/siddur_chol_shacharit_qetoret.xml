@@ -45,8 +45,16 @@
         </tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:anna_bekhoach/1"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:anna_bekhoach/2"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:poem:anna_bekhoach/3"/>
         <j:declare xml:id="variants_2">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:poem:anna_bekhoach/3/sefirat_haomer">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:poem:anna_bekhoach/3"/>
+        <j:endDeclare target="#variants_2"/>
+        <j:declare xml:id="variants_3">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:poem:anna_bekhoach/4/sefirat_haomer">
               <tei:binary value="false"/>
@@ -54,11 +62,11 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:anna_bekhoach/4"/>
-        <j:endDeclare target="#variants_2"/>
+        <j:endDeclare target="#variants_3"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:anna_bekhoach/5"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:anna_bekhoach/6"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:anna_bekhoach/7"/>
-        <j:declare xml:id="variants_3">
+        <j:declare xml:id="variants_4">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:barukh_shem_kevod/chol_shacharit_tefillin">
               <tei:binary value="false"/>
@@ -66,7 +74,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barukh_shem_kevod"/>
-        <j:endDeclare target="#variants_3"/>
+        <j:endDeclare target="#variants_4"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/ribbon_haolamim"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/veshachat"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:leviticus/7/37"/>
@@ -87,21 +95,21 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eizehu_meqoman/1"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eizehu_meqoman/2"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eizehu_meqoman/3"/>
-        <j:declare xml:id="variants_4">
-          <tei:fs type="opensiddur:variant">
-            <tei:f name="urn:x-opensiddur:condition:prayer:qorbanot/yehi_ratzon_amirah/chol_shacharit_qetoret">
-              <tei:binary value="true"/>
-            </tei:f>
-            <tei:f name="urn:x-opensiddur:condition:prayer:qorbanot/yehi_ratzon_amirah/chol_shacharit_qetoret_373">
-              <tei:binary value="false"/>
-            </tei:f>
-          </tei:fs>
-        </j:declare>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/yehi_ratzon_amirah"/>
-        <j:endDeclare target="#variants_4"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eizehu_meqoman/4"/>
         <j:declare xml:id="variants_5">
           <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:qorbanot/yehi_ratzon_amirah/chol_shacharit_qetoret">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:qorbanot/yehi_ratzon_amirah/chol_shacharit_qetoret_373">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/yehi_ratzon_amirah"/>
+        <j:endDeclare target="#variants_5"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eizehu_meqoman/4"/>
+        <j:declare xml:id="variants_6">
+          <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:yehi_ratzon_keillu/chol_shacharit_qetoret">
               <tei:binary value="false"/>
             </tei:f>
@@ -111,9 +119,9 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yehi_ratzon_keillu"/>
-        <j:endDeclare target="#variants_5"/>
+        <j:endDeclare target="#variants_6"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eizehu_meqoman/5"/>
-        <j:declare xml:id="variants_6">
+        <j:declare xml:id="variants_7">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:qorbanot/yehi_ratzon_amirah/chol_shacharit_qetoret">
               <tei:binary value="false"/>
@@ -124,36 +132,56 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/yehi_ratzon_amirah"/>
-        <j:endDeclare target="#variants_6"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eizehu_meqoman/6"/>
-        <j:declare xml:id="variants_7">
-          <tei:fs type="opensiddur:variant">
-            <tei:f name="urn:x-opensiddur:condition:prayer:yehi_ratzon_keillu/chol_shacharit_qetoret">
-              <tei:binary value="true"/>
-            </tei:f>
-            <tei:f name="urn:x-opensiddur:condition:prayer:yehi_ratzon_keillu/chol_shacharit_qetoret_413">
-              <tei:binary value="false"/>
-            </tei:f>
-          </tei:fs>
-        </j:declare>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yehi_ratzon_keillu"/>
         <j:endDeclare target="#variants_7"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eizehu_meqoman/7"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eizehu_meqoman/6"/>
         <j:declare xml:id="variants_8">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:yehi_ratzon_keillu/chol_shacharit_qetoret">
-              <tei:binary value="false"/>
+              <tei:binary value="true"/>
             </tei:f>
             <tei:f name="urn:x-opensiddur:condition:prayer:yehi_ratzon_keillu/chol_shacharit_qetoret_413">
-              <tei:binary value="true"/>
+              <tei:binary value="false"/>
             </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yehi_ratzon_keillu"/>
         <j:endDeclare target="#variants_8"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eizehu_meqoman/7"/>
+        <j:declare xml:id="variants_9">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:yehi_ratzon_keillu/chol_shacharit_qetoret">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:yehi_ratzon_keillu/chol_shacharit_qetoret_413">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yehi_ratzon_keillu"/>
+        <j:endDeclare target="#variants_9"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eizehu_meqoman/8"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:middot"/>
+        <j:declare xml:id="variants_10">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/yehi_ratzon/chol_shacharit_shemoneh_esreh">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/yehi_ratzon/chol_minchah_shemoneh_esreh">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/yehi_ratzon/chol_arvit_shemoneh_esreh">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/yehi_ratzon/rosh_chodesh_musaf">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/yehi_ratzon/chol_hamoed_musaf">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/>
+        <j:endDeclare target="#variants_10"/>
       </tei:div>
     </tei:body>
   </tei:text>

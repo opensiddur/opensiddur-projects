@@ -25,7 +25,15 @@
       <tei:div corresp="urn:x-opensiddur:text:siddur:chol/shacharit/conclusion/qorbanot/pittum_haqetoret">
         <tei:head xml:lang="en">Pitum HaKetoret</tei:head>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:pittum_haqetoret_hatzori"/>
+        <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:qorbanot/pittum_haqetoret/rashbag/chol_shacharit_conclusion_qorbanot_pittum_haqetoret">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/pittum_haqetoret/rashbag"/>
+        <j:endDeclare target="#variants_1"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tana_devei_eliyyahu"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:talmud:berakhot/64a/amar_rabbi_elazar"/>
       </tei:div>

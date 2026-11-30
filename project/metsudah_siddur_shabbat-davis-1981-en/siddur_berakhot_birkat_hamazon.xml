@@ -56,7 +56,15 @@
             </tei:fs>
           </j:any>
         </j:conditional>
+        <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:birkat_hamazon/shir_hamaalot/shabbat_minchah_psalms">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/shir_hamaalot"/>
+        <j:endDeclare target="#variants_1"/>
         <j:endConditional target="#when_1"/>
         <j:conditional xml:id="when_2">
           <tei:note type="instruction" xml:lang="en">When three or more males aged 13 or older eat together, one of them leads the group in reciting the Birkas Hamazon.</tei:note>
@@ -67,7 +75,7 @@
           </tei:fs>
         </j:conditional>
         <tei:note type="instruction" xml:lang="en">The leader begins by saying:</tei:note>
-        <j:declare xml:id="variants_1">
+        <j:declare xml:id="variants_2">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:birkat_hamazon/zimmun/lifecycle_sheva_berakhot_birkat_hamazon">
               <tei:binary value="false"/>
@@ -78,7 +86,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/zimmun"/>
-        <j:endDeclare target="#variants_1"/>
+        <j:endDeclare target="#variants_2"/>
         <j:endConditional target="#when_2"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/hazan"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/nodeh"/>
@@ -91,7 +99,7 @@
             </tei:f>
           </tei:fs>
         </j:conditional>
-        <j:declare xml:id="variants_2">
+        <j:declare xml:id="variants_3">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:al_hanissim/shabbat_arvit_amidah">
               <tei:binary value="false"/>
@@ -111,7 +119,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hanissim"/>
-        <j:endDeclare target="#variants_2"/>
+        <j:endDeclare target="#variants_3"/>
         <j:endConditional target="#when_3"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/veal_hakol"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/rachem"/>
@@ -133,7 +141,7 @@
             </tei:fs>
           </j:any>
         </j:conditional>
-        <j:declare xml:id="variants_3">
+        <j:declare xml:id="variants_4">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:yaaleh_veyavo/berakhot_birkat_hamazon">
               <tei:binary value="true"/>
@@ -150,7 +158,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yaaleh_veyavo"/>
-        <j:endDeclare target="#variants_3"/>
+        <j:endDeclare target="#variants_4"/>
         <j:endConditional target="#when_4"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/uveneh_yerushalayim"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/hatov_vehametiv"/>
@@ -183,7 +191,7 @@
             </j:none>
           </j:all>
         </j:conditional>
-        <j:declare xml:id="variants_4">
+        <j:declare xml:id="variants_5">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:asher_natan_shabbatot/berakhot_birkat_hamazon">
               <tei:binary value="false"/>
@@ -197,7 +205,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:asher_natan_shabbatot"/>
-        <j:endDeclare target="#variants_4"/>
+        <j:endDeclare target="#variants_5"/>
         <j:endConditional target="#when_5"/>
         <j:conditional xml:id="when_6">
           <tei:note type="instruction" xml:lang="en">If you forgot to say יַעֲלֶה וְיָבֹא on Rosh Chodesh:</tei:note>
@@ -248,7 +256,7 @@
             </tei:fs>
           </j:all>
         </j:conditional>
-        <j:declare xml:id="variants_5">
+        <j:declare xml:id="variants_6">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:asher_natan_shabbatot/berakhot_birkat_hamazon">
               <tei:binary value="true"/>
@@ -262,7 +270,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:asher_natan_shabbatot"/>
-        <j:endDeclare target="#variants_5"/>
+        <j:endDeclare target="#variants_6"/>
         <j:endConditional target="#when_7"/>
         <j:conditional xml:id="when_8">
           <tei:note type="instruction" xml:lang="en">If you forgot to say יַעֲלֶה וְיָבֹא on Yom Tov:</tei:note>
@@ -291,7 +299,7 @@
             </j:none>
           </j:all>
         </j:conditional>
-        <j:declare xml:id="variants_6">
+        <j:declare xml:id="variants_7">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:asher_natan_yamim/berakhot_birkat_hamazon">
               <tei:binary value="false"/>
@@ -299,7 +307,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:asher_natan_yamim"/>
-        <j:endDeclare target="#variants_6"/>
+        <j:endDeclare target="#variants_7"/>
         <j:endConditional target="#when_8"/>
         <j:conditional xml:id="when_9">
           <tei:note type="instruction" xml:lang="en">If Yom Tov occurs on Shabbos and you forgot to say רְצֵה and יַעֲלֶה וְיָבֹא :</tei:note>
@@ -328,7 +336,7 @@
             </j:none>
           </j:all>
         </j:conditional>
-        <j:declare xml:id="variants_7">
+        <j:declare xml:id="variants_8">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:asher_natan_shabbatot/berakhot_birkat_hamazon">
               <tei:binary value="false"/>
@@ -342,7 +350,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:asher_natan_shabbatot"/>
-        <j:endDeclare target="#variants_7"/>
+        <j:endDeclare target="#variants_8"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:veyamim_tovim_lesason"/>
         <j:endConditional target="#when_9"/>
         <j:conditional xml:id="when_10">
@@ -367,7 +375,7 @@
             </j:none>
           </j:all>
         </j:conditional>
-        <j:declare xml:id="variants_8">
+        <j:declare xml:id="variants_9">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:asher_natan_yamim/berakhot_birkat_hamazon">
               <tei:binary value="true"/>
@@ -375,7 +383,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:asher_natan_yamim"/>
-        <j:endDeclare target="#variants_8"/>
+        <j:endDeclare target="#variants_9"/>
         <j:endConditional target="#when_10"/>
         <j:conditional xml:id="when_11">
           <tei:note type="instruction" xml:lang="en">If Rosh Hashanah occurs on Shabbos and you forgot to say רְצֵה and יַעֲלֶה וְיָבֹא :</tei:note>
@@ -397,7 +405,7 @@
             </tei:fs>
           </j:all>
         </j:conditional>
-        <j:declare xml:id="variants_9">
+        <j:declare xml:id="variants_10">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:asher_natan_shabbatot/berakhot_birkat_hamazon">
               <tei:binary value="false"/>
@@ -411,7 +419,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:asher_natan_shabbatot"/>
-        <j:endDeclare target="#variants_9"/>
+        <j:endDeclare target="#variants_10"/>
         <j:endConditional target="#when_11"/>
       </tei:div>
     </tei:body>

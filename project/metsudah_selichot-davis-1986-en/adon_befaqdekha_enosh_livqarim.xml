@@ -41,7 +41,7 @@
 <j:endConditional target="#variant_2"/>
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:adon_befaqdekha_enosh_livqarim/9"/>His birth stream is from a fetid drop,
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:adon_befaqdekha_enosh_livqarim/10"/>his enemy is hidden within him
-<tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:adon_befaqdekha_enosh_livqarim/11"/>from the time of his birth.
+<tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:adon_befaqdekha_enosh_livqarim/11"/>from the time of his birth.<tei:anchor xml:id="note_1"/>
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:adon_befaqdekha_enosh_livqarim/12"/>Lurking within him as a snare to his feet,
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:adon_befaqdekha_enosh_livqarim/13"/>he entices him daily,
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:adon_befaqdekha_enosh_livqarim/14"/>to make him fall into the abyss [of sin];
@@ -82,9 +82,9 @@
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:adon_befaqdekha_enosh_livqarim/41"/>let the penitent hear.
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:adon_befaqdekha_enosh_livqarim/42"/>We have cast our burden upon You
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:adon_befaqdekha_enosh_livqarim/43"/>we beseech You to sustain us,
-<tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:adon_befaqdekha_enosh_livqarim/44"/>be pleased with our prayer
-<tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:adon_befaqdekha_enosh_livqarim/45"/>our request and desire
-<tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:adon_befaqdekha_enosh_livqarim/46"/>fulfill with compassion.
+<tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:adon_befaqdekha_enosh_livqarim/44"/><j:conditional xml:id="later_1"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:poem:adon_befaqdekha_enosh_livqarim/selichot_erev_yom_kippur"><tei:binary value="false"/></tei:f></tei:fs></j:conditional>be pleased with our prayer<j:endConditional target="#later_1"/><j:conditional xml:id="later_2"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:poem:adon_befaqdekha_enosh_livqarim/selichot_erev_yom_kippur"><tei:binary value="true"/></tei:f></tei:fs></j:conditional>be pleased [accept] our prayer<j:endConditional target="#later_2"/>
+<tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:adon_befaqdekha_enosh_livqarim/45"/><j:conditional xml:id="later_3"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:poem:adon_befaqdekha_enosh_livqarim/selichot_erev_yom_kippur"><tei:binary value="false"/></tei:f></tei:fs></j:conditional>our request and desire<j:endConditional target="#later_3"/><j:conditional xml:id="later_4"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:poem:adon_befaqdekha_enosh_livqarim/selichot_erev_yom_kippur"><tei:binary value="true"/></tei:f></tei:fs></j:conditional>our request and desire fulfull<j:endConditional target="#later_4"/>
+<tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:adon_befaqdekha_enosh_livqarim/46"/><j:conditional xml:id="later_5"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:poem:adon_befaqdekha_enosh_livqarim/selichot_erev_yom_kippur"><tei:binary value="false"/></tei:f></tei:fs></j:conditional>fulfill with compassion.<j:endConditional target="#later_5"/><j:conditional xml:id="later_6"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:poem:adon_befaqdekha_enosh_livqarim/selichot_erev_yom_kippur"><tei:binary value="true"/></tei:f></tei:fs></j:conditional>with compassion.<j:endConditional target="#later_6"/>
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:adon_befaqdekha_enosh_livqarim/47"/>In You we place our trust,
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:adon_befaqdekha_enosh_livqarim/48"/>let Your mercy come swiftly toward us;
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:adon_befaqdekha_enosh_livqarim/49"/>Strong and Mighty One,
@@ -93,4 +93,16 @@
       </tei:div>
     </tei:body>
   </tei:text>
+  <tei:standOff type="notes">
+    <tei:note type="commentary" target="#note_1" xml:lang="en">
+      <j:condition>
+        <tei:fs type="opensiddur:variant">
+          <tei:f name="urn:x-opensiddur:condition:poem:adon_befaqdekha_enosh_livqarim/selichot_erev_yom_kippur">
+            <tei:binary value="true"/>
+          </tei:f>
+        </tei:fs>
+      </j:condition>
+      <tei:p>Man.</tei:p>
+    </tei:note>
+  </tei:standOff>
 </tei:TEI>
