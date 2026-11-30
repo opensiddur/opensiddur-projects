@@ -1,0 +1,1079 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<tei:TEI xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:j="http://jewishliturgy.org/ns/jlptei/2" xml:lang="he">
+  <tei:teiHeader>
+    <tei:fileDesc>
+      <tei:titleStmt>
+        <tei:title type="main">Expanded Shabbat Teshuvah</tei:title>
+        <tei:respStmt>
+          <tei:resp key="trc">AI-assisted image transcription</tei:resp>
+          <tei:name ref="urn:x-opensiddur:contributor:opensiddur.org/codex">Codex</tei:name>
+        </tei:respStmt>
+        <tei:respStmt>
+          <tei:resp key="mrk">JLPTEI markup</tei:resp>
+          <tei:name ref="urn:x-opensiddur:contributor:opensiddur.org/codex">Codex</tei:name>
+        </tei:respStmt>
+      </tei:titleStmt>
+      <tei:editionStmt>
+        <tei:edition>JLPTEI source witness. Exact review scope and complete-scan acceptance are recorded in sources/marmorstein_rosh_hashanah_2/batches/.</tei:edition>
+      </tei:editionStmt>
+      <tei:publicationStmt>
+        <tei:distributor>
+          <tei:ref target="https://opensiddur.org">Open Siddur Project</tei:ref>
+        </tei:distributor>
+        <tei:idno type="urn">urn:x-opensiddur:text:siddur:machzor_expanded/shabbat_shuvah@machzor_expanded-opensiddur-he</tei:idno>
+        <tei:availability status="free">
+          <tei:licence target="http://www.creativecommons.org/publicdomain/zero/1.0">Creative Commons Zero (Public Domain Dedication)</tei:licence>
+        </tei:availability>
+      </tei:publicationStmt>
+      <tei:sourceDesc>
+        <tei:bibl>
+          <tei:ptr target="/machzor_expanded-opensiddur-he/index#project_source_bibl"/>
+        </tei:bibl>
+      </tei:sourceDesc>
+    </tei:fileDesc>
+  </tei:teiHeader>
+  <tei:text>
+    <tei:body>
+      <tei:div corresp="urn:x-opensiddur:text:siddur:machzor_expanded/shabbat_shuvah">
+        <tei:head>
+          <tei:foreign xml:lang="he">שַׁבַּת תְּשׁוּבָה</tei:foreign>
+          <tei:foreign xml:lang="en">Shabbat Teshuvah</tei:foreign>
+        </tei:head>
+        <tei:div corresp="urn:x-opensiddur:text:siddur:machzor_expanded/shabbat_shuvah/shacharit">
+          <tei:head>
+            <tei:foreign xml:lang="he">שַׁחֲרִית</tei:foreign>
+            <tei:foreign xml:lang="en">Morning Prayer</tei:foreign>
+          </tei:head>
+          <j:declare xml:id="shuvah_time_shacharit">
+            <tei:fs type="opensiddur:service-time">
+              <tei:f name="shaharit">
+                <tei:binary value="true"/>
+              </tei:f>
+              <tei:f name="minha">
+                <tei:binary value="false"/>
+              </tei:f>
+              <tei:f name="maariv">
+                <tei:binary value="false"/>
+              </tei:f>
+              <tei:f name="musaf">
+                <tei:binary value="false"/>
+              </tei:f>
+              <tei:f name="neila">
+                <tei:binary value="false"/>
+              </tei:f>
+              <tei:f name="slihot">
+                <tei:binary value="false"/>
+              </tei:f>
+            </tei:fs>
+          </j:declare>
+          <tei:head xml:lang="he">בִּרְכוֹת הַשַּֽׁחַר</tei:head>
+          <tei:note type="instruction" xml:lang="en">Upon entering the synagogue:</tei:note>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:mah_tovu@hasiddur_hashalem-birnbaum-1949-he"/>
+          <tei:head xml:lang="he">סֵֽדֶר עֲטִיפַת טַלִּית</tei:head>
+          <tei:note type="instruction" xml:lang="en">Before putting on the <tei:foreign xml:lang="he-Latn">tallith</tei:foreign>:</tei:note>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tallith/barkhi_nafshi@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tallith/hineni_mitattef@hasiddur_hashalem-birnbaum-1949-he"/>
+          <tei:note type="instruction" xml:lang="en">When putting on the <tei:foreign xml:lang="he-Latn">tallith</tei:foreign>:</tei:note>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tallith/lehitattef@hasiddur_hashalem-birnbaum-1949-he"/>
+          <tei:head xml:lang="he">תהלים לו, ח–יא</tei:head>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tallith/mah_yaqar@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tallith/yehi_ratzon@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:conditional xml:id="shuvah_prelim_morning_tefillin">
+            <tei:note type="instruction" xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">On weekdays, except Shabbat, Yom Tov and Tish‘ah b’Av morning; on Ḥol ha-Mo‘ed, according to the custom of wearing tefillin:</tei:note>
+            <j:all>
+              <j:none>
+                <tei:fs type="opensiddur:holiday-aggregate">
+                  <tei:f name="shabbat">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+                <tei:fs type="opensiddur:holiday-aggregate">
+                  <tei:f name="yom-tov">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+                <tei:fs type="opensiddur:holiday">
+                  <tei:f name="tisha-bav">
+                    <tei:numeric value="1"/>
+                  </tei:f>
+                </tei:fs>
+              </j:none>
+              <j:any>
+                <j:none>
+                  <tei:fs type="opensiddur:holiday-aggregate">
+                    <tei:f name="chol-hamoed">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:none>
+                <tei:fs type="opensiddur:practice">
+                  <tei:f name="tefillin-on-chol-hamoed">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:any>
+            </j:all>
+          </j:conditional>
+          <tei:head xml:lang="he">סֵֽדֶר הַנָּחַת תְּפִלִּין</tei:head>
+          <tei:note type="instruction" xml:lang="en">Meditation before putting on the tefillin</tei:note>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillin/hineni_mekhavven@hasiddur_hashalem-birnbaum-1949-he"/>
+          <tei:note type="instruction" xml:lang="en">When placing the tefillin on the left arm:</tei:note>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillin/lehanniach@hasiddur_hashalem-birnbaum-1949-he"/>
+          <tei:note type="instruction" xml:lang="en">When placing the tefillin on the forehead:</tei:note>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillin/al_mitzvat@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/barukh_shem@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillin/umechokhmatekha@hasiddur_hashalem-birnbaum-1949-he"/>
+          <tei:note type="instruction" xml:lang="en">When winding the retsuah three times round the middle finger:</tei:note>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillin/verastikh@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillin/yehi_ratzon@hasiddur_hashalem-birnbaum-1949-he"/>
+          <tei:head xml:lang="he">שמות יג, א–טז</tei:head>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillin/parashiyot@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:endConditional target="#shuvah_prelim_morning_tefillin"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:poem:adon_olam@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:poem:yigdal@hasiddur_hashalem-birnbaum-1949-he"/>
+          <tei:head xml:lang="he">מסכת ברכות יא, א; ס, ב</tei:head>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_netilat_yadayim@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:asher_yatzar@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:conditional xml:id="shuvah_torah_study_early">
+            <tei:note type="instruction">
+              <tei:seg xml:lang="he">שלא כמנהג אשכנז</tei:seg>
+              <tei:seg xml:lang="en">Outside the German rite</tei:seg>
+            </tei:note>
+            <j:none>
+              <tei:fs type="opensiddur:rite">
+                <tei:f name="german">
+                  <tei:binary value="true"/>
+                </tei:f>
+              </tei:fs>
+            </j:none>
+          </j:conditional>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/laasoq@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/vehaarev@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/asher_bachar@hasiddur_hashalem-birnbaum-1949-he"/>
+          <tei:head xml:lang="he">במדבר ו, כד–כו</tei:head>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_kohanim@hasiddur_hashalem-birnbaum-1949-he"/>
+          <tei:head xml:lang="he">פאה א, משנה א; מסכת שבת קכז, א</tei:head>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ellu_devarim@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:endConditional target="#shuvah_torah_study_early"/>
+          <tei:head xml:lang="he">מסכת ברכות ס, ב</tei:head>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:elohai_neshamah@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/lasekhvi@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/shelo_asani_goy@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/shelo_asani_aved@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:conditional xml:id="shuvah_prelim_cond_blessing_men">
+            <tei:note type="instruction" xml:lang="en">Men say:</tei:note>
+            <tei:fs type="opensiddur:person">
+              <tei:f name="gender">
+                <tei:symbol value="male"/>
+              </tei:f>
+            </tei:fs>
+          </j:conditional>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/shelo_asani_ishah@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:endConditional target="#shuvah_prelim_cond_blessing_men"/>
+          <j:conditional xml:id="shuvah_prelim_cond_blessing_women">
+            <tei:note type="instruction" xml:lang="en">Women say:</tei:note>
+            <tei:fs type="opensiddur:person">
+              <tei:f name="gender">
+                <tei:symbol value="female"/>
+              </tei:f>
+            </tei:fs>
+          </j:conditional>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/sheasani_kirtzono@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:endConditional target="#shuvah_prelim_cond_blessing_women"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/poqeach_ivrim@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/malbish_arummim@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/mattir_asurim@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/zoqef_kefufim@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/roqa_haaretz@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/sheasah_li@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/hamekhin@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/ozer_yisrael@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/oter_yisrael@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/hanoten_layaef@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/hamaavir_shenah@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/shetargilenu@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/gomel_chasadim@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/shetatzileni@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/zokhrenu@hasiddur_hashalem-birnbaum-1949-he"/>
+          <tei:head xml:lang="he">בראשית כב, א–יט</tei:head>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aqedah@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aqedah/ribbono_shel_olam@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:leolam_yehe_adam@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ribbon_kol_haolamim@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aval_anachnu@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:lefikhakh@hasiddur_hashalem-birnbaum-1949-he"/>
+          <tei:note type="instruction" xml:lang="en">Reader</tei:note>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:lefikhakh/ashreinu@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/shema_yisrael@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/barukh_shem@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:attah_hu/ad_shelo@hasiddur_hashalem-birnbaum-1949-he"/>
+          <tei:note type="instruction" xml:lang="en">Reader</tei:note>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:attah_hu/uvishuatekha@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:attah_hu/bashamayim@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:conditional xml:id="shuvah_torah_study_late">
+            <tei:note type="instruction">
+              <tei:seg xml:lang="he">כמנהג אשכנז</tei:seg>
+              <tei:seg xml:lang="en">In the German rite</tei:seg>
+            </tei:note>
+            <tei:fs type="opensiddur:rite">
+              <tei:f name="german">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:conditional>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/laasoq@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/vehaarev@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/asher_bachar@hasiddur_hashalem-birnbaum-1949-he"/>
+          <tei:head xml:lang="he">במדבר ו, כד–כו</tei:head>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_kohanim@hasiddur_hashalem-birnbaum-1949-he"/>
+          <tei:head xml:lang="he">פאה א, משנה א; מסכת שבת קכז, א</tei:head>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ellu_devarim@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:endConditional target="#shuvah_torah_study_late"/>
+          <tei:head xml:lang="he">שמות ל, יז–כא</tei:head>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/kiyyor@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/yehi_ratzon_miqdash@hasiddur_hashalem-birnbaum-1949-he"/>
+          <tei:head xml:lang="he">במדבר כח, א–ח</tei:head>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/tamid@hasiddur_hashalem-birnbaum-1949-he"/>
+          <tei:head xml:lang="he">ויקרא א, יא</tei:head>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/veshachat@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/yehi_ratzon_amirah@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/attah_hu@hasiddur_hashalem-birnbaum-1949-he"/>
+          <tei:head xml:lang="he">שמות ל, לד–לו; ל ז–ח</tei:head>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/qetoret@hasiddur_hashalem-birnbaum-1949-he"/>
+          <tei:head xml:lang="he">תלמוד בבלי, כריתות ו, א; תלמוד ירושלמי, יומא ד, ה</tei:head>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/pittum_haqetoret@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/pittum_haqetoret/rashbag@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/pittum_haqetoret/rabbi_natan@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/pittum_haqetoret/bar_kappara@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/pesuqim@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/attah_seter@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/vearvah@hasiddur_hashalem-birnbaum-1949-he"/>
+          <tei:head xml:lang="he">מסכת יומא לג, א</tei:head>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/seder_hamaarakhah@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:poem:anna_bekhoach@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/barukh_shem@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/ribbon_haolamim@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:conditional xml:id="shuvah_prelim_cond_musaf_shabbat">
+            <tei:note type="instruction" xml:lang="en">On Sabbath say:</tei:note>
+            <tei:fs type="opensiddur:holiday-aggregate">
+              <tei:f name="shabbat">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:conditional>
+          <tei:head xml:lang="he">במדבר כח, ט–י</tei:head>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/musaf/shabbat@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:endConditional target="#shuvah_prelim_cond_musaf_shabbat"/>
+          <j:conditional xml:id="shuvah_prelim_cond_musaf_rosh_chodesh">
+            <tei:note type="instruction" xml:lang="en">On Rosh Ḥodesh say:</tei:note>
+            <tei:fs type="opensiddur:holiday">
+              <tei:f name="rosh-hodesh">
+                <tei:numeric value="1" max="2"/>
+              </tei:f>
+            </tei:fs>
+          </j:conditional>
+          <tei:head xml:lang="he">במדבר כח, יא–טו</tei:head>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/musaf/rosh_chodesh@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:endConditional target="#shuvah_prelim_cond_musaf_rosh_chodesh"/>
+          <tei:head xml:lang="he">משנה זבחים, פרק ה</tei:head>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eizehu_meqoman/1@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eizehu_meqoman/2@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eizehu_meqoman/3@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eizehu_meqoman/4@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eizehu_meqoman/5@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eizehu_meqoman/6@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eizehu_meqoman/7@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eizehu_meqoman/8@hasiddur_hashalem-birnbaum-1949-he"/>
+          <tei:head xml:lang="he">ספרא, פתיחה</tei:head>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:middot/lead@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:middot/1@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:middot/2@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:middot/3@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:middot/4@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:middot/5@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:middot/6@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:middot/7@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:middot/8@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:middot/9@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:middot/10@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:middot/11@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:middot/12@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:middot/13@hasiddur_hashalem-birnbaum-1949-he"/>
+          <tei:head xml:lang="he">אבות ה, כג; מלאכי ג, ד</tei:head>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:middot/yehi_ratzon@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:conditional xml:id="shuvah_prelim_morning_study_kaddish">
+            <tei:note type="instruction" xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">When a minyan holds service:</tei:note>
+            <tei:fs type="opensiddur:quorum">
+              <tei:f name="minyan">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:conditional>
+          <tei:head xml:lang="he">קַדִּישׁ דְּרַבָּנָן</tei:head>
+          <tei:note type="instruction" xml:lang="en">Mourners:</tei:note>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/derabbanan/yitgaddal@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/derabbanan/yitbarakh@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/derabbanan/al_yisrael@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/derabbanan/yehe_shelama@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/derabbanan/oseh_shalom@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:endConditional target="#shuvah_prelim_morning_study_kaddish"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/opening@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hareini_mezammen@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:pesuqei_dezimrah/barukh_sheamar@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/hodu@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/romemu@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/vehu_rachum@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/hoshiah_et_ammekha@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/19@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/34@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/90@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/91@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/pesuqei_dezimrah/psalm_91_repeat@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/135@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/136@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/33@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/92@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/93@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/yehi_khevod@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ashrei@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/146@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/147@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/148@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/149@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/psalm_150@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/barukh_adonai@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/vayevarekh_david@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/attah_hu@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/vayyosha@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/az_yashir@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/ki_ladonai@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nishmat@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hael_betaatzumot@hasiddur_hashalem-birnbaum-1949-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/morn_open"/>
+          <j:conditional xml:id="shuvah_exp_half_before_barekhu">
+            <tei:fs type="opensiddur:quorum">
+              <tei:f name="minyan">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:conditional>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitbarakh"/>
+          <j:endConditional target="#shuvah_exp_half_before_barekhu"/>
+          <j:conditional xml:id="shuvah_barekhu_minyan">
+            <tei:fs type="opensiddur:quorum">
+              <tei:f name="minyan">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:conditional>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/barekhu"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/barekhu_yitbarakh"/>
+          <j:endConditional target="#shuvah_barekhu_minyan"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/yotzer_opening"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/or_olam_opening"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/or_olam"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/hakol_el_adon"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/lael_titbarakh"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/ofan"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/yotzer_close_ahavah"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/shema"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/emet_veyatziv"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/zulat"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/redemption"/>
+          <tei:div>
+            <tei:head>
+              <tei:foreign xml:lang="he">תפלת לחש</tei:foreign>
+              <tei:foreign xml:lang="en">Silent Amidah</tei:foreign>
+            </tei:head>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/amidah_start"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/silent_qedushat_hashem"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/amidah_middle"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/modim_start"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/modim_tail"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/sim_shalom"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/closing_amidah"/>
+          </tei:div>
+          <tei:div>
+            <tei:head>
+              <tei:foreign xml:lang="he">חזרת הש״ץ</tei:foreign>
+              <tei:foreign xml:lang="en">Cantor’s repetition</tei:foreign>
+            </tei:head>
+            <j:conditional xml:id="shuvah_exp_shacharit_repeat">
+              <j:all>
+                <tei:fs type="opensiddur:recitation">
+                  <tei:f name="repetition">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+                <tei:fs type="opensiddur:quorum">
+                  <tei:f name="minyan">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:all>
+            </j:conditional>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/amidah_start"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/repetition_qedushah"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/amidah_middle"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/modim_start"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/modim_derabbanan"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/modim_tail"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/cantor_blessing"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/sim_shalom"/>
+            <j:endConditional target="#shuvah_exp_shacharit_repeat"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:machzor_expanded/shabbat_shuvah/shacharit/torah">
+            <tei:head>
+              <tei:foreign xml:lang="he">קריאת התורה</tei:foreign>
+              <tei:foreign xml:lang="en">Torah reading</tei:foreign>
+            </tei:head>
+            <j:conditional xml:id="shuvah_exp_torah_minyan">
+              <tei:fs type="opensiddur:quorum">
+                <tei:f name="minyan">
+                  <tei:binary value="true"/>
+                </tei:f>
+              </tei:fs>
+            </j:conditional>
+            <tei:note type="instruction" xml:lang="he">מוציאים את ספר התורה.</tei:note>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:machzor_expanded/shabbat_shuvah/shacharit/torah/procession">
+              <j:conditional xml:id="shabbat_torah_public_opening">
+                <tei:note type="instruction" xml:lang="en">When a minyan holds service:</tei:note>
+                <tei:fs type="opensiddur:quorum">
+                  <tei:f name="minyan">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:conditional>
+              <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">הוצאת ספר תורה</tei:head>
+              <tei:pb n="361" ed="1949 shabbat/shacharit/torah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n385_medium.jpg"/>
+              <tei:note type="instruction" xml:lang="en">Congregation and Reader:</tei:note>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ein_kamokha@hasiddur_hashalem-birnbaum-1949-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:av_harachamim/heitivah@hasiddur_hashalem-birnbaum-1949-he"/>
+              <tei:note type="instruction" xml:lang="en">The ark is opened. Reader and Congregation:</tei:note>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/torah/opening/vayehi">
+                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/vayehi_binsoa@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/day_two/torah/torah_barukh_shenatan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              </tei:div>
+              <j:conditional xml:id="shabbat_torah_festival_opening">
+                <tei:note type="instruction" xml:lang="en">On festivals occurring on weekdays add:</tei:note>
+                <j:all>
+                  <tei:fs type="opensiddur:holiday-aggregate">
+                    <tei:f name="yom-tov">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                  </tei:fs>
+                  <j:none>
+                    <tei:fs type="opensiddur:holiday-aggregate">
+                      <tei:f name="shabbat">
+                        <tei:binary value="true"/>
+                      </tei:f>
+                    </tei:fs>
+                  </j:none>
+                </j:all>
+              </j:conditional>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shelosh_esreh_middot/torah_opening@hasiddur_hashalem-birnbaum-1949-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ribbono_shel_olam/malle_mishalot@hasiddur_hashalem-birnbaum-1949-he"/>
+              <j:endConditional target="#shabbat_torah_festival_opening"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:berikh_shemeh@hasiddur_hashalem-birnbaum-1949-he"/>
+              <tei:note type="instruction" xml:lang="en">The Reader takes the Torah and says:</tei:note>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/torah_procession@hasiddur_hashalem-birnbaum-1949-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:echad_eloheinu@hasiddur_hashalem-birnbaum-1949-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/gaddelu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <tei:note type="instruction" xml:lang="en">Congregation:</tei:note>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/torah/opening/lekha">
+                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/lekha_adonai@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              </tei:div>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hakol@hasiddur_hashalem-birnbaum-1949-he"/>
+              <tei:note type="instruction" xml:lang="en">Reader:</tei:note>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:av_harachamim/hu_yerachem@hasiddur_hashalem-birnbaum-1949-he"/>
+              <tei:note type="instruction" xml:lang="en">The Torah is placed on the desk. The Reader unrolls it and says:</tei:note>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:vayaazor@hasiddur_hashalem-birnbaum-1949-he"/>
+              <j:endConditional target="#shabbat_torah_public_opening"/>
+            </tei:div>
+            <j:conditional xml:id="shuvah_exp_torah_vayeilech">
+              <tei:note type="instruction">
+                <tei:seg xml:lang="he">פרשת וילך</tei:seg>
+                <tei:seg xml:lang="en">Vayelekh</tei:seg>
+              </tei:note>
+              <tei:fs type="opensiddur:torah-reading">
+                <tei:f name="diaspora-parsha">
+                  <tei:string>vayeilech</tei:string>
+                </tei:f>
+              </tei:fs>
+            </j:conditional>
+            <tei:div>
+              <tei:head>
+                <tei:foreign xml:lang="he">ראשון</tei:foreign>
+                <tei:foreign xml:lang="en">Aliyah 1</tei:foreign>
+              </tei:head>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/1@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/3"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </tei:div>
+            <tei:div>
+              <tei:head>
+                <tei:foreign xml:lang="he">שני</tei:foreign>
+                <tei:foreign xml:lang="en">Aliyah 2</tei:foreign>
+              </tei:head>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/4@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/6"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </tei:div>
+            <tei:div>
+              <tei:head>
+                <tei:foreign xml:lang="he">שלישי</tei:foreign>
+                <tei:foreign xml:lang="en">Aliyah 3</tei:foreign>
+              </tei:head>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/7@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/9"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </tei:div>
+            <tei:div>
+              <tei:head>
+                <tei:foreign xml:lang="he">רביעי</tei:foreign>
+                <tei:foreign xml:lang="en">Aliyah 4</tei:foreign>
+              </tei:head>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/10@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/13"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </tei:div>
+            <tei:div>
+              <tei:head>
+                <tei:foreign xml:lang="he">חמישי</tei:foreign>
+                <tei:foreign xml:lang="en">Aliyah 5</tei:foreign>
+              </tei:head>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/14@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/19"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </tei:div>
+            <tei:div>
+              <tei:head>
+                <tei:foreign xml:lang="he">ששי</tei:foreign>
+                <tei:foreign xml:lang="en">Aliyah 6</tei:foreign>
+              </tei:head>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/20@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/24"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </tei:div>
+            <tei:div>
+              <tei:head>
+                <tei:foreign xml:lang="he">שביעי</tei:foreign>
+                <tei:foreign xml:lang="en">Aliyah 7</tei:foreign>
+              </tei:head>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/25@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/30"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </tei:div>
+            <j:conditional xml:id="shuvah_exp_torah_vayeilech_half_kaddish">
+              <tei:fs type="opensiddur:quorum">
+                <tei:f name="minyan">
+                  <tei:binary value="true"/>
+                </tei:f>
+              </tei:fs>
+            </j:conditional>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitbarakh"/>
+            <j:endConditional target="#shuvah_exp_torah_vayeilech_half_kaddish"/>
+            <tei:div>
+              <tei:head>
+                <tei:foreign xml:lang="he">מפטיר</tei:foreign>
+                <tei:foreign xml:lang="en">Maftir</tei:foreign>
+              </tei:head>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/28@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/30"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </tei:div>
+            <j:endConditional target="#shuvah_exp_torah_vayeilech"/>
+            <j:conditional xml:id="shuvah_exp_torah_haazinu">
+              <tei:note type="instruction">
+                <tei:seg xml:lang="he">פרשת האזינו</tei:seg>
+                <tei:seg xml:lang="en">Haazinu</tei:seg>
+              </tei:note>
+              <tei:fs type="opensiddur:torah-reading">
+                <tei:f name="diaspora-parsha">
+                  <tei:string>haazinu</tei:string>
+                </tei:f>
+              </tei:fs>
+            </j:conditional>
+            <tei:div>
+              <tei:head>
+                <tei:foreign xml:lang="he">ראשון</tei:foreign>
+                <tei:foreign xml:lang="en">Aliyah 1</tei:foreign>
+              </tei:head>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/1@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/6"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </tei:div>
+            <tei:div>
+              <tei:head>
+                <tei:foreign xml:lang="he">שני</tei:foreign>
+                <tei:foreign xml:lang="en">Aliyah 2</tei:foreign>
+              </tei:head>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/7@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/12"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </tei:div>
+            <tei:div>
+              <tei:head>
+                <tei:foreign xml:lang="he">שלישי</tei:foreign>
+                <tei:foreign xml:lang="en">Aliyah 3</tei:foreign>
+              </tei:head>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/13@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/18"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </tei:div>
+            <tei:div>
+              <tei:head>
+                <tei:foreign xml:lang="he">רביעי</tei:foreign>
+                <tei:foreign xml:lang="en">Aliyah 4</tei:foreign>
+              </tei:head>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/19@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/28"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </tei:div>
+            <tei:div>
+              <tei:head>
+                <tei:foreign xml:lang="he">חמישי</tei:foreign>
+                <tei:foreign xml:lang="en">Aliyah 5</tei:foreign>
+              </tei:head>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/29@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/39"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </tei:div>
+            <tei:div>
+              <tei:head>
+                <tei:foreign xml:lang="he">ששי</tei:foreign>
+                <tei:foreign xml:lang="en">Aliyah 6</tei:foreign>
+              </tei:head>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/40@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/43"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </tei:div>
+            <tei:div>
+              <tei:head>
+                <tei:foreign xml:lang="he">שביעי</tei:foreign>
+                <tei:foreign xml:lang="en">Aliyah 7</tei:foreign>
+              </tei:head>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/44@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/52"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </tei:div>
+            <j:conditional xml:id="shuvah_exp_torah_haazinu_half_kaddish">
+              <tei:fs type="opensiddur:quorum">
+                <tei:f name="minyan">
+                  <tei:binary value="true"/>
+                </tei:f>
+              </tei:fs>
+            </j:conditional>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitbarakh"/>
+            <j:endConditional target="#shuvah_exp_torah_haazinu_half_kaddish"/>
+            <tei:div>
+              <tei:head>
+                <tei:foreign xml:lang="he">מפטיר</tei:foreign>
+                <tei:foreign xml:lang="en">Maftir</tei:foreign>
+              </tei:head>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/48@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/52"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </tei:div>
+            <j:endConditional target="#shuvah_exp_torah_haazinu"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/hagbah"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haftarah_before"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haftarah_hosea"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haftarah_joel"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/after_haftarah"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/congregation_prayers"/>
+            <j:endConditional target="#shuvah_exp_torah_minyan"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/ashrei"/>
+            <j:conditional xml:id="shuvah_exp_torah_return_minyan">
+              <tei:fs type="opensiddur:quorum">
+                <tei:f name="minyan">
+                  <tei:binary value="true"/>
+                </tei:f>
+              </tei:fs>
+            </j:conditional>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/torah_return"/>
+            <j:endConditional target="#shuvah_exp_torah_return_minyan"/>
+          </tei:div>
+          <j:endDeclare target="#shuvah_time_shacharit"/>
+        </tei:div>
+        <tei:div corresp="urn:x-opensiddur:text:siddur:machzor_expanded/shabbat_shuvah/musaf">
+          <tei:head>
+            <tei:foreign xml:lang="he">מוּסָף</tei:foreign>
+            <tei:foreign xml:lang="en">Musaf</tei:foreign>
+          </tei:head>
+          <j:declare xml:id="shuvah_time_musaf">
+            <tei:fs type="opensiddur:service-time">
+              <tei:f name="shaharit">
+                <tei:binary value="false"/>
+              </tei:f>
+              <tei:f name="minha">
+                <tei:binary value="false"/>
+              </tei:f>
+              <tei:f name="maariv">
+                <tei:binary value="false"/>
+              </tei:f>
+              <tei:f name="musaf">
+                <tei:binary value="true"/>
+              </tei:f>
+              <tei:f name="neila">
+                <tei:binary value="false"/>
+              </tei:f>
+              <tei:f name="slihot">
+                <tei:binary value="false"/>
+              </tei:f>
+            </tei:fs>
+          </j:declare>
+          <j:conditional xml:id="shuvah_exp_musaf_half_kaddish">
+            <tei:fs type="opensiddur:quorum">
+              <tei:f name="minyan">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:conditional>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/half_kaddish"/>
+          <j:endConditional target="#shuvah_exp_musaf_half_kaddish"/>
+          <tei:div>
+            <tei:head>
+              <tei:foreign xml:lang="he">תפלת לחש</tei:foreign>
+              <tei:foreign xml:lang="en">Silent Amidah</tei:foreign>
+            </tei:head>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/amidah_start"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/silent_qedushat_hashem"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/amidah_middle"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/modim_start"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/modim_tail"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/sim_shalom"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/closing_amidah"/>
+          </tei:div>
+          <tei:div>
+            <tei:head>
+              <tei:foreign xml:lang="he">חזרת הש״ץ</tei:foreign>
+              <tei:foreign xml:lang="en">Cantor’s repetition</tei:foreign>
+            </tei:head>
+            <j:conditional xml:id="shuvah_exp_musaf_repeat">
+              <j:all>
+                <tei:fs type="opensiddur:recitation">
+                  <tei:f name="repetition">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+                <tei:fs type="opensiddur:quorum">
+                  <tei:f name="minyan">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:all>
+            </j:conditional>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/amidah_start"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/repetition_qedushah"/>
+            <j:conditional xml:id="shuvah_expanded_musaf_poem">
+              <tei:note type="instruction">
+                <tei:seg xml:lang="he">לפי מנהג המקום</tei:seg>
+                <tei:seg xml:lang="en">Depending on congregational custom</tei:seg>
+              </tei:note>
+              <j:none>
+                <tei:fs type="opensiddur:rite">
+                  <tei:f name="frankfurt_am_main">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+                <tei:fs type="opensiddur:variant">
+                  <tei:f name="urn:x-opensiddur:condition:siddur:shabbat/musaf/shuvah/omit_eloheikhem">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:none>
+            </j:conditional>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/eloheikhem_shofet"/>
+            <j:endConditional target="#shuvah_expanded_musaf_poem"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/repetition_qedushah_close"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/amidah_middle"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/modim_start"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/modim_derabbanan"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/modim_tail"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/cantor_blessing"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/sim_shalom"/>
+            <j:endConditional target="#shuvah_exp_musaf_repeat"/>
+          </tei:div>
+          <j:conditional xml:id="shuvah_exp_musaf_complete_kaddish">
+            <tei:fs type="opensiddur:quorum">
+              <tei:f name="minyan">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:conditional>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitbarakh"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/titqabbal"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/yehe_shelama"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom"/>
+          <j:endConditional target="#shuvah_exp_musaf_complete_kaddish"/>
+          <j:conditional xml:id="shuvah_exp_musaf_mourners_kaddish">
+            <tei:fs type="opensiddur:quorum">
+              <tei:f name="minyan">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:conditional>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitbarakh"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/yehe_shelama"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom"/>
+          <j:endConditional target="#shuvah_exp_musaf_mourners_kaddish"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/conclusion/aleinu"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:poem:ein_keloheinu"/>
+          <j:endDeclare target="#shuvah_time_musaf"/>
+        </tei:div>
+        <tei:div corresp="urn:x-opensiddur:text:siddur:machzor_expanded/shabbat_shuvah/minchah">
+          <tei:head>
+            <tei:foreign xml:lang="he">מִנְחָה</tei:foreign>
+            <tei:foreign xml:lang="en">Minḥah</tei:foreign>
+          </tei:head>
+          <j:declare xml:id="shuvah_time_minchah">
+            <tei:fs type="opensiddur:service-time">
+              <tei:f name="shaharit">
+                <tei:binary value="false"/>
+              </tei:f>
+              <tei:f name="minha">
+                <tei:binary value="true"/>
+              </tei:f>
+              <tei:f name="maariv">
+                <tei:binary value="false"/>
+              </tei:f>
+              <tei:f name="musaf">
+                <tei:binary value="false"/>
+              </tei:f>
+              <tei:f name="neila">
+                <tei:binary value="false"/>
+              </tei:f>
+              <tei:f name="slihot">
+                <tei:binary value="false"/>
+              </tei:f>
+            </tei:fs>
+          </j:declare>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah/ashrei"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/conclusion/uva_letziyyon"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/vaani_tefillati"/>
+          <j:conditional xml:id="shuvah_exp_minha_torah_minyan">
+            <tei:fs type="opensiddur:quorum">
+              <tei:f name="minyan">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:conditional>
+          <tei:div>
+            <tei:head>
+              <tei:foreign xml:lang="he">קריאת התורה</tei:foreign>
+              <tei:foreign xml:lang="en">Torah reading at Minḥah</tei:foreign>
+            </tei:head>
+            <tei:note type="instruction" xml:lang="he">מוציאים את ספר התורה.</tei:note>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/vayehi_binsoa"/>
+            <j:conditional xml:id="shuvah_exp_minha_vayeilech">
+              <tei:note type="instruction">
+                <tei:seg xml:lang="he">פרשת האזינו</tei:seg>
+                <tei:seg xml:lang="en">Next Torah portion</tei:seg>
+              </tei:note>
+              <tei:fs type="opensiddur:torah-reading">
+                <tei:f name="diaspora-parsha">
+                  <tei:string>vayeilech</tei:string>
+                </tei:f>
+              </tei:fs>
+            </j:conditional>
+            <tei:div>
+              <tei:head>
+                <tei:foreign xml:lang="he">כהן</tei:foreign>
+                <tei:foreign xml:lang="en">First aliyah</tei:foreign>
+              </tei:head>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/1@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/3"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </tei:div>
+            <tei:div>
+              <tei:head>
+                <tei:foreign xml:lang="he">לוי</tei:foreign>
+                <tei:foreign xml:lang="en">Second aliyah</tei:foreign>
+              </tei:head>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/4@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/6"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </tei:div>
+            <tei:div>
+              <tei:head>
+                <tei:foreign xml:lang="he">ישראל</tei:foreign>
+                <tei:foreign xml:lang="en">Third aliyah</tei:foreign>
+              </tei:head>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/7@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/12"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </tei:div>
+            <j:endConditional target="#shuvah_exp_minha_vayeilech"/>
+            <j:conditional xml:id="shuvah_exp_minha_haazinu">
+              <tei:note type="instruction">
+                <tei:seg xml:lang="he">פרשת וזאת הברכה</tei:seg>
+                <tei:seg xml:lang="en">Next Torah portion</tei:seg>
+              </tei:note>
+              <tei:fs type="opensiddur:torah-reading">
+                <tei:f name="diaspora-parsha">
+                  <tei:string>haazinu</tei:string>
+                </tei:f>
+              </tei:fs>
+            </j:conditional>
+            <tei:div>
+              <tei:head>
+                <tei:foreign xml:lang="he">כהן</tei:foreign>
+                <tei:foreign xml:lang="en">First aliyah</tei:foreign>
+              </tei:head>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/33/1-7@tanakh-miqra_al_pi_hamasorah-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </tei:div>
+            <tei:div>
+              <tei:head>
+                <tei:foreign xml:lang="he">לוי</tei:foreign>
+                <tei:foreign xml:lang="en">Second aliyah</tei:foreign>
+              </tei:head>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/33/8-12@tanakh-miqra_al_pi_hamasorah-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </tei:div>
+            <tei:div>
+              <tei:head>
+                <tei:foreign xml:lang="he">ישראל</tei:foreign>
+                <tei:foreign xml:lang="en">Third aliyah</tei:foreign>
+              </tei:head>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/33/13-17@tanakh-miqra_al_pi_hamasorah-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </tei:div>
+            <j:endConditional target="#shuvah_exp_minha_haazinu"/>
+            <tei:note type="instruction" xml:lang="he">מחזירים את ספר התורה להיכל.</tei:note>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/torah/uvenuchoh@hasiddur_hashalem-birnbaum-1949-he"/>
+          </tei:div>
+          <j:endConditional target="#shuvah_exp_minha_torah_minyan"/>
+          <j:conditional xml:id="shuvah_exp_minha_half_kaddish">
+            <tei:fs type="opensiddur:quorum">
+              <tei:f name="minyan">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:conditional>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitbarakh"/>
+          <j:endConditional target="#shuvah_exp_minha_half_kaddish"/>
+          <tei:div>
+            <tei:head>
+              <tei:foreign xml:lang="he">תפלת לחש</tei:foreign>
+              <tei:foreign xml:lang="en">Silent Amidah</tei:foreign>
+            </tei:head>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/amidah_start"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/silent_qedushat_hashem"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/amidah_middle"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/modim_start"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/modim_tail_and_shalom"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/closing_amidah"/>
+          </tei:div>
+          <tei:div>
+            <tei:head>
+              <tei:foreign xml:lang="he">חזרת הש״ץ</tei:foreign>
+              <tei:foreign xml:lang="en">Cantor’s repetition</tei:foreign>
+            </tei:head>
+            <j:conditional xml:id="shuvah_exp_minha_repeat">
+              <j:all>
+                <tei:fs type="opensiddur:recitation">
+                  <tei:f name="repetition">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+                <tei:fs type="opensiddur:quorum">
+                  <tei:f name="minyan">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:all>
+            </j:conditional>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/amidah_start"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/repetition_qedushah"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/amidah_middle"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/modim_start"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/modim_derabbanan"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/modim_tail_and_shalom"/>
+            <j:endConditional target="#shuvah_exp_minha_repeat"/>
+          </tei:div>
+          <j:conditional xml:id="shuvah_exp_minha_complete_kaddish">
+            <tei:fs type="opensiddur:quorum">
+              <tei:f name="minyan">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:conditional>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitbarakh"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/titqabbal"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/yehe_shelama"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom"/>
+          <j:endConditional target="#shuvah_exp_minha_complete_kaddish"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/conclusion/aleinu"/>
+          <tei:note type="instruction" xml:lang="he">ואין אומרים פרקים ולא ברכי נפשי במנחה דשבת זו:</tei:note>
+          <tei:note type="instruction" xml:lang="he">לערבית מתפללין כבשארי מוצאי שבת אלא שאין אומרים ויהי
+נועם ואתה קדוש כשחל יום כפור באחד מימות החול.</tei:note>
+          <j:endDeclare target="#shuvah_time_minchah"/>
+        </tei:div>
+      </tei:div>
+    </tei:body>
+  </tei:text>
+</tei:TEI>
