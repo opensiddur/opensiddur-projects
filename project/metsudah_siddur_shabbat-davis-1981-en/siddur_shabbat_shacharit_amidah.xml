@@ -293,6 +293,12 @@
         <tei:note type="instruction" xml:lang="en">To be said by the Chazzan</tei:note>
         <j:declare xml:id="variants_12">
           <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/birkat_kohanim/regalim_amidah">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/birkat_kohanim/regalim_musaf_qedushat_hayom">
+              <tei:binary value="false"/>
+            </tei:f>
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/birkat_kohanim/shabbat_shacharit_amidah">
               <tei:binary value="true"/>
             </tei:f>
@@ -316,9 +322,6 @@
             </tei:f>
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shalom/shabbat_shacharit_amidah">
               <tei:binary value="true"/>
-            </tei:f>
-            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shalom/shabbat_musaf_amidah">
-              <tei:binary value="false"/>
             </tei:f>
           </tei:fs>
         </j:declare>
