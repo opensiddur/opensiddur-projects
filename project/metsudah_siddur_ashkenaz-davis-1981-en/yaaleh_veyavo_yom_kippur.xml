@@ -23,18 +23,10 @@
   <tei:text>
     <tei:body>
       <tei:div corresp="urn:x-opensiddur:text:prayer:yaaleh_veyavo/yom_kippur">
-        <tei:p>
-          <j:conditional xml:id="when_1">
-            <tei:fs type="opensiddur:holiday">
-              <tei:f name="yom-kippur">
-                <tei:binary value="true"/>
-              </tei:f>
-            </tei:fs>
-          </j:conditional>
-          <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:yaaleh_veyavo/yom_kippur/1"/>
-          <tei:milestone unit="phrase"/>
-          <j:endConditional target="#when_1"/>
-        </tei:p>
+        <tei:p><j:conditional xml:id="when_1"><tei:fs type="opensiddur:holiday"><tei:f name="yom-kippur"><tei:binary value="true"/></tei:f></tei:fs></j:conditional>
+<tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:yaaleh_veyavo/yom_kippur/1"/>
+<tei:milestone unit="phrase"/>
+<j:endConditional target="#when_1"/></tei:p>
       </tei:div>
     </tei:body>
   </tei:text>
