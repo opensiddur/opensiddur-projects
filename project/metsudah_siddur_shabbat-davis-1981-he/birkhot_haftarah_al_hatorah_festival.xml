@@ -28,7 +28,10 @@
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:birkhot_haftarah/al_hatorah_festival/2"/>וְעַל הַנְּ֒בִיאִים
 <tei:milestone unit="phrase"/>
 <j:endConditional target="#when_1"/>
+<j:conditional xml:id="when_2"><tei:fs type="opensiddur:holiday-aggregate"><tei:f name="shabbat"><tei:binary value="true"/></tei:f></tei:fs></j:conditional>
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:birkhot_haftarah/al_hatorah_festival/3"/>וְעַל יוֹם הַשַּׁבָּת הַזֶּה:
+<tei:milestone unit="phrase"/>
+<j:endConditional target="#when_2"/>
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:birkhot_haftarah/al_hatorah_festival/4"/>וְעַל יוֹם—
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:birkhot_haftarah/al_hatorah_festival/5"/>חַג הַמַּצּוֹת הַזֶּה:
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:birkhot_haftarah/al_hatorah_festival/6"/>חַג הַשָׁבוּעוֹת הַזֶּה:
@@ -45,15 +48,15 @@
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:birkhot_haftarah/al_hatorah_festival/17"/>בְּפִי כָּל־חַי
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:birkhot_haftarah/al_hatorah_festival/18"/>תָּמִיד לְעוֹלָם וָעֶד:
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:birkhot_haftarah/al_hatorah_festival/19"/>בָּרוּךְ אַתָּה יְהֹוָה.
-<j:conditional xml:id="when_3"><j:none><tei:fs type="opensiddur:holiday-aggregate"><tei:f name="shabbat"><tei:binary value="true"/></tei:f></tei:fs></j:none></j:conditional>
+<j:conditional xml:id="when_4"><j:none><tei:fs type="opensiddur:holiday-aggregate"><tei:f name="shabbat"><tei:binary value="true"/></tei:f></tei:fs></j:none></j:conditional>
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:birkhot_haftarah/al_hatorah_festival/20"/>מְקַדֵּשׁ יִשְׂרָאֵל וְהַזְּ֒מַנִּים:
 <tei:milestone unit="phrase"/>
-<j:endConditional target="#when_3"/>
-<j:conditional xml:id="when_2"><tei:fs type="opensiddur:holiday-aggregate"><tei:f name="shabbat"><tei:binary value="true"/></tei:f></tei:fs></j:conditional>
+<j:endConditional target="#when_4"/>
+<j:conditional xml:id="when_3"><tei:fs type="opensiddur:holiday-aggregate"><tei:f name="shabbat"><tei:binary value="true"/></tei:f></tei:fs></j:conditional>
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:birkhot_haftarah/al_hatorah_festival/21"/>מְקַדֵּשׁ הַשַּׁבָּת וְיִשְׂרָאֵל
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:birkhot_haftarah/al_hatorah_festival/22"/>וְהַזְּ֒מַנִּים:
 <tei:milestone unit="phrase"/>
-<j:endConditional target="#when_2"/></tei:p>
+<j:endConditional target="#when_3"/></tei:p>
       </tei:div>
     </tei:body>
   </tei:text>

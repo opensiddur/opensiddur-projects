@@ -24,6 +24,24 @@
     <tei:body>
       <tei:div corresp="urn:x-opensiddur:text:siddur:regalim/birkat_kohanim">
         <tei:head xml:lang="en">Birkas Kohanim</tei:head>
+        <j:conditional xml:id="when_1">
+          <tei:fs type="opensiddur:paratext">
+            <tei:f name="include">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:conditional>
+        <tei:note type="instruction" xml:lang="en">Even though the <tei:hi rend="italic">kohanim</tei:hi> are commanded to bless Israel every day (according to some authorities) nevertheless, the custom outside the Holy Land is that <tei:hi rend="italic">koha- nim</tei:hi> bless the people only during the Musaf Service of the Festivals, and the High Holidays. One reason given is that the Priestly Blessings are pronounced only in a festive atmosphere. Thus on weekdays when people are troubled with the difficul- ties of earning a livelihood, and even on the Sabbath when people are disturbed by thoughts of their economic plight, the blessings are not pronounced.</tei:note>
+        <j:endConditional target="#when_1"/>
+        <j:conditional xml:id="when_2">
+          <tei:fs type="opensiddur:paratext">
+            <tei:f name="include">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:conditional>
+        <tei:note type="instruction" xml:lang="en">During the Musaf Service of the Festivals, however, which precedes the festive meal of the holiday, a joyous atmosphere does prevail and the Priestly Blessing is pronounced.</tei:note>
+        <j:endConditional target="#when_2"/>
         <tei:note type="instruction" xml:lang="en">The following prayer is said silently by the Kohanim.</tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon_shetehi_haberakhah_hazot"/>
         <tei:note type="instruction" xml:lang="en">The Chazzan<tei:hi rend="italic"> then says:</tei:hi></tei:note>

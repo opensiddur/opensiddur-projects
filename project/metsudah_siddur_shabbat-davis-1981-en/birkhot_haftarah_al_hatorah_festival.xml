@@ -28,8 +28,10 @@
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:birkhot_haftarah/al_hatorah_festival/2"/>for the Prophets.
 <tei:milestone unit="phrase"/>
 <j:endConditional target="#when_1"/>
-<tei:note type="instruction" xml:lang="en">(If a Yom Tov occurs on Shabbos add:</tei:note>
+<j:conditional xml:id="when_2"><tei:note type="instruction" xml:lang="en">(If a Yom Tov occurs on Shabbos add:</tei:note><tei:fs type="opensiddur:holiday-aggregate"><tei:f name="shabbat"><tei:binary value="true"/></tei:f></tei:fs></j:conditional>
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:birkhot_haftarah/al_hatorah_festival/3"/>for this Sabbath Day)
+<tei:milestone unit="phrase"/>
+<j:endConditional target="#when_2"/>
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:birkhot_haftarah/al_hatorah_festival/4"/>and for this day of (<tei:hi rend="italic">choose the appropriate one</tei:hi>:)
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:birkhot_haftarah/al_hatorah_festival/5"/>the Festival of Matzos
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:birkhot_haftarah/al_hatorah_festival/6"/>the Festival of Shavuous
@@ -46,15 +48,15 @@
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:birkhot_haftarah/al_hatorah_festival/17"/>by the mouth of all the living
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:birkhot_haftarah/al_hatorah_festival/18"/>continually forever.
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:birkhot_haftarah/al_hatorah_festival/19"/>Blessed are You, Adonoy,
-<j:conditional xml:id="when_3"><j:none><tei:fs type="opensiddur:holiday-aggregate"><tei:f name="shabbat"><tei:binary value="true"/></tei:f></tei:fs></j:none></j:conditional>
+<j:conditional xml:id="when_4"><j:none><tei:fs type="opensiddur:holiday-aggregate"><tei:f name="shabbat"><tei:binary value="true"/></tei:f></tei:fs></j:none></j:conditional>
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:birkhot_haftarah/al_hatorah_festival/20"/>Sanctifier of Israel and the Seasons.
 <tei:milestone unit="phrase"/>
-<j:endConditional target="#when_3"/>
-<j:conditional xml:id="when_2"><tei:note type="instruction" xml:lang="en">(On Shabbos and Yom Tov say:</tei:note><tei:fs type="opensiddur:holiday-aggregate"><tei:f name="shabbat"><tei:binary value="true"/></tei:f></tei:fs></j:conditional>
+<j:endConditional target="#when_4"/>
+<j:conditional xml:id="when_3"><tei:note type="instruction" xml:lang="en">(On Shabbos and Yom Tov say:</tei:note><tei:fs type="opensiddur:holiday-aggregate"><tei:f name="shabbat"><tei:binary value="true"/></tei:f></tei:fs></j:conditional>
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:birkhot_haftarah/al_hatorah_festival/21"/>Sanctifier of Shabbos and Israel
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:birkhot_haftarah/al_hatorah_festival/22"/>and the Seasons.)
 <tei:milestone unit="phrase"/>
-<j:endConditional target="#when_2"/></tei:p>
+<j:endConditional target="#when_3"/></tei:p>
       </tei:div>
     </tei:body>
   </tei:text>
