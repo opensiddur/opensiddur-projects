@@ -1,0 +1,269 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<tei:TEI xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:j="http://jewishliturgy.org/ns/jlptei/2" xml:lang="he">
+  <tei:teiHeader>
+    <tei:fileDesc>
+      <tei:titleStmt>
+        <tei:title type="main">Second-day afternoon prayer</tei:title>
+        <tei:respStmt>
+          <tei:resp key="trc">AI-assisted image transcription</tei:resp>
+          <tei:name ref="urn:x-opensiddur:contributor:opensiddur.org/codex">Codex</tei:name>
+        </tei:respStmt>
+        <tei:respStmt>
+          <tei:resp key="mrk">JLPTEI markup</tei:resp>
+          <tei:name ref="urn:x-opensiddur:contributor:opensiddur.org/codex">Codex</tei:name>
+        </tei:respStmt>
+      </tei:titleStmt>
+      <tei:editionStmt>
+        <tei:edition>JLPTEI source witness. Exact review scope and complete-scan acceptance are recorded in sources/marmorstein_rosh_hashanah_2/batches/.</tei:edition>
+      </tei:editionStmt>
+      <tei:publicationStmt>
+        <tei:distributor>
+          <tei:ref target="https://opensiddur.org">Open Siddur Project</tei:ref>
+        </tei:distributor>
+        <tei:idno type="urn">urn:x-opensiddur:text:siddur:machzor_expanded/rosh_hashanah/day_two/minchah@machzor_expanded-opensiddur-he</tei:idno>
+        <tei:availability status="free">
+          <tei:licence target="http://www.creativecommons.org/publicdomain/zero/1.0">Creative Commons Zero (Public Domain Dedication)</tei:licence>
+        </tei:availability>
+      </tei:publicationStmt>
+      <tei:sourceDesc>
+        <tei:bibl>
+          <tei:ptr target="/machzor_expanded-opensiddur-he/index#project_source_bibl"/>
+        </tei:bibl>
+      </tei:sourceDesc>
+    </tei:fileDesc>
+  </tei:teiHeader>
+  <tei:text>
+    <tei:body>
+      <tei:div corresp="urn:x-opensiddur:text:siddur:machzor_expanded/rosh_hashanah/day_two/minchah">
+        <tei:head xml:lang="he">תְּפִלַּת מִנְחָה לְיוֹם שֵׁנִי שֶׁל רֹאשׁ הַשָּׁנָה</tei:head>
+        <tei:head xml:lang="en">Second-day afternoon prayer</tei:head>
+        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah/ashrei"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/conclusion/uva_letziyyon"/>
+        <j:conditional xml:id="rh2_minha_half_qaddish">
+          <tei:fs type="opensiddur:quorum">
+            <tei:f name="minyan">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:conditional>
+        <tei:note type="instruction" xml:lang="en">The reader says half Kaddish.</tei:note>
+        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah/kaddish_preface"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah/half_kaddish"/>
+        <j:endConditional target="#rh2_minha_half_qaddish"/>
+        <tei:div xml:id="rh2_minha_silent_amidah">
+          <tei:div>
+            <j:declare xml:id="rh2_minha_silent_amidah_settings">
+              <tei:fs type="opensiddur:recitation">
+                <tei:f name="silent">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="repetition">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+            </j:declare>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/adonai_sefatai"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/avot"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/gevurot"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/qedushat_hashem"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/qedushat_hayom"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/avodah"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/hodaah"/>
+            <j:declare xml:id="shacharit_amidah_sim_shalom_printed_wording_69">
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shalom/sim_shalom/heidenheim_1965_printing_1/earlier">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shalom/sim_shalom/heidenheim_1965_printing_1/kohanim_appendix">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+            </j:declare>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/shalom"/>
+            <j:endDeclare target="#shacharit_amidah_sim_shalom_printed_wording_69"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/elohai_netzor"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/yehi_ratzon_temple"/>
+            <j:endDeclare target="#rh2_minha_silent_amidah_settings"/>
+          </tei:div>
+        </tei:div>
+        <tei:div xml:id="rh2_minha_repeated_amidah">
+          <j:conditional xml:id="rh2_minha_repeated_amidah_condition">
+            <j:all>
+              <tei:fs type="opensiddur:quorum">
+                <tei:f name="minyan">
+                  <tei:binary value="true"/>
+                </tei:f>
+              </tei:fs>
+            </j:all>
+          </j:conditional>
+          <tei:div>
+            <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/reader" xml:lang="he">חזן</tei:note>
+            <j:declare xml:id="rh2_minha_repeated_amidah_settings">
+              <tei:fs type="opensiddur:recitation">
+                <tei:f name="silent">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="repetition">
+                  <tei:binary value="true"/>
+                </tei:f>
+              </tei:fs>
+            </j:declare>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/avot"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/gevurot"/>
+            <tei:div xml:id="rh2_minha_qedushah">
+              <tei:div>
+                <j:declare xml:id="rh2_minha_qedushah_settings">
+                  <tei:fs type="opensiddur:variant">
+                    <tei:f name="urn:x-opensiddur:condition:prayer:amidah/qedushah/qadosh/haaretz_without_meteg">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:amidah/qedushah/qadosh/haaretz_with_meteg">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:amidah/qedushah/barukh_kevod/kevod_name_with_maqaf">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:amidah/qedushah/barukh_kevod/kevod_name_without_maqaf">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:amidah/qedushah/ledor_vador/dor_plene">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:amidah/qedushah/ledor_vador/dor_defective">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:declare>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/neqaddesh"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/qadosh"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/leummatam"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/barukh_kevod"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/uvedivrei"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/yimlokh"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/ledor_vador"/>
+                <j:endDeclare target="#rh2_minha_qedushah_settings"/>
+              </tei:div>
+            </tei:div>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/qedushat_hashem/uvekhen_ten_pachdekha" targetEnd="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/qedushat_hashem/qadosh_attah"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/qedushat_hayom"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/avodah"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/hodaah/modim"/>
+            <tei:div xml:id="rh2_minha_modim_congregation">
+              <tei:div>
+                <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" xml:lang="he">קהל</tei:note>
+                <j:declare xml:id="canonical_caller_wording_31">
+                  <tei:fs type="opensiddur:variant">
+                    <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim_derabbanan/heidenheim_1965_printing_1/earlier">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim_derabbanan/heidenheim_1965_printing_1/kohanim_appendix">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim_derabbanan/heidenheim_1965_printing_2/earlier">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim_derabbanan/heidenheim_1965_printing_2/kohanim_appendix">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:declare>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim_derabbanan@prayerbook_for_the_new_year-heidenheim-1965-he"/>
+                <j:endDeclare target="#canonical_caller_wording_31"/>
+              </tei:div>
+            </tei:div>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/hodaah/veal_kullam" targetEnd="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/hodaah/vekhol_hachayyim"/>
+            <j:declare xml:id="shacharit_amidah_sim_shalom_printed_wording_72">
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shalom/sim_shalom/heidenheim_1965_printing_1/earlier">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shalom/sim_shalom/heidenheim_1965_printing_1/kohanim_appendix">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+            </j:declare>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/shalom"/>
+            <j:endDeclare target="#shacharit_amidah_sim_shalom_printed_wording_72"/>
+            <j:endDeclare target="#rh2_minha_repeated_amidah_settings"/>
+          </tei:div>
+          <j:endConditional target="#rh2_minha_repeated_amidah_condition"/>
+        </tei:div>
+        <j:conditional xml:id="rh2_minha_avinu_not_friday">
+          <tei:note type="instruction">
+            <tei:seg xml:lang="he">לא ביום ששי</tei:seg>
+            <tei:seg xml:lang="en">Not on Friday</tei:seg>
+          </tei:note>
+          <j:none>
+            <tei:fs type="opensiddur:day-of-week">
+              <tei:f name="hebrew-day">
+                <tei:numeric value="6"/>
+              </tei:f>
+            </tei:fs>
+          </j:none>
+        </j:conditional>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:avinu_malkenu"/>
+        <j:endConditional target="#rh2_minha_avinu_not_friday"/>
+        <tei:div xml:id="rh2_minha_full_kaddish">
+          <j:conditional xml:id="rh2_minha_full_kaddish_condition">
+            <j:all>
+              <tei:fs type="opensiddur:quorum">
+                <tei:f name="minyan">
+                  <tei:binary value="true"/>
+                </tei:f>
+              </tei:fs>
+            </j:all>
+          </j:conditional>
+          <tei:div>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/conclusion/full_kaddish"/>
+          </tei:div>
+          <j:endConditional target="#rh2_minha_full_kaddish_condition"/>
+        </tei:div>
+        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/conclusion/aleinu"/>
+        <tei:div xml:id="rh2_minha_mourner_kaddish">
+          <j:conditional xml:id="rh2_minha_mourner_kaddish_condition">
+            <j:all>
+              <tei:fs type="opensiddur:quorum">
+                <tei:f name="minyan">
+                  <tei:binary value="true"/>
+                </tei:f>
+              </tei:fs>
+            </j:all>
+          </j:conditional>
+          <tei:div>
+            <tei:div xml:id="section_closing_yatom_occurrence_4">
+              <j:conditional xml:id="section_closing_yatom_occurrence_4_condition">
+                <j:all>
+                  <tei:fs type="opensiddur:quorum">
+                    <tei:f name="minyan">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:all>
+              </j:conditional>
+              <tei:div>
+                <tei:note type="description" xml:lang="he">אבלים</tei:note>
+                <j:declare xml:id="section_closing_yatom_occurrence_4_settings">
+                  <tei:fs type="opensiddur:holiday-aggregate">
+                    <tei:f name="aseret-ymei-tshuva">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:declare>
+                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/hosafot/kaddish/preface"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitbarakh"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/yehe_shelama"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom"/>
+                <j:endDeclare target="#section_closing_yatom_occurrence_4_settings"/>
+              </tei:div>
+              <j:endConditional target="#section_closing_yatom_occurrence_4_condition"/>
+            </tei:div>
+          </tei:div>
+          <j:endConditional target="#rh2_minha_mourner_kaddish_condition"/>
+        </tei:div>
+        <tei:note type="instruction" xml:lang="he">לערבית מוצאי ר״ה מבדילים בתפלה ועל הכוס כבשאר מי״ט. ואם הוא שבת מתפללים כבשארי שבתות, ואומרים בברכה מעין שבע המלך הקדוש.</tei:note>
+      </tei:div>
+    </tei:body>
+  </tei:text>
+</tei:TEI>

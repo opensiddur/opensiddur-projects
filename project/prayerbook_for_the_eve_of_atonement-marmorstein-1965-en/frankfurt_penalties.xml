@@ -1,0 +1,77 @@
+<tei:TEI xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:j="http://jewishliturgy.org/ns/jlptei/2" xml:lang="en">
+  <tei:teiHeader>
+    <tei:fileDesc>
+      <tei:titleStmt>
+        <tei:title type="main" xml:lang="en">Frankfurt confession order</tei:title>
+        <tei:respStmt>
+          <tei:resp key="trc">AI-assisted image transcription</tei:resp>
+          <tei:name ref="urn:x-opensiddur:contributor:opensiddur.org/codex">Codex</tei:name>
+        </tei:respStmt>
+        <tei:respStmt>
+          <tei:resp key="mrk">JLPTEI markup</tei:resp>
+          <tei:name ref="urn:x-opensiddur:contributor:opensiddur.org/codex">Codex</tei:name>
+        </tei:respStmt>
+      </tei:titleStmt>
+      <tei:editionStmt>
+        <tei:edition>Lower alternative band of printed page 14.</tei:edition>
+      </tei:editionStmt>
+      <tei:publicationStmt>
+        <tei:distributor>
+          <tei:ref target="https://opensiddur.org">Open Siddur Project</tei:ref>
+        </tei:distributor>
+        <tei:idno type="urn">urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/frankfurt_penalties@prayerbook_for_the_eve_of_atonement-marmorstein-1965-en</tei:idno>
+        <tei:availability status="free">
+          <tei:licence target="http://www.creativecommons.org/publicdomain/zero/1.0">Creative Commons Zero (Public Domain Dedication)</tei:licence>
+        </tei:availability>
+      </tei:publicationStmt>
+      <tei:sourceDesc>
+        <tei:bibl>
+          <tei:ptr target="/prayerbook_for_the_eve_of_atonement-marmorstein-1965-en/index#eve_source_bibl"/>
+        </tei:bibl>
+      </tei:sourceDesc>
+    </tei:fileDesc>
+  </tei:teiHeader>
+  <tei:text>
+    <tei:body>
+      <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/frankfurt_penalties">
+        <j:conditional xml:id="eve_diplomatic_frankfurt_penalties_title">
+          <tei:fs type="opensiddur:paratext">
+            <tei:f name="performance-rubrics">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:conditional>
+        <tei:p xml:id="frankfurt_penalties_title">
+          <tei:note type="instruction" xml:lang="en"><tei:milestone unit="rubric" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/frankfurt_penalties_title"/>(In Frankfurt a. M. and several congregations the following order is said:)<tei:milestone unit="rubric"/></tei:note>
+        </tei:p>
+        <j:endConditional target="#eve_diplomatic_frankfurt_penalties_title"/>
+        <tei:p xml:id="frankfurt_penalties_1"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/frankfurt_penalties_1"/>And for the sins for which we owe a guilt-offering<tei:milestone unit="stanza"/></tei:p>
+        <tei:p xml:id="frankfurt_penalties_2"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/frankfurt_penalties_2"/>And for the sins for which we owe a guilt-offering for doubtful offences<tei:milestone unit="stanza"/></tei:p>
+        <tei:p xml:id="frankfurt_penalties_3"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/frankfurt_penalties_3"/>And for the sins for which we have incurred extermination<tei:milestone unit="stanza"/></tei:p>
+        <tei:p xml:id="frankfurt_penalties_4"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/frankfurt_penalties_4"/>And for the sins for which we have incurred death at the hands of Heaven<tei:milestone unit="stanza"/></tei:p>
+        <tei:p xml:id="frankfurt_penalties_5"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/frankfurt_penalties_5"/>And for the sins for which we have incurred forty blows<tei:milestone unit="stanza"/></tei:p>
+        <tei:p xml:id="frankfurt_penalties_6"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/frankfurt_penalties_6"/>And for the sins for which we have incurred blows of chastisement<tei:milestone unit="stanza"/></tei:p>
+        <j:conditional xml:id="eve_diplomatic_frankfurt_penalties_7">
+          <tei:fs type="opensiddur:paratext">
+            <tei:f name="performance-rubrics">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:conditional>
+        <tei:p xml:id="frankfurt_penalties_7">
+          <tei:note type="instruction" xml:lang="en"><tei:milestone unit="rubric" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/frankfurt_penalties_7"/>And for all these, etc.<tei:milestone unit="rubric"/></tei:note>
+        </tei:p>
+        <j:endConditional target="#eve_diplomatic_frankfurt_penalties_7"/>
+        <j:conditional xml:id="eve_expanded_frankfurt_penalties_7">
+          <tei:fs type="opensiddur:paratext">
+            <tei:f name="performance-rubrics">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:conditional>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_chet/refrain@prayerbook_for_the_eve_of_atonement-marmorstein-1965-en"/>
+        <j:endConditional target="#eve_expanded_frankfurt_penalties_7"/>
+      </tei:div>
+    </tei:body>
+  </tei:text>
+</tei:TEI>

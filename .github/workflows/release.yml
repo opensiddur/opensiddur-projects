@@ -13,7 +13,7 @@ name: Release
 
 on:
   schedule:
-    - cron: '0 0 1 * *'
+    - cron: '0 0 15 * *'
   workflow_dispatch:
     inputs:
       force:
@@ -39,6 +39,8 @@ concurrency:
 jobs:
   release:
     uses: opensiddur/opensiddur-processor/.github/workflows/release-projects.yml@main
+    secrets:
+      OPENSIDDUR_IMPORT_TOKEN: ${{ secrets.OPENSIDDUR_IMPORT_TOKEN }}
     with:
       force: ${{ inputs.force == true }}
       tag: ${{ inputs.tag }}
