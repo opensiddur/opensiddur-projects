@@ -25,9 +25,58 @@
       <tei:div corresp="urn:x-opensiddur:text:siddur:chol/minchah/shemoneh_esreh/geullah">
         <tei:head xml:lang="en">Redemption</tei:head>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/geullah"/>
-        <tei:note type="instruction" xml:lang="en">
-          <tei:hi rend="italic">(On Fast Days, the Chazzan says “Answer us” and concludes, “Blessed are ... Who responds at times of trouble.”)</tei:hi>
-        </tei:note>
+        <j:conditional xml:id="when_1">
+          <tei:note type="instruction" xml:lang="en">
+            <tei:hi rend="italic">(On Fast Days, the Chazzan says “Answer us” and concludes, “Blessed are ... Who responds at times of trouble.”)</tei:hi>
+          </tei:note>
+          <j:all>
+            <j:any>
+              <j:all>
+                <tei:fs type="opensiddur:holiday-aggregate">
+                  <tei:f name="minor-fast">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+                <tei:fs type="opensiddur:service-time">
+                  <tei:f name="shaharit">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:all>
+              <j:all>
+                <j:any>
+                  <tei:fs type="opensiddur:holiday-aggregate">
+                    <tei:f name="minor-fast">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                  </tei:fs>
+                  <tei:fs type="opensiddur:holiday">
+                    <tei:f name="tisha-bav">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:any>
+                <tei:fs type="opensiddur:service-time">
+                  <tei:f name="minha">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:all>
+            </j:any>
+            <tei:fs type="opensiddur:recitation">
+              <tei:f name="repetition">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+            <tei:fs type="opensiddur:quorum">
+              <tei:f name="minyan">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:all>
+        </j:conditional>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/aneinu/opening"/>
+        <j:endConditional target="#when_1"/>
       </tei:div>
     </tei:body>
   </tei:text>

@@ -143,6 +143,56 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/teshuvah"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/selichah"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/geullah"/>
+        <j:conditional xml:id="when_2">
+          <j:all>
+            <j:any>
+              <j:all>
+                <tei:fs type="opensiddur:holiday-aggregate">
+                  <tei:f name="minor-fast">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+                <tei:fs type="opensiddur:service-time">
+                  <tei:f name="shaharit">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:all>
+              <j:all>
+                <j:any>
+                  <tei:fs type="opensiddur:holiday-aggregate">
+                    <tei:f name="minor-fast">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                  </tei:fs>
+                  <tei:fs type="opensiddur:holiday">
+                    <tei:f name="tisha-bav">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:any>
+                <tei:fs type="opensiddur:service-time">
+                  <tei:f name="minha">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:all>
+            </j:any>
+            <tei:fs type="opensiddur:recitation">
+              <tei:f name="repetition">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+            <tei:fs type="opensiddur:quorum">
+              <tei:f name="minyan">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:all>
+        </j:conditional>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/aneinu/opening"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/aneinu/seal"/>
+        <j:endConditional target="#when_2"/>
         <j:declare xml:id="variants_8">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/refuah/chol_minchah_shemoneh_esreh">
@@ -204,8 +254,36 @@
         <j:endDeclare target="#variants_12"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/david"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/tefillah/opening"/>
+        <j:conditional xml:id="when_3">
+          <j:all>
+            <j:all>
+              <j:any>
+                <tei:fs type="opensiddur:holiday-aggregate">
+                  <tei:f name="minor-fast">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+                <tei:fs type="opensiddur:holiday">
+                  <tei:f name="tisha-bav">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:any>
+              <tei:fs type="opensiddur:service-time">
+                <tei:f name="minha">
+                  <tei:binary value="true"/>
+                </tei:f>
+              </tei:fs>
+            </j:all>
+            <tei:fs type="opensiddur:recitation">
+              <tei:f name="repetition">
+                <tei:binary value="false"/>
+              </tei:f>
+            </tei:fs>
+          </j:all>
+        </j:conditional>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/aneinu/opening"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/aneinu/seal"/>
+        <j:endConditional target="#when_3"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/tefillah/seal"/>
         <j:declare xml:id="variants_13">
           <tei:fs type="opensiddur:variant">
@@ -219,7 +297,7 @@
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/retzeh"/>
         <j:endDeclare target="#variants_13"/>
-        <j:conditional xml:id="when_2">
+        <j:conditional xml:id="when_4">
           <j:any>
             <tei:fs type="opensiddur:holiday">
               <tei:f name="rosh-hodesh">
@@ -248,7 +326,7 @@
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yaaleh_veyavo"/>
         <j:endDeclare target="#variants_14"/>
-        <j:endConditional target="#when_2"/>
+        <j:endConditional target="#when_4"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/vetechezeinah"/>
         <j:declare xml:id="variants_15">
           <tei:fs type="opensiddur:variant">
@@ -262,7 +340,7 @@
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim"/>
         <j:endDeclare target="#variants_15"/>
-        <j:conditional xml:id="when_3">
+        <j:conditional xml:id="when_5">
           <j:all>
             <tei:fs type="opensiddur:recitation">
               <tei:f name="repetition">
@@ -277,8 +355,8 @@
           </j:all>
         </j:conditional>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim_derabbanan"/>
-        <j:endConditional target="#when_3"/>
-        <j:conditional xml:id="when_4">
+        <j:endConditional target="#when_5"/>
+        <j:conditional xml:id="when_6">
           <j:any>
             <tei:fs type="opensiddur:holiday">
               <tei:f name="hanukkah">
@@ -293,8 +371,8 @@
           </j:any>
         </j:conditional>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hanissim"/>
-        <j:endConditional target="#when_4"/>
-        <j:conditional xml:id="when_5">
+        <j:endConditional target="#when_6"/>
+        <j:conditional xml:id="when_7">
           <tei:fs type="opensiddur:holiday">
             <tei:f name="hanukkah">
               <tei:binary value="true"/>
@@ -302,8 +380,8 @@
           </tei:fs>
         </j:conditional>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hanissim/chanukah/bimei"/>
-        <j:endConditional target="#when_5"/>
-        <j:conditional xml:id="when_6">
+        <j:endConditional target="#when_7"/>
+        <j:conditional xml:id="when_8">
           <tei:fs type="opensiddur:holiday">
             <tei:f name="purim-observed">
               <tei:binary value="true"/>
@@ -311,11 +389,11 @@
           </tei:fs>
         </j:conditional>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hanissim/purim/bimei"/>
-        <j:endConditional target="#when_6"/>
+        <j:endConditional target="#when_8"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/veal_kullam"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/ukhetov"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha"/>
-        <j:conditional xml:id="when_7">
+        <j:conditional xml:id="when_9">
           <j:any>
             <tei:fs type="opensiddur:holiday-aggregate">
               <tei:f name="minor-fast">
@@ -341,7 +419,7 @@
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/birkat_kohanim"/>
         <j:endDeclare target="#variants_16"/>
-        <j:endConditional target="#when_7"/>
+        <j:endConditional target="#when_9"/>
         <j:declare xml:id="variants_17">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shalom/chol_arvit_shemoneh_esreh">

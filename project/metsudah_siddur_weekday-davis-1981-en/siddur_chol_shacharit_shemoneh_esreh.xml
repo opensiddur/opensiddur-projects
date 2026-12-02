@@ -159,7 +159,57 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/teshuvah"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/selichah"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/geullah"/>
-        <tei:note type="instruction" xml:lang="en">(On Fast Days, the Chazzan says "Answer us" and concludes, "Blessed are ... Who responds at times of trouble.")</tei:note>
+        <j:conditional xml:id="when_2">
+          <tei:note type="instruction" xml:lang="en">(On Fast Days, the Chazzan says "Answer us" and concludes, "Blessed are ... Who responds at times of trouble.")</tei:note>
+          <j:all>
+            <j:any>
+              <j:all>
+                <tei:fs type="opensiddur:holiday-aggregate">
+                  <tei:f name="minor-fast">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+                <tei:fs type="opensiddur:service-time">
+                  <tei:f name="shaharit">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:all>
+              <j:all>
+                <j:any>
+                  <tei:fs type="opensiddur:holiday-aggregate">
+                    <tei:f name="minor-fast">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                  </tei:fs>
+                  <tei:fs type="opensiddur:holiday">
+                    <tei:f name="tisha-bav">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:any>
+                <tei:fs type="opensiddur:service-time">
+                  <tei:f name="minha">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:all>
+            </j:any>
+            <tei:fs type="opensiddur:recitation">
+              <tei:f name="repetition">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+            <tei:fs type="opensiddur:quorum">
+              <tei:f name="minyan">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:all>
+        </j:conditional>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/aneinu/opening"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/aneinu/seal"/>
+        <j:endConditional target="#when_2"/>
         <j:declare xml:id="variants_8">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/refuah/chol_minchah_shemoneh_esreh">
@@ -236,7 +286,7 @@
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/retzeh"/>
         <j:endDeclare target="#variants_13"/>
-        <j:conditional xml:id="when_2">
+        <j:conditional xml:id="when_3">
           <tei:note type="instruction" xml:lang="en">
             <tei:hi rend="italic">On regular weekdays continue, "And may our eyes". On Rosh Chodesh and on Chol HaMoed, the following prayer is added:</tei:hi>
           </tei:note>
@@ -268,7 +318,7 @@
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yaaleh_veyavo"/>
         <j:endDeclare target="#variants_14"/>
-        <j:endConditional target="#when_2"/>
+        <j:endConditional target="#when_3"/>
         <tei:note type="instruction" xml:lang="en">If you forgot to say this at Shacharis, (the Morning Service) or at Mincha (the Afternoon Service), but realized your omission before saying מוֹדִים, "We are thankful," you should say it at that time and continue with מוֹדִים.</tei:note>
         <tei:note type="instruction" xml:lang="en">If you became aware of your omission after saying "מוֹדִים" "We are thankful," but before concluding the Shemoneh Esrei [and taking three steps backwards], start again from רְצֵה, "Be pleased." If you had completed the Shemoneh Esrei and then remembered, you must repeat the entire Shemoneh Esrei from the beginning.</tei:note>
         <tei:note type="instruction" xml:lang="en">If you are in doubt, follow the same procedure as above.</tei:note>
@@ -287,7 +337,7 @@
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim"/>
         <j:endDeclare target="#variants_15"/>
-        <j:conditional xml:id="when_3">
+        <j:conditional xml:id="when_4">
           <tei:note type="instruction" xml:lang="en">(When the Chazzan repeats the <tei:hi rend="italic">Shemoneh Esrei</tei:hi> and says, "Who returns His Divine Presence to Zion", the congregation responds by saying "Amein" and then the following prayer.)</tei:note>
           <j:all>
             <tei:fs type="opensiddur:recitation">
@@ -304,8 +354,8 @@
         </j:conditional>
         <tei:anchor xml:id="note_1"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim_derabbanan"/>
-        <j:endConditional target="#when_3"/>
-        <j:conditional xml:id="when_4">
+        <j:endConditional target="#when_4"/>
+        <j:conditional xml:id="when_5">
           <tei:note type="instruction" xml:lang="en">(On Chanukah and Purim the following prayer is added. If you omitted it, you need not repeat the Shemoneh Esrei. If, however, you became aware of your omission before concluding the blessing, you should say it at that time, and conclude by saying, "וְעַל כֻּלָּם, and for all the foregoing.")</tei:note>
           <j:any>
             <tei:fs type="opensiddur:holiday">
@@ -321,8 +371,8 @@
           </j:any>
         </j:conditional>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hanissim"/>
-        <j:endConditional target="#when_4"/>
-        <j:conditional xml:id="when_5">
+        <j:endConditional target="#when_5"/>
+        <j:conditional xml:id="when_6">
           <tei:note type="instruction" xml:lang="en">
             <tei:hi rend="italic">On Chanukah:</tei:hi>
           </tei:note>
@@ -333,8 +383,8 @@
           </tei:fs>
         </j:conditional>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hanissim/chanukah/bimei"/>
-        <j:endConditional target="#when_5"/>
-        <j:conditional xml:id="when_6">
+        <j:endConditional target="#when_6"/>
+        <j:conditional xml:id="when_7">
           <tei:note type="instruction" xml:lang="en">
             <tei:hi rend="italic">On Purim:</tei:hi>
           </tei:note>
@@ -345,7 +395,7 @@
           </tei:fs>
         </j:conditional>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hanissim/purim/bimei"/>
-        <j:endConditional target="#when_6"/>
+        <j:endConditional target="#when_7"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/veal_kullam"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/ukhetov"/>
         <tei:note type="instruction" xml:lang="en">If you forget to say this, you need not go back and repeat it. If you became aware of the omission before concluding the blessing, you can say it at that time.</tei:note>
