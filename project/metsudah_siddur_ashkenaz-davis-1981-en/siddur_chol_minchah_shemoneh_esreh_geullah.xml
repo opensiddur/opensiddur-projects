@@ -26,9 +26,6 @@
         <tei:head xml:lang="en">Redemption</tei:head>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/geullah"/>
         <j:conditional xml:id="when_1">
-          <tei:note type="instruction" xml:lang="en">
-            <tei:hi rend="italic">(On Fast Days, the Chazzan says “Answer us” and concludes, “Blessed are ... Who responds at times of trouble.”)</tei:hi>
-          </tei:note>
           <j:all>
             <j:any>
               <j:all>
@@ -75,6 +72,9 @@
             </tei:fs>
           </j:all>
         </j:conditional>
+        <tei:note type="instruction" xml:lang="en">
+          <tei:hi rend="italic">(On Fast Days, the Chazzan says “Answer us” and concludes, “Blessed are ... Who responds at times of trouble.”)</tei:hi>
+        </tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/aneinu/opening"/>
         <j:endConditional target="#when_1"/>
       </tei:div>

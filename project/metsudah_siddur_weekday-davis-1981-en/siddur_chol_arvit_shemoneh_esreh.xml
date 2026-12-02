@@ -87,7 +87,6 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/selichah"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/geullah"/>
         <j:conditional xml:id="when_1">
-          <tei:note type="instruction" xml:lang="en">(On Fast Days, the Chazzan says “Answer us” which is on page 000 and concludes, “Blessed are . . . Who responds at times of trouble.”)</tei:note>
           <j:all>
             <j:any>
               <j:all>
@@ -134,8 +133,7 @@
             </tei:fs>
           </j:all>
         </j:conditional>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/aneinu/opening"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/aneinu/seal"/>
+        <tei:note type="instruction" xml:lang="en">(On Fast Days, the Chazzan says “Answer us” which is on page 000 and concludes, “Blessed are . . . Who responds at times of trouble.”)</tei:note>
         <j:endConditional target="#when_1"/>
         <j:declare xml:id="variants_5">
           <tei:fs type="opensiddur:variant">
