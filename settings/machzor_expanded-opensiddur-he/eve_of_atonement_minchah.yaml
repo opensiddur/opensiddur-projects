@@ -1,0 +1,38 @@
+requires_processor: '>=0.9.0.dev0'
+book:
+  project: machzor_expanded-opensiddur-he
+  file_name: eve_of_atonement_minchah.xml
+  title: Expanded Yom Kippur Eve Minchah
+declarations:
+  opensiddur:quorum:
+    minyan: true
+  opensiddur:rite:
+    frankfurt_am_main: false
+annotations:
+- prayerbook_for_the_eve_of_atonement-heidenheim-1965-he
+- prayerbook_for_the_eve_of_atonement-marmorstein-1965-en
+parallel:
+  projects:
+  - prayerbook_for_the_eve_of_atonement-marmorstein-1965-en
+priority:
+  transclusion:
+  - prayerbook_for_the_eve_of_atonement-heidenheim-1965-he
+  - prayerbook_for_the_eve_of_atonement-marmorstein-1965-en
+  - hasiddur_hashalem-birnbaum-1949-he
+  instructions:
+  - prayerbook_for_the_eve_of_atonement-heidenheim-1965-he
+  - prayerbook_for_the_eve_of_atonement-marmorstein-1965-en
+  - hasiddur_hashalem-birnbaum-1949-he
+electronic:
+  day: none
+readings:
+  errors: printed
+  abbreviations: expanded
+typography:
+  line_numbers:
+    enabled: false
+  markers:
+    scan_links:
+      placement: inline
+  notes:
+    anchor: superscript

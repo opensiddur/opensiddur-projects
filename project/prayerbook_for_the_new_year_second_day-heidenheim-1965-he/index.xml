@@ -191,10 +191,17 @@
             <tei:head xml:lang="he">קדיש.</tei:head>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/hosafot/kaddish/preface@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             <tei:note type="instruction" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n384.jpg" xml:lang="he">חזן</tei:note>
-            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-            <tei:note type="instruction" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n384.jpg" xml:lang="en">The following is inserted in the <tei:foreign xml:lang="he">קדיש דרבנן</tei:foreign> (after study of the Torah):</tei:note>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/hosafot/kaddish/before_insertion@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:conditional xml:id="appendix_rabbinic_kaddish">
+              <tei:note type="instruction" xml:lang="en">After Torah study (Kaddish de-Rabbanan):</tei:note>
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:prayer:kaddish/derabbanan/include_al_yisrael"><tei:binary value="true"/></tei:f>
+              </tei:fs>
+            </j:conditional>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/derabbanan/al_yisrael@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-            <tei:note type="instruction" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n384.jpg" xml:lang="he">יהא שלמא רבא וכו׳.</tei:note>
+            <j:endConditional target="#appendix_rabbinic_kaddish"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/yehe_shelama@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
           </tei:div>
         </tei:div>
       </tei:div>
