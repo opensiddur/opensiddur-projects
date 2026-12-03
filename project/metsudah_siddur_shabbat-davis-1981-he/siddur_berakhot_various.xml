@@ -27,7 +27,15 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hatov_vehametiv"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:dayyan_haemet"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/malbish_arummim"/>
+        <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:borei_minei_vesamim/shabbat_conclusion_havdalah">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:borei_minei_vesamim"/>
+        <j:endDeclare target="#variants_1"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:bore_atzei_vesamim"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:bore_isvei_vesamim"/>
       </tei:div>

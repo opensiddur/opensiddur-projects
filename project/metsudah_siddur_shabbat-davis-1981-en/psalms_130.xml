@@ -23,7 +23,9 @@
   <tei:text>
     <tei:body>
       <tei:div corresp="urn:x-opensiddur:text:bible:psalms/130">
-        <tei:p><tei:note type="instruction" xml:lang="en">In this Psalm, said during the Ten Days of Penitence, the Jewish soul sings of the Jewish spirit ascending from the depths of the deepest misery of all, the burden of sin and guilt.</tei:note><tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:psalms/130/1"/>A Song of Ascents.
+        <tei:p><j:conditional xml:id="later_1"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:bible:psalms/130/shabbat_minchah_psalms"><tei:binary value="false"/></tei:f></tei:fs></j:conditional><tei:note type="instruction" xml:lang="en">In this Psalm, said during the Ten Days of Penitence, the Jewish soul sings of the Jewish spirit ascending from the depths of the deepest misery of all, the burden of sin and guilt.</tei:note><j:endConditional target="#later_1"/>
+<j:conditional xml:id="later_2"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:bible:psalms/130/shabbat_minchah_psalms"><tei:binary value="true"/></tei:f></tei:fs></j:conditional><tei:note type="instruction" xml:lang="en">In this Psalm the Jewish soul sings at the way the Jewish spirit ascends from the depths of the deepest misery of all, the burden of sin and guilt. “For with You is forgiveness, in order that You be feared,” for through repentance forgiveness is achieved, and thus it is a Song of Ascent.</tei:note><j:endConditional target="#later_2"/>
+<tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:psalms/130/1"/>A Song of Ascents.
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:psalms/130/2"/>Out of the depths
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:psalms/130/3"/>I have called to You, Adonoy.
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:psalms/130/4"/>My Master, hear my voice;

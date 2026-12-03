@@ -31,7 +31,15 @@
         <tei:note type="instruction" xml:lang="en">When putting on a new suit or dress for the first time, say:</tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/malbish_arummim"/>
         <tei:note type="instruction" xml:lang="en">When you smell fragrant spices, say:</tei:note>
+        <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:borei_minei_vesamim/shabbat_conclusion_havdalah">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:borei_minei_vesamim"/>
+        <j:endDeclare target="#variants_1"/>
         <tei:note type="instruction" xml:lang="en">When you smell fragrant shrubs or flowers, say:</tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:bore_atzei_vesamim"/>
         <tei:note type="instruction" xml:lang="en">When you smell fragrant herbs, say:</tei:note>

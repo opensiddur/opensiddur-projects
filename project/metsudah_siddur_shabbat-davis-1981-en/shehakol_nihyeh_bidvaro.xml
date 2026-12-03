@@ -23,12 +23,14 @@
   <tei:text>
     <tei:body>
       <tei:div corresp="urn:x-opensiddur:text:prayer:shehakol_nihyeh_bidvaro">
-        <tei:p><j:conditional xml:id="variant_1"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:prayer:shehakol_nihyeh_bidvaro/shabbat_day_meal_kiddush"><tei:binary value="true"/></tei:f></tei:fs></j:conditional><tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:shehakol_nihyeh_bidvaro/4"/>Attention! Our masters and our teachers.
+        <tei:p><j:conditional xml:id="variant_1"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:prayer:shehakol_nihyeh_bidvaro/shabbat_day_meal_kiddush"><tei:binary value="true"/></tei:f></tei:fs></j:conditional>
+<tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:shehakol_nihyeh_bidvaro/4"/>Attention! Our masters and our teachers.
 <tei:milestone unit="phrase"/>
 <j:endConditional target="#variant_1"/>
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:shehakol_nihyeh_bidvaro/1"/>Blessed are You, Adonoy
 <tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:shehakol_nihyeh_bidvaro/2"/>our God, King of the Universe,
-<tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:shehakol_nihyeh_bidvaro/3"/>by Whose word all things came to be.</tei:p>
+<tei:milestone unit="phrase" corresp="urn:x-opensiddur:text:metsudah:shehakol_nihyeh_bidvaro/3"/><j:conditional xml:id="later_1"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:prayer:shehakol_nihyeh_bidvaro/shabbat_day_meal_kiddush"><tei:binary value="false"/></tei:f></tei:fs></j:conditional>by Whose word all things came to be.<j:endConditional target="#later_1"/>
+<j:conditional xml:id="later_2"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:prayer:shehakol_nihyeh_bidvaro/shabbat_day_meal_kiddush"><tei:binary value="true"/></tei:f></tei:fs></j:conditional>through Whose word all came to be.<j:endConditional target="#later_2"/></tei:p>
       </tei:div>
     </tei:body>
   </tei:text>

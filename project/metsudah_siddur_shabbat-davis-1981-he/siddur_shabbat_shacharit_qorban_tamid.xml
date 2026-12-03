@@ -29,12 +29,15 @@
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/yehi_ratzon/shabbat_shacharit_qorban_tamid">
               <tei:binary value="true"/>
             </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/yehi_ratzon/shabbat_shacharit_qetoret">
+              <tei:binary value="false"/>
+            </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/>
         <j:endDeclare target="#variants_1"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:venaqriv_lefanekha_qarban"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/28"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/28/1-8"/>
       </tei:div>
     </tei:body>
   </tei:text>

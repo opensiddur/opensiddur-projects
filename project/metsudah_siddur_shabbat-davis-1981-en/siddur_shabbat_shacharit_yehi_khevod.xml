@@ -34,7 +34,15 @@
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yehi_khevod"/>
         <j:endDeclare target="#variants_1"/>
+        <j:declare xml:id="variants_2">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:vehu_rachum/shabbat_conclusion_barekhu">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:vehu_rachum"/>
+        <j:endDeclare target="#variants_2"/>
       </tei:div>
     </tei:body>
   </tei:text>

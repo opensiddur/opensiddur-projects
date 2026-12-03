@@ -43,8 +43,24 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/147"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/148"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/149"/>
+        <j:declare xml:id="variants_2">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:bible:psalms/150/berakhot_birkat_halevanah">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/150"/>
+        <j:endDeclare target="#variants_2"/>
+        <j:declare xml:id="variants_3">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:barukh_adonai_leolam/shabbat_conclusion_barekhu">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barukh_adonai_leolam"/>
+        <j:endDeclare target="#variants_3"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:vayvarekh_david"/>
       </tei:div>
     </tei:body>

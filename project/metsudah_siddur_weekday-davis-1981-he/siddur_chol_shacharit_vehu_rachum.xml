@@ -266,7 +266,15 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hatteh_elohai_oznekha/repeat"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tachanun/anna_melekh/text"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:vaanachnu_lo_neda"/>
+        <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:kaddish/chatzi/kaddish_derabbanan">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/chatzi"/>
+        <j:endDeclare target="#variants_1"/>
       </tei:div>
     </tei:body>
   </tei:text>

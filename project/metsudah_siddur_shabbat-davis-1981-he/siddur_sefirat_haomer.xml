@@ -26,8 +26,17 @@
         <tei:head xml:lang="he">ספירת העומר</tei:head>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sefirat_haomer/preparation"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sefirat_haomer"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sefirat_haomer/psalm_67"/>
+        <tei:label xml:lang="he">תהלים סז</tei:label>
         <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:sefirat_haomer/psalm_67/sefirat_haomer">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sefirat_haomer/psalm_67"/>
+        <j:endDeclare target="#variants_1"/>
+        <j:declare xml:id="variants_2">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:sefirat_haomer/anna_bekhoach/sefirat_haomer">
               <tei:binary value="true"/>
@@ -35,7 +44,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sefirat_haomer/anna_bekhoach"/>
-        <j:endDeclare target="#variants_1"/>
+        <j:endDeclare target="#variants_2"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sefirat_haomer/barukh_shem"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sefirat_haomer/ribbono"/>
       </tei:div>

@@ -27,10 +27,37 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/148/1-6"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:asher_bemaamaro_bara"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barukh_yotzerekh_barukh"/>
+        <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:bible:psalms/121/shabbat_minchah_psalms">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:bible:psalms/121/berakhot_birkat_halevanah">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/121"/>
+        <j:endDeclare target="#variants_1"/>
+        <j:declare xml:id="variants_2">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:bible:psalms/150/berakhot_birkat_halevanah">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/150"/>
+        <j:endDeclare target="#variants_2"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tana_devei_rabbi"/>
+        <j:declare xml:id="variants_3">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:sefirat_haomer/psalm_67/sefirat_haomer">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sefirat_haomer/psalm_67"/>
+        <j:endDeclare target="#variants_3"/>
       </tei:div>
     </tei:body>
   </tei:text>

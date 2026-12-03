@@ -31,6 +31,7 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/34"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/90"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/91"/>
+        <tei:label xml:lang="he">תהלים צח</tei:label>
         <j:declare xml:id="variants_1">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:bible:psalms/98/shabbat_shacharit_mizmor_shir">
@@ -40,10 +41,37 @@
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/98"/>
         <j:endDeclare target="#variants_1"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/121"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/122"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/123"/>
         <j:declare xml:id="variants_2">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:bible:psalms/121/shabbat_minchah_psalms">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:bible:psalms/121/berakhot_birkat_halevanah">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/121"/>
+        <j:endDeclare target="#variants_2"/>
+        <j:declare xml:id="variants_3">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:bible:psalms/122/shabbat_minchah_psalms">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/122"/>
+        <j:endDeclare target="#variants_3"/>
+        <j:declare xml:id="variants_4">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:bible:psalms/123/shabbat_minchah_psalms">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/123"/>
+        <j:endDeclare target="#variants_4"/>
+        <j:declare xml:id="variants_5">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:bible:psalms/124/shabbat_minchah_psalms">
               <tei:binary value="false"/>
@@ -51,7 +79,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/124"/>
-        <j:endDeclare target="#variants_2"/>
+        <j:endDeclare target="#variants_5"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/135"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hallel_hagadol"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haadderet_vehaemunah_lechay"/>

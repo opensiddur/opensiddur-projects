@@ -34,16 +34,58 @@
             </tei:f>
           </tei:fs>
         </j:conditional>
+        <j:declare xml:id="variants_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:bible:psalms/130/shabbat_minchah_psalms">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/130"/>
+        <j:endDeclare target="#variants_1"/>
         <j:endConditional target="#when_1"/>
         <tei:note type="instruction" xml:lang="en">The Half-Kaddish is recited by the Chazzan</tei:note>
         <tei:note type="instruction" xml:lang="en">Here, as elsewhere in the Liturgy, the Half-Kaddish marks the end of a distinct section of the prayers, in this case, the <tei:hi rend="italic">Pesukei Dezimrah.</tei:hi></tei:note>
         <tei:note type="instruction" xml:lang="en">It is called the Half-Kaddish, the final three verses of the complete Kaddish having been omitted.</tei:note>
+        <j:declare xml:id="variants_2">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:kaddish/chatzi/kaddish_derabbanan">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:kaddish/chatzi/shabbat_minchah_uva_letziyyon">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:kaddish/chatzi/shabbat_musaf_aleinu_kaddish">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:kaddish/chatzi/shabbat_minchah_mourners_kaddish">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:kaddish/chatzi/shabbat_conclusion_kaddish">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:kaddish/chatzi/shabbat_musaf_study_kaddish">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/chatzi"/>
+        <j:endDeclare target="#variants_2"/>
         <tei:note type="instruction" xml:lang="en">It has become a universally-accepted custom to recite Barechu before proceeding to the blessings of Shema. Barechu, like Kaddish and Kedusha, cannot be recited unless a quorum—a <tei:hi rend="italic">minyan</tei:hi> of ten adult males—is present. Barechu is also said by one who is called upon to read from the Torah.</tei:note>
         <tei:note type="instruction" xml:lang="en">The practice of saying Barechu is mentioned numerous times in the Talmud. It is even cited in the Mishna (<tei:hi rend="italic">Maseches Berachos</tei:hi> 49b) in the names of Rabbi Akiva and Rabbi Yishmael.</tei:note>
         <tei:note type="instruction" xml:lang="en">The Chazzan<tei:hi rend="italic"> says:</tei:hi></tei:note>
+        <j:declare xml:id="variants_3">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:barekhu/call/shabbat_shacharit_torah_berikh_shemeh">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:barekhu/call/shabbat_minchah_berikh_shemeh">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barekhu/call"/>
+        <j:endDeclare target="#variants_3"/>
         <tei:note type="instruction" xml:lang="en">The Congregation responds and the Chazzan<tei:hi rend="italic"> repeats:</tei:hi></tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barekhu/response"/>
         <tei:note type="instruction" xml:lang="en">The two blessings יוֹצֵר אוֹר “He Who forms light” and אַהֲבָה רַבָּה “Great love,” are referred to as the blessings preceding Shema (<tei:hi rend="italic"> Maseches Berachos</tei:hi> 11a). According to Rambam they were formulated by Ezra and his Court (<tei:hi rend="italic"> Laws of Shema</tei:hi> 1:7).</tei:note>
@@ -51,7 +93,7 @@
         <tei:note type="instruction" xml:lang="en">For a more detailed exposition of these laws, see <tei:hi rend="italic">Metsudah Kitzur Shulchan Aruch,</tei:hi> Vol. I, pp. 172-176.</tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yotzer_or/opening"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yotzer_or/hakol_yodukha"/>
-        <j:declare xml:id="variants_1">
+        <j:declare xml:id="variants_4">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:yotzer_or/hameir/shabbat_shacharit_el_adon">
               <tei:binary value="false"/>
@@ -59,7 +101,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yotzer_or/hameir"/>
-        <j:endDeclare target="#variants_1"/>
+        <j:endDeclare target="#variants_4"/>
       </tei:div>
     </tei:body>
   </tei:text>

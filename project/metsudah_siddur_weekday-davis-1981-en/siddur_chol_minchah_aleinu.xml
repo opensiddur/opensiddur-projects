@@ -29,6 +29,9 @@
             <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/chol_arvit_aleinu">
               <tei:binary value="false"/>
             </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/chol_minchah_aleinu">
+              <tei:binary value="true"/>
+            </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aleinu"/>
@@ -41,6 +44,9 @@
             <tei:f name="urn:x-opensiddur:condition:prayer:kaddish/yatom/chol_arvit_aleinu">
               <tei:binary value="false"/>
             </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:kaddish/chatzi/kaddish_derabbanan">
+              <tei:binary value="false"/>
+            </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom"/>
@@ -48,6 +54,14 @@
         <j:conditional xml:id="when_1">
           <tei:note type="instruction" xml:lang="en">The following is recited here by some congregations from the first day of Elul, through Shemini Atzeres. Others recite it at the end of the Maariv (Evening) Service.</tei:note>
           <j:any>
+            <tei:fs type="opensiddur:hebrew-date">
+              <tei:f name="month">
+                <tei:numeric value="5"/>
+              </tei:f>
+              <tei:f name="day">
+                <tei:numeric value="30"/>
+              </tei:f>
+            </tei:fs>
             <tei:fs type="opensiddur:hebrew-date">
               <tei:f name="month">
                 <tei:numeric value="6"/>

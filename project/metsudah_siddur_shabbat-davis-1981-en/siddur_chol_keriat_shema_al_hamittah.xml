@@ -39,6 +39,9 @@
             <tei:f name="urn:x-opensiddur:condition:prayer:shema/chol_keriat_shema_al_hamittah">
               <tei:binary value="true"/>
             </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:shema/shabbat_conclusion_barekhu">
+              <tei:binary value="false"/>
+            </tei:f>
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema"/>
@@ -66,9 +69,17 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hashkivenu"/>
         <j:endDeclare target="#variants_3"/>
         <tei:note type="instruction" xml:lang="en">Each unit until “A song of ascents,” is said three times:</tei:note>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_kohanim"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hinneh_lo_yanum"/>
         <j:declare xml:id="variants_4">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:birkat_kohanim/chol_keriat_shema_al_hamittah">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_kohanim"/>
+        <j:endDeclare target="#variants_4"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hinneh_lo_yanum"/>
+        <j:declare xml:id="variants_5">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:bible:psalms/128/chol_keriat_shema_al_hamittah">
               <tei:binary value="true"/>
@@ -76,7 +87,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/128"/>
-        <j:endDeclare target="#variants_4"/>
+        <j:endDeclare target="#variants_5"/>
         <tei:note type="instruction" xml:lang="en">To be said three times:</tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/4/5"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:adon_olam"/>
