@@ -53,7 +53,7 @@
             </tei:f>
           </tei:fs></j:all>
           </j:none>
-        </j:conditional><tei:note type="description" xml:lang="en">In silent devotion:</tei:note><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushat_hashem"/>        <j:endConditional target="#shabbat_minchah_silent"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/attah_echad"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/retzeh_vimnuchatenu"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah"/>        <j:conditional xml:id="shabbat_minchah_modim">
+        </j:conditional><tei:note type="description" xml:lang="en">In silent devotion:</tei:note><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushat_hashem"/>        <j:endConditional target="#shabbat_minchah_silent"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/attah_echad"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/retzeh_vimnuchatenu"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah"/>        <j:conditional xml:id="shabbat_minchah_modim" type="marked">
 <j:all>          <tei:fs type="opensiddur:quorum">
             <tei:f name="minyan">
               <tei:binary value="true"/>
@@ -63,14 +63,14 @@
               <tei:binary value="true"/>
             </tei:f>
           </tei:fs></j:all>
-        </j:conditional><tei:note type="description" xml:lang="en">When the Reader repeats the Amidah, the Congregation responds here by saying:</tei:note><j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/amidah/modim_derabbanan"/>        <j:endConditional target="#shabbat_minchah_modim"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/amidah/modim"/>        <j:conditional xml:id="shabbat_minchah_chanukah">
+        </j:conditional><tei:note type="description" xml:lang="en">When the Reader repeats the Amidah, the Congregation responds here by saying:</tei:note><j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/amidah/modim_derabbanan"/>        <j:endConditional target="#shabbat_minchah_modim"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/amidah/modim"/>        <j:conditional xml:id="shabbat_minchah_chanukah" type="marked">
           <tei:note type="instruction" xml:lang="en">On Ḥanukkah add:</tei:note>
           <tei:fs type="opensiddur:holiday">
             <tei:f name="hanukkah">
               <tei:numeric value="1" max="8"/>
             </tei:f>
           </tei:fs>
-        </j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/amidah/chanukah"/>        <j:endConditional target="#shabbat_minchah_chanukah"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/veal_kullam"/>        <j:conditional xml:id="shabbat_minchah_ukhetov">
+        </j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/amidah/chanukah"/>        <j:endConditional target="#shabbat_minchah_chanukah"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/veal_kullam"/>        <j:conditional xml:id="shabbat_minchah_ukhetov" type="marked">
           <tei:note type="instruction" xml:lang="en">Between Rosh Hashanah and Yom Kippur add:</tei:note>
           <tei:fs type="opensiddur:holiday-aggregate">
             <tei:f name="aseret-ymei-tshuva">
@@ -86,7 +86,7 @@
             </tei:f>
           </tei:fs>
           </j:none>
-        </j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalom/hamevarekh"/>        <j:endConditional target="#shabbat_minchah_peace_seal"/>        <j:conditional xml:id="shabbat_minchah_peace_ten_days">
+        </j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalom/hamevarekh"/>        <j:endConditional target="#shabbat_minchah_peace_seal"/>        <j:conditional xml:id="shabbat_minchah_peace_ten_days" type="marked">
           <tei:note type="instruction" xml:lang="en">Between Rosh Hashanah and Yom Kippur say:</tei:note>
           <tei:fs type="opensiddur:holiday-aggregate">
             <tei:f name="aseret-ymei-tshuva">
