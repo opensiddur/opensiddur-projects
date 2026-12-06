@@ -40,7 +40,7 @@
     <tei:body>
         <tei:div corresp="urn:x-opensiddur:text:prayer:amidah/gevurot">
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
-        <j:conditional xml:id="cond_gevurot_geshem">
+        <j:conditional xml:id="cond_gevurot_geshem" type="marked">
           <tei:note type="instruction" xml:lang="en">Between Sukkoth and Pesaḥ add:</tei:note>
           <tei:fs type="opensiddur:holiday-aggregate">
             <tei:f name="geshem">
@@ -49,11 +49,11 @@
           </tei:fs>
         </j:conditional>
           <tei:div corresp="urn:x-opensiddur:text:prayer:amidah/gevurot/mashiv_haruach">
-            <tei:p>(מַשִּׁיב הָרֽוּחַ וּמוֹרִיד הַגָּֽשֶׁם.)</tei:p>
+            <tei:p>מַשִּׁיב הָרֽוּחַ וּמוֹרִיד הַגָּֽשֶׁם.</tei:p>
           </tei:div>
         <j:endConditional target="#cond_gevurot_geshem"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mekhalkel_chayyim"/>
-        <j:conditional xml:id="cond_gevurot_aseret">
+        <j:conditional xml:id="cond_gevurot_aseret" type="marked">
           <tei:note type="instruction" xml:lang="en">Between Rosh Hashanah and Yom Kippur add:</tei:note>
           <tei:fs type="opensiddur:holiday-aggregate">
             <tei:f name="aseret-ymei-tshuva">
@@ -62,7 +62,7 @@
           </tei:fs>
         </j:conditional>
           <tei:div corresp="urn:x-opensiddur:text:prayer:amidah/gevurot/mi_khamokha">
-            <tei:p>(מִי כָמֽוֹךָ, אַב הָרַחֲמִים, זוֹכֵר יְצוּרָיו לְחַיִּים בְּרַחֲמִים.)</tei:p>
+            <tei:p>מִי כָמֽוֹךָ, אַב הָרַחֲמִים, זוֹכֵר יְצוּרָיו לְחַיִּים בְּרַחֲמִים.</tei:p>
           </tei:div>
         <j:endConditional target="#cond_gevurot_aseret"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mechayyeh_hametim"/>

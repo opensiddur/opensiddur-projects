@@ -96,7 +96,7 @@
 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/teshuvah"/>
 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/selichah"/>
 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/geullah/reeh_na"/>
-        <j:conditional xml:id="minchah_reader_aneinu">
+        <j:conditional xml:id="minchah_reader_aneinu" type="marked">
 <j:all><j:any>          <tei:fs type="opensiddur:holiday-aggregate">
             <tei:f name="minor-fast">
               <tei:binary value="true"/>
@@ -233,7 +233,7 @@
         </j:conditional>
 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalom/hamevarekh"/>
         <j:endConditional target="#minchah_peace_seal"/>
-        <j:conditional xml:id="minchah_peace_ten_days">
+        <j:conditional xml:id="minchah_peace_ten_days" type="marked">
           <tei:note type="instruction" xml:lang="en">Between Rosh Hashanah and Yom Kippur say:</tei:note>
           <tei:fs type="opensiddur:holiday-aggregate">
             <tei:f name="aseret-ymei-tshuva">
