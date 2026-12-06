@@ -1,0 +1,57 @@
+<tei:TEI xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:j="http://jewishliturgy.org/ns/jlptei/2" xml:lang="en">
+  <tei:teiHeader>
+    <tei:fileDesc>
+      <tei:titleStmt>
+        <tei:title type="main" xml:lang="en">Piyyuṭ additions to Nishmat Kol Ḥai for shaḥarit Shabbat Ḥanukkah, according to the Seder haTamid (nusaḥ Comtat Venaissin, ca. 1766)</tei:title>
+      </tei:titleStmt>
+      <tei:publicationStmt>
+        <tei:distributor>
+          <tei:ref target="https://opensiddur.org">Open Siddur Project</tei:ref>
+        </tei:distributor>
+        <tei:availability status="free">
+          <tei:licence target="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International</tei:licence>
+        </tei:availability>
+      </tei:publicationStmt>
+      <tei:sourceDesc>
+        <tei:bibl xml:id="project_source_bibl">
+          <tei:title xml:lang="en">Piyyuṭ additions to Nishmat Kol Ḥai for shaḥarit Shabbat Ḥanukkah, according to the Seder haTamid (nusaḥ Comtat Venaissin, ca. 1766)</tei:title>
+          <tei:respStmt>
+            <tei:resp key="trl">Translated by</tei:resp>
+            <tei:name ref="urn:x-opensiddur:contributor:opensiddur.org/isaac-gantwerk-mayer">Isaac Gantwerk Mayer</tei:name>
+          </tei:respStmt>
+          <tei:distributor>
+            <tei:ref target="https://opensiddur.org">Open Siddur Project</tei:ref>
+          </tei:distributor>
+          <tei:date when="1766">1766</tei:date>
+          <tei:date type="accessed" when="2026-12-05">2026-12-05</tei:date>
+          <tei:idno type="url">https://opensiddur.org/?p=70006</tei:idno>
+          <tei:idno type="opensiddur.org">70006</tei:idno>
+          <tei:note>Source: Nishmat piyyutim for Shabbat Ḥanukkah – Seder ha-Tamid (Provence, 1766), p. 79v <tei:ref target="https://opensiddur.org/wp-content/uploads/2026/12/nishmat-piyyutim-for-shabbat-%E1%B8%A4anukkah-seder-ha-tamid-provence-1766-p--79v.png">https://opensiddur.org/wp-content/uploads/2026/12/nishmat-piyyutim-for-shabbat-%E1%B8%A4anukkah-seder-ha-tamid-provence-1766-p--79v.png</tei:ref></tei:note>
+          <tei:note>Source: Nishmat piyyutim for Shabbat Ḥanukkah – Seder ha-Tamid (Provence, 1766), p. 80r <tei:ref target="https://opensiddur.org/wp-content/uploads/2026/12/nishmat-piyyutim-for-shabbat-%E1%B8%A4anukkah-seder-ha-tamid-provence-1766-p--80r.png">https://opensiddur.org/wp-content/uploads/2026/12/nishmat-piyyutim-for-shabbat-%E1%B8%A4anukkah-seder-ha-tamid-provence-1766-p--80r.png</tei:ref></tei:note>
+          <tei:note>Source: Nishmat piyyutim for Shabbat Ḥanukkah – Seder ha-Tamid (Provence, 1766), p. 80v <tei:ref target="https://opensiddur.org/wp-content/uploads/2026/12/nishmat-piyyutim-for-shabbat-%E1%B8%A4anukkah-seder-ha-tamid-provence-1766-p--80v.png">https://opensiddur.org/wp-content/uploads/2026/12/nishmat-piyyutim-for-shabbat-%E1%B8%A4anukkah-seder-ha-tamid-provence-1766-p--80v.png</tei:ref></tei:note>
+          <tei:note type="encoding">Converted from the export of opensiddur.org at <tei:ref target="https://github.com/aharonium/opensiddur.org/tree/522907dfe6b277b995956d73ecaacd60f8844a07">522907dfe6</tei:ref>.</tei:note>
+        </tei:bibl>
+      </tei:sourceDesc>
+    </tei:fileDesc>
+  </tei:teiHeader>
+  <tei:text>
+    <tei:front>
+      <j:conditional xml:id="osp_70006_introduction">
+        <tei:fs type="opensiddur:paratext">
+          <tei:f name="include">
+            <tei:binary value="true"/>
+          </tei:f>
+        </tei:fs>
+      </j:conditional>
+      <tei:div type="colophon" subtype="introduction">
+        <tei:p>A series of piyyuṭim to be inserted into the prayer commencing the shaḥarit service on Shabbat Ḥanukkah, Nishmat Kol Ḥai, according to the Seder ha-Tamid, a Provençal (nusaḥ Comtat Venaissin) siddur published in Avignon in 1766.</tei:p>
+      </tei:div>
+      <j:endConditional target="#osp_70006_introduction"/>
+    </tei:front>
+    <tei:body>
+      <tei:div>
+        <j:transclude type="external" target="urn:x-opensiddur:text:poem:piyyut_additions_to_nishmat_kol_chai_for_shacharit_shabbat"/>
+      </tei:div>
+    </tei:body>
+  </tei:text>
+</tei:TEI>
