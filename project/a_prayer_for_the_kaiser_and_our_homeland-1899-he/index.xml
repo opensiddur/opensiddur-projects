@@ -40,6 +40,19 @@
     </tei:fileDesc>
   </tei:teiHeader>
   <tei:text>
+    <tei:front>
+      <j:conditional xml:id="osp_69817_notes">
+        <tei:fs type="opensiddur:paratext">
+          <tei:f name="include">
+            <tei:binary value="true"/>
+          </tei:f>
+        </tei:fs>
+      </j:conditional>
+      <tei:div type="colophon" subtype="notes">
+        <tei:p>This prayer for Tsar Nicholas II and the royal family of the Russian Empire is a unique prayer for the sovereign and government found in L. Kochanowski’s siddur: Молитвы и вѣроученіе евреевъ (<tei:hi rend="italic">Prayers and Precepts of the Jews</tei:hi>) (1899), pp. 300-301.</tei:p>
+      </tei:div>
+      <j:endConditional target="#osp_69817_notes"/>
+    </tei:front>
     <tei:body>
       <tei:div>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:a_prayer_for_the_kaiser_and_our_homeland"/>
