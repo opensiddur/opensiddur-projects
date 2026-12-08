@@ -172,14 +172,20 @@
         </tei:div>
         <tei:note type="instruction" xml:lang="en"><tei:milestone unit="rubric" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/half_kaddish_direction"/>The Reader says half Kaddish.<tei:milestone unit="rubric"/></tei:note>
         <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/amidah">
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai"/>
           <tei:p xml:id="adonai_sefatai">
-            <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai"/>
             <tei:seg source="urn:x-opensiddur:text:bible:psalms/51/17" type="quotation"><tei:pb n="7" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n12_medium.jpg" xml:id="eve_minchah_amidah_s13"/>Lord, open my lips and my mouth will tell of Thy fame.</tei:seg>
-            <tei:milestone unit="prayer-part"/>
           </tei:p>
-          <tei:p xml:id="avot"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/avot/barukh_attah"/>Blessed art Thou, O Lord our God and the God of our fathers, the God of Abraham, the God of Isaac and the God of Jacob, the great, mighty and awe-inspiring God, God the Most High, who performs acts of kindness and owns everything and remembers the good deeds of the fathers and will bring a redeemer for their children’s children for His Name sake in love.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="zokhrenu"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/avot/zokhrenu"/>Remember us for life, O King who delights in life, and inscribe us in the book of life for Thy sake, O living God.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="magen_avraham"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/avot/magen_avraham"/>O King, helper and saviour and shield, blessed art Thou, O Lord, the shield of Abraham.<tei:milestone unit="prayer-part"/></tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/avot/barukh_attah"/>
+          <tei:p xml:id="avot">Blessed art Thou, O Lord our God and the God of our fathers, the God of Abraham, the God of Isaac and the God of Jacob, the great, mighty and awe-inspiring God, God the Most High, who performs acts of kindness and owns everything and remembers the good deeds of the fathers and will bring a redeemer for their children’s children for His Name sake in love.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/avot/zokhrenu"/>
+          <tei:p xml:id="zokhrenu">Remember us for life, O King who delights in life, and inscribe us in the book of life for Thy sake, O living God.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/avot/magen_avraham"/>
+          <tei:p xml:id="magen_avraham">O King, helper and saviour and shield, blessed art Thou, O Lord, the shield of Abraham.</tei:p>
+          <tei:milestone unit="prayer-part"/>
           <tei:p xml:id="gevurot"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>Thou art for ever mighty, O Lord, the reviver of the dead, Thou art great to save. <tei:milestone unit="prayer-part"/><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/gevurot/mekhalkel_chayyim"/>Sustaining life with kindness, reviving the dead with great compassion, supporting the falling and healing the sick and releasing captives and keeping His faith with those who sleep in the dust. Who is like Thee, Master of might, and who resembles Thee, O King, who slays and revives and causes salvation to spring forth.<tei:milestone unit="prayer-part"/></tei:p>
           <tei:p xml:id="mi_khamokha"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/gevurot/mi_khamokha"/>Who is like Thee, Father of compassion, who remembers His creatures for life in compassion. <tei:milestone unit="prayer-part"/><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/gevurot/mechayyeh_hametim"/>And Thou art faithful to revive the dead. Blessed art Thou, O Lord, who revives the dead.<tei:milestone unit="prayer-part"/></tei:p>
           <j:conditional xml:id="eve_gate_attah_qadosh">
@@ -189,7 +195,9 @@
               </tei:f>
             </tei:fs>
           </j:conditional>
-          <tei:p xml:id="attah_qadosh"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/qedushat_hashem"/>Thou art holy and Thy Name is holy and holy ones bless Thee every day. Selah. Blessed art Thou, O Lord, the holy King.<tei:milestone unit="prayer-part"/></tei:p>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/qedushat_hashem"/>
+          <tei:p xml:id="attah_qadosh">Thou art holy and Thy Name is holy and holy ones bless Thee every day. Selah. Blessed art Thou, O Lord, the holy King.</tei:p>
+          <tei:milestone unit="prayer-part"/>
           <j:endConditional target="#eve_gate_attah_qadosh"/>
           <j:conditional xml:id="eve_gate_qedushah_heading">
             <tei:fs type="opensiddur:recitation">
@@ -230,22 +238,54 @@
           </tei:p>
           <tei:p xml:id="qedushah_ledor_vador"><tei:note type="description" xml:lang="en" corresp="urn:x-opensiddur:instruction:role/reader">Reader:</tei:note><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/qedushah/ledor_vador"/>From generation to generation we will proclaim Thy greatness and for all eternity sanctify Thy holiness. Thy praise, O our God, shall not depart from our mouth for ever and ever for Thou art God, a great and holy King. <tei:milestone unit="prayer-part"/><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/qedushat_hashem/hamelekh_haqadosh"/>Blessed art Thou, O Lord, the Holy King.<tei:milestone unit="prayer-part"/></tei:p>
           <j:endConditional target="#eve_gate_qedushah_heading"/>
-          <tei:p xml:id="binah"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/binah"/>Thou dost favour man with knowledge and teach mortals understanding and insight. Blessed art Thou, O Lord, who favours with knowledge.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="teshuvah"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/teshuvah"/><tei:pb n="8" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n14_medium.jpg" xml:id="eve_minchah_amidah_s15"/>Lead us back, our Father, to Thy Torah, and bring us near, our King, to Thy service and restore us in complete repentance before Thee. Blessed art Thou, O Lord, who is pleased with repentance.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="selichah"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/selichah"/>Forgive us, our Father, that we have sinned, pardon us, our King, that we have transgressed, for Thou pardonest and forgivest. Blessed art Thou, O Lord, who is gracious and forgives abundantly.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="geullah_reeh_na"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/geullah/reeh_na"/>Look upon our misery and contend on our behalf and redeem us speedily for Thy Name’s sake, for a strong redeemer art Thou. Blessed art Thou, O Lord, the redeemer of Israel.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="refuah"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/refuah"/>Heal us, O Lord, that we may be healed, save us that we may be saved, for Thou art our fame. Grant perfect healing for all our wounds, for Thou art God, King and a faithful and merciful healer. Blessed art Thou, O Lord, who heals the sick of His people Israel.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="shanim"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/shanim"/>Bless on our behalf, O Lord our God, this year together with all the varieties of its produce for good. Grant a blessing upon the face of the earth and satisfy us with Thy bounty and bless our years like the good years. Blessed art Thou, O Lord, who blesses the years.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="qibbutz_galuyot"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/qibbutz_galuyot"/>Blow the great shofar for our redemption and raise the banner to gather our exiles and gather us together from the four corners of the earth. Blessed art Thou, O Lord, who gathers the banished of His people Israel.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="mishpat"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/mishpat"/>Restore our judges as of old and our counsellors as in the beginning and remove from us grief and sighing. Rule over us alone, O Lord, in kindness and compassion and justify us in judgment. Blessed art Thou, O Lord, the King of judgment.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="minim"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/minim"/>As regards the slanderers, let there be no hope for them and, as for all evil-doers, let them perish in a moment. Let all of them be cut off speedily. Mayest Thou <tei:pb n="9" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n16_medium.jpg" xml:id="eve_minchah_amidah_s17"/>speedily uproot the arrogant, shatter, crush and humble them speedily in our own days. Blessed art Thou, O Lord, who shatters enemies and humbles the arrogant.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="tzaddiqim"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/tzaddiqim"/>May Thy compassion be stirred over the righteous and over the pious and over the elders of Thy people the House of Israel and over the remnant of their scribes and over the proselytes of righteousness and over us, O Lord our God. Give a good reward to all who trust in Thy Name in truth, and let our portion be with them for ever so that we may not be ashamed, for in Thee do we trust. Blessed art Thou, O Lord, source of reliance and trust for the righteous.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="yerushalayim"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/yerushalayim"/>And to Jerusalem, Thy city, return in compassion and dwell in its midst as Thou hast said, and build it soon in our own days as an eternal edifice and establish David’s throne speedily within it. Blessed art Thou, O Lord, builder of Jerusalem.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="david"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/david"/>Mayest Thou speedily cause the descendant of David Thy servant to arise. Raise his condition through Thy salvation for in Thy salvation do we trust all the day. Blessed art Thou, O Lord, who causes the horn of salvation to arise.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="tefillah"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/tefillah"/>Hear our voice, O Lord our God, spare us and have mercy upon us and accept our prayers with compassion and favour, for Thou art God who hears prayers and entreaties. Do not send us back empty from before Thee, our King, for Thou hearest the prayer of Thy people Israel with compassion. Blessed art Thou, O Lord, who hears prayer.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="avodah"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/avodah/retzeh"/>Take delight, O Lord our God, in Thy people Israel and in their prayer and restore the service to the sanctuary of Thy House and accept with love and favour the fire offerings of Israel and their prayer, and may the service of Thy people Israel be a perpetual delight.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="vetechezena"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/avodah/vetechezena"/>And may our eyes behold when Thou returnest to Zion in compassion. Blessed art Thou, O Lord, who restores His majesty to Zion.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="modim"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/hodaah/modim"/><tei:pb n="10" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n18_medium.jpg" xml:id="eve_minchah_amidah_s19"/>We thank Thee for Thou art the Lord our God and the God of our fathers for ever and ever. The Rock of our life, Shield of our salvation art Thou from generation to generation. We thank Thee and tell of Thy fame for our life that is delivered in Thy hand and for our souls that are entrusted to Thee and for Thy miracles that are daily with us and for Thy wonders and benefits at all times evening, morning and noon. O Thou who art good for Thy mercies never end, O Thou who showest mercy for Thy kindnesses never cease, ever have we trusted in Thee.<tei:milestone unit="prayer-part"/></tei:p>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/binah"/>
+          <tei:p xml:id="binah">Thou dost favour man with knowledge and teach mortals understanding and insight. Blessed art Thou, O Lord, who favours with knowledge.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/teshuvah"/>
+          <tei:p xml:id="teshuvah"><tei:pb n="8" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n14_medium.jpg" xml:id="eve_minchah_amidah_s15"/>Lead us back, our Father, to Thy Torah, and bring us near, our King, to Thy service and restore us in complete repentance before Thee. Blessed art Thou, O Lord, who is pleased with repentance.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/selichah"/>
+          <tei:p xml:id="selichah">Forgive us, our Father, that we have sinned, pardon us, our King, that we have transgressed, for Thou pardonest and forgivest. Blessed art Thou, O Lord, who is gracious and forgives abundantly.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/geullah/reeh_na"/>
+          <tei:p xml:id="geullah_reeh_na">Look upon our misery and contend on our behalf and redeem us speedily for Thy Name’s sake, for a strong redeemer art Thou. Blessed art Thou, O Lord, the redeemer of Israel.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/refuah"/>
+          <tei:p xml:id="refuah">Heal us, O Lord, that we may be healed, save us that we may be saved, for Thou art our fame. Grant perfect healing for all our wounds, for Thou art God, King and a faithful and merciful healer. Blessed art Thou, O Lord, who heals the sick of His people Israel.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/shanim"/>
+          <tei:p xml:id="shanim">Bless on our behalf, O Lord our God, this year together with all the varieties of its produce for good. Grant a blessing upon the face of the earth and satisfy us with Thy bounty and bless our years like the good years. Blessed art Thou, O Lord, who blesses the years.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/qibbutz_galuyot"/>
+          <tei:p xml:id="qibbutz_galuyot">Blow the great shofar for our redemption and raise the banner to gather our exiles and gather us together from the four corners of the earth. Blessed art Thou, O Lord, who gathers the banished of His people Israel.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/mishpat"/>
+          <tei:p xml:id="mishpat">Restore our judges as of old and our counsellors as in the beginning and remove from us grief and sighing. Rule over us alone, O Lord, in kindness and compassion and justify us in judgment. Blessed art Thou, O Lord, the King of judgment.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/minim"/>
+          <tei:p xml:id="minim">As regards the slanderers, let there be no hope for them and, as for all evil-doers, let them perish in a moment. Let all of them be cut off speedily. Mayest Thou <tei:pb n="9" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n16_medium.jpg" xml:id="eve_minchah_amidah_s17"/>speedily uproot the arrogant, shatter, crush and humble them speedily in our own days. Blessed art Thou, O Lord, who shatters enemies and humbles the arrogant.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/tzaddiqim"/>
+          <tei:p xml:id="tzaddiqim">May Thy compassion be stirred over the righteous and over the pious and over the elders of Thy people the House of Israel and over the remnant of their scribes and over the proselytes of righteousness and over us, O Lord our God. Give a good reward to all who trust in Thy Name in truth, and let our portion be with them for ever so that we may not be ashamed, for in Thee do we trust. Blessed art Thou, O Lord, source of reliance and trust for the righteous.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/yerushalayim"/>
+          <tei:p xml:id="yerushalayim">And to Jerusalem, Thy city, return in compassion and dwell in its midst as Thou hast said, and build it soon in our own days as an eternal edifice and establish David’s throne speedily within it. Blessed art Thou, O Lord, builder of Jerusalem.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/david"/>
+          <tei:p xml:id="david">Mayest Thou speedily cause the descendant of David Thy servant to arise. Raise his condition through Thy salvation for in Thy salvation do we trust all the day. Blessed art Thou, O Lord, who causes the horn of salvation to arise.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/tefillah"/>
+          <tei:p xml:id="tefillah">Hear our voice, O Lord our God, spare us and have mercy upon us and accept our prayers with compassion and favour, for Thou art God who hears prayers and entreaties. Do not send us back empty from before Thee, our King, for Thou hearest the prayer of Thy people Israel with compassion. Blessed art Thou, O Lord, who hears prayer.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/avodah/retzeh"/>
+          <tei:p xml:id="avodah">Take delight, O Lord our God, in Thy people Israel and in their prayer and restore the service to the sanctuary of Thy House and accept with love and favour the fire offerings of Israel and their prayer, and may the service of Thy people Israel be a perpetual delight.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/avodah/vetechezena"/>
+          <tei:p xml:id="vetechezena">And may our eyes behold when Thou returnest to Zion in compassion. Blessed art Thou, O Lord, who restores His majesty to Zion.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/hodaah/modim"/>
+          <tei:p xml:id="modim"><tei:pb n="10" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n18_medium.jpg" xml:id="eve_minchah_amidah_s19"/>We thank Thee for Thou art the Lord our God and the God of our fathers for ever and ever. The Rock of our life, Shield of our salvation art Thou from generation to generation. We thank Thee and tell of Thy fame for our life that is delivered in Thy hand and for our souls that are entrusted to Thee and for Thy miracles that are daily with us and for Thy wonders and benefits at all times evening, morning and noon. O Thou who art good for Thy mercies never end, O Thou who showest mercy for Thy kindnesses never cease, ever have we trusted in Thee.</tei:p>
+          <tei:milestone unit="prayer-part"/>
           <j:conditional xml:id="eve_gate_modim_derabbanan_title">
             <tei:fs type="opensiddur:recitation">
               <tei:f name="repetition">
@@ -253,84 +293,198 @@
               </tei:f>
             </tei:fs>
           </j:conditional>
-          <tei:p xml:id="modim_derabbanan"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/hodaah/modim_derabbanan"/>We thank Thee, since Thou art the Lord our God and the God of our fathers, the God of all flesh, our Creator, the Creator of the beginning, with blessings and thanks to Thy great and holy Name, for having granted us life and kept us alive. Mayest Thou likewise grant us life and keep us alive and gather our exiles to the courtyards of Thy Sanctuary, to keep Thy statutes and do Thy will and serve Thee with a complete heart for we give thanks to Thee. Blessed be God who is alone worthy of thanks.<tei:milestone unit="prayer-part"/></tei:p>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/hodaah/modim_derabbanan"/>
+          <tei:p xml:id="modim_derabbanan">We thank Thee, since Thou art the Lord our God and the God of our fathers, the God of all flesh, our Creator, the Creator of the beginning, with blessings and thanks to Thy great and holy Name, for having granted us life and kept us alive. Mayest Thou likewise grant us life and keep us alive and gather our exiles to the courtyards of Thy Sanctuary, to keep Thy statutes and do Thy will and serve Thee with a complete heart for we give thanks to Thee. Blessed be God who is alone worthy of thanks.</tei:p>
+          <tei:milestone unit="prayer-part"/>
           <j:endConditional target="#eve_gate_modim_derabbanan_title"/>
-          <tei:p xml:id="veal_kullam"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/hodaah/veal_kullam"/>For all of them may Thy Name, O our King, be continually blessed and exalted for ever and ever.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="ukhetov"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/hodaah/ukhetov"/>And inscribe for a good life all the children of Thy covenant.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="hatov_shimkha"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha"/>And all the living thank Thee, Selah, and praise Thy Name in truth, O God of our salvation and of our aid, Selah. Blessed art Thou, O Lord, whose name is goodness and unto whom it is becoming to give thanks.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="shalom_rav"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/shalom_rav_al"/>Bestow abundance of peace upon Thy people Israel for ever for Thou art King and Lord of all peace and it is good in Thine eyes to bless Thy people Israel at all times and at every hour with Thy peace.<tei:milestone unit="prayer-part"/></tei:p>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/hodaah/veal_kullam"/>
+          <tei:p xml:id="veal_kullam">For all of them may Thy Name, O our King, be continually blessed and exalted for ever and ever.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/hodaah/ukhetov"/>
+          <tei:p xml:id="ukhetov">And inscribe for a good life all the children of Thy covenant.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha"/>
+          <tei:p xml:id="hatov_shimkha">And all the living thank Thee, Selah, and praise Thy Name in truth, O God of our salvation and of our aid, Selah. Blessed art Thou, O Lord, whose name is goodness and unto whom it is becoming to give thanks.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/shalom_rav_al"/>
+          <tei:p xml:id="shalom_rav">Bestow abundance of peace upon Thy people Israel for ever for Thou art King and Lord of all peace and it is good in Thine eyes to bless Thy people Israel at all times and at every hour with Thy peace.</tei:p>
+          <tei:milestone unit="prayer-part"/>
           <tei:p xml:id="besefer"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/shalom/besefer_chayyim"/>In the book of life, blessing, peace and a good livelihood, may we be remembered and inscribed before Thee, we and all Thy people the house of Israel for a good life and for peace. <tei:milestone unit="prayer-part"/><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/oseh_hashalom"/>Blessed art Thou, O Lord, who makes peace.<tei:milestone unit="prayer-part"/></tei:p>
         </tei:div>
         <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/viddui">
-          <tei:p xml:id="tavo"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:tavo_lefanekha_tefillatenu"/><tei:pb n="10" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n18_medium.jpg" xml:id="eve_minchah_viddui_s19"/>Our God and God of our fathers, may our prayer come before Thee. Do not withdraw Thyself from our supplication, for we are not so arrogant and stiff-necked as to declare before Thee, O Lord, our God and God of our fathers, we are righteous and have not sinned; in truth, we have sinned.<tei:milestone unit="prayer-part"/></tei:p>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:tavo_lefanekha_tefillatenu"/>
+          <tei:p xml:id="tavo"><tei:pb n="10" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n18_medium.jpg" xml:id="eve_minchah_viddui_s19"/>Our God and God of our fathers, may our prayer come before Thee. Do not withdraw Thyself from our supplication, for we are not so arrogant and stiff-necked as to declare before Thee, O Lord, our God and God of our fathers, we are righteous and have not sinned; in truth, we have sinned.</tei:p>
+          <tei:milestone unit="prayer-part"/>
           <tei:p xml:id="ashamnu"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:ashamnu"/><tei:pb n="11" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n20_medium.jpg" xml:id="eve_minchah_viddui_s21"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/1"/>We have incurred guilt, <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/2"/>we have been faithless, <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/3"/>we have robbed, <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/4"/>we have spoken evil, <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/5"/>we have perverted <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/6"/>and offended, <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/7"/>we have been presumptuous, <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/8"/>we have done violence, <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/9"/>we have dealt falsely, <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/10"/>we have given evil advice, <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/11"/>we have lied, <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/12"/>we have mocked, <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/13"/>we have rebelled, <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/14"/>we have abhorred, <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/15"/>we have been stubborn, <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/16"/>we have been perverse, <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/17"/>we have transgressed, <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/18"/>we have been hostile, <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/19"/>we have been stiff-necked, <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/20"/>we have been evil, <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/21"/>we have been corrupt, <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/22"/>we have committed abominations, <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/23"/>we have both gone astray <tei:milestone unit="stanza"/><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:ashamnu/24"/>and led astray.<tei:milestone unit="stanza"/><tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="sarnu"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/sarnu"/>We have turned away from Thy commandments and Thy good judgments but it did not profit us. <tei:milestone unit="chapter" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/sarnu/quotation/nehemiah/9"/><tei:milestone unit="verse" corresp="urn:x-opensiddur:text:bible:nehemiah/9/33"/><tei:seg type="quotation" source="urn:x-opensiddur:text:bible:nehemiah/9/33">But Thou art righteous in all that has come upon us, for Thou hast practised truth and it is we who have offended.</tei:seg><tei:milestone unit="verse"/><tei:milestone unit="chapter"/><tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="mah_nommar"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/mah_nommar"/>What are we to say before Thee, who dwells on high, and what are we to tell before Thee, who resides in the heavens? Surely Thou knowest both the hidden and the revealed.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="attah_yodea"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/attah_yodea"/>Thou knowest the secrets of the world and the profoundest mysteries of all the living. Thou dost search all our innermost recesses and examine the reins and the heart. Nothing is concealed from Thee, nothing is hidden from opposite Thine eyes.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="uvekhen"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/uvekhen"/>May it then be Thy will, O Lord our God and God of our fathers, to pardon us for all our sins, to forgive us for all our iniquities, and to grant us atonement for all our transgressions.<tei:milestone unit="prayer-part"/></tei:p>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/sarnu"/>
+          <tei:p xml:id="sarnu">We have turned away from Thy commandments and Thy good judgments but it did not profit us. <tei:milestone unit="chapter" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/sarnu/quotation/nehemiah/9"/><tei:milestone unit="verse" corresp="urn:x-opensiddur:text:bible:nehemiah/9/33"/><tei:seg type="quotation" source="urn:x-opensiddur:text:bible:nehemiah/9/33">But Thou art righteous in all that has come upon us, for Thou hast practised truth and it is we who have offended.</tei:seg><tei:milestone unit="verse"/><tei:milestone unit="chapter"/></tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/mah_nommar"/>
+          <tei:p xml:id="mah_nommar">What are we to say before Thee, who dwells on high, and what are we to tell before Thee, who resides in the heavens? Surely Thou knowest both the hidden and the revealed.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/attah_yodea"/>
+          <tei:p xml:id="attah_yodea">Thou knowest the secrets of the world and the profoundest mysteries of all the living. Thou dost search all our innermost recesses and examine the reins and the heart. Nothing is concealed from Thee, nothing is hidden from opposite Thine eyes.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/uvekhen"/>
+          <tei:p xml:id="uvekhen">May it then be Thy will, O Lord our God and God of our fathers, to pardon us for all our sins, to forgive us for all our iniquities, and to grant us atonement for all our transgressions.</tei:p>
+          <tei:milestone unit="prayer-part"/>
           <tei:milestone unit="prayer" corresp="urn:x-opensiddur:text:prayer:al_chet"/>
-          <tei:p xml:id="al_chet_01"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_01"/>For the sin we have committed before Thee under compulsion or voluntarily<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_02"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_02"/>And for the sin we have committed before Thee through hardening of the heart<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_03"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_03"/>For the sin we have committed before Thee without knowledge<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_04"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_04"/>And for the sin we have committed before Thee through utterance of the lips<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_05"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_05"/>For the sin we have committed before Thee openly or secretly<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_06"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_06"/>And for the sin we have committed before Thee through immorality<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_07"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_07"/>For the sin we have committed before Thee through speech of the mouth<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_08"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_08"/><tei:pb n="12" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n22_medium.jpg" xml:id="eve_minchah_viddui_s23"/>And for the sin we have committed before Thee deliberately and deceitfully<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_09"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_09"/>For the sin we have committed before Thee through meditation of the heart<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_10"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_10"/>And for the sin we have committed before Thee through outwitting our fellow-man<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_11"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_11"/>For the sin we have committed before Thee through a merely verbal admission<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_12"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_12"/>And for the sin we have committed before Thee through assignation for immorality<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_13"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_13"/>For the sin we have committed before Thee presumptuously or inadvertently<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_14"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_14"/>And for the sin we have committed before Thee through contempt for parents and teachers<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_15"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_15"/>For the sin we have committed before Thee through violence of the hand<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_16"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_16"/>And for the sin we have committed before Thee through profanation of the Divine Name<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_17"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_17"/>For the sin we have committed before Thee through folly of the mouth<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_18"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_18"/>And for the sin we have committed before Thee through impurity of the lips<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_19"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_19"/>For the sin we have committed before Thee through the evil inclination<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_20"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_20"/>And for the sin we have committed before Thee knowingly or unknowingly<tei:milestone unit="stanza"/></tei:p>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_01"/>
+          <tei:p xml:id="al_chet_01">For the sin we have committed before Thee under compulsion or voluntarily</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_02"/>
+          <tei:p xml:id="al_chet_02">And for the sin we have committed before Thee through hardening of the heart</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_03"/>
+          <tei:p xml:id="al_chet_03">For the sin we have committed before Thee without knowledge</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_04"/>
+          <tei:p xml:id="al_chet_04">And for the sin we have committed before Thee through utterance of the lips</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_05"/>
+          <tei:p xml:id="al_chet_05">For the sin we have committed before Thee openly or secretly</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_06"/>
+          <tei:p xml:id="al_chet_06">And for the sin we have committed before Thee through immorality</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_07"/>
+          <tei:p xml:id="al_chet_07">For the sin we have committed before Thee through speech of the mouth</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_08"/>
+          <tei:p xml:id="al_chet_08"><tei:pb n="12" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n22_medium.jpg" xml:id="eve_minchah_viddui_s23"/>And for the sin we have committed before Thee deliberately and deceitfully</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_09"/>
+          <tei:p xml:id="al_chet_09">For the sin we have committed before Thee through meditation of the heart</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_10"/>
+          <tei:p xml:id="al_chet_10">And for the sin we have committed before Thee through outwitting our fellow-man</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_11"/>
+          <tei:p xml:id="al_chet_11">For the sin we have committed before Thee through a merely verbal admission</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_12"/>
+          <tei:p xml:id="al_chet_12">And for the sin we have committed before Thee through assignation for immorality</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_13"/>
+          <tei:p xml:id="al_chet_13">For the sin we have committed before Thee presumptuously or inadvertently</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_14"/>
+          <tei:p xml:id="al_chet_14">And for the sin we have committed before Thee through contempt for parents and teachers</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_15"/>
+          <tei:p xml:id="al_chet_15">For the sin we have committed before Thee through violence of the hand</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_16"/>
+          <tei:p xml:id="al_chet_16">And for the sin we have committed before Thee through profanation of the Divine Name</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_17"/>
+          <tei:p xml:id="al_chet_17">For the sin we have committed before Thee through folly of the mouth</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_18"/>
+          <tei:p xml:id="al_chet_18">And for the sin we have committed before Thee through impurity of the lips</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_19"/>
+          <tei:p xml:id="al_chet_19">For the sin we have committed before Thee through the evil inclination</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_20"/>
+          <tei:p xml:id="al_chet_20">And for the sin we have committed before Thee knowingly or unknowingly</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/al_chet_refrain_occurrence_21"/>
           <tei:p xml:id="al_chet_21">
-            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/al_chet_refrain_occurrence_21"/>
             <tei:seg source="urn:x-opensiddur:text:prayer:al_chet/refrain" type="refrain">And for all these, O God of forgiveness, forgive us, pardon us, grant us atonement</tei:seg>
-            <tei:milestone unit="stanza"/>
           </tei:p>
-          <tei:p xml:id="al_chet_22"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_22"/>For the sin we have committed before Thee through a corruptible palm<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_23"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_23"/>And for the sin we have committed before Thee through deceit and lying<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_24"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_24"/>For the sin we have committed before Thee through an evil tongue<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_25"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_25"/>And for the sin we have committed before Thee through scoffing<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_26"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_26"/>For the sin we have committed before Thee through trade and commerce<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_27"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_27"/>And for the sin we have committed before Thee through food and drink<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_28"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_28"/>For the sin we have committed before Thee through usury and interest<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_29"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_29"/>And for the sin we have committed before Thee by stretching forth the neck<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_30"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_30"/><tei:pb n="13" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n24_medium.jpg" xml:id="eve_minchah_viddui_s25"/>For the sin we have committed before Thee by the glance of the eye<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_31"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_31"/>And for the sin we have committed before Thee by the conversation of our lips<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_32"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_32"/>For the sin we have committed before Thee with haughty eyes<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_33"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_33"/>And for the sin we have committed before Thee with an arrogant brow<tei:milestone unit="stanza"/></tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_22"/>
+          <tei:p xml:id="al_chet_22">For the sin we have committed before Thee through a corruptible palm</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_23"/>
+          <tei:p xml:id="al_chet_23">And for the sin we have committed before Thee through deceit and lying</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_24"/>
+          <tei:p xml:id="al_chet_24">For the sin we have committed before Thee through an evil tongue</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_25"/>
+          <tei:p xml:id="al_chet_25">And for the sin we have committed before Thee through scoffing</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_26"/>
+          <tei:p xml:id="al_chet_26">For the sin we have committed before Thee through trade and commerce</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_27"/>
+          <tei:p xml:id="al_chet_27">And for the sin we have committed before Thee through food and drink</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_28"/>
+          <tei:p xml:id="al_chet_28">For the sin we have committed before Thee through usury and interest</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_29"/>
+          <tei:p xml:id="al_chet_29">And for the sin we have committed before Thee by stretching forth the neck</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_30"/>
+          <tei:p xml:id="al_chet_30"><tei:pb n="13" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n24_medium.jpg" xml:id="eve_minchah_viddui_s25"/>For the sin we have committed before Thee by the glance of the eye</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_31"/>
+          <tei:p xml:id="al_chet_31">And for the sin we have committed before Thee by the conversation of our lips</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_32"/>
+          <tei:p xml:id="al_chet_32">For the sin we have committed before Thee with haughty eyes</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_33"/>
+          <tei:p xml:id="al_chet_33">And for the sin we have committed before Thee with an arrogant brow</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/al_chet_refrain_occurrence_34"/>
           <tei:p xml:id="al_chet_34">
-            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/al_chet_refrain_occurrence_34"/>
             <tei:seg source="urn:x-opensiddur:text:prayer:al_chet/refrain" type="refrain">For all these, O God of forgiveness, forgive us, pardon us, grant us atonement</tei:seg>
-            <tei:milestone unit="stanza"/>
           </tei:p>
-          <tei:p xml:id="al_chet_35"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_35"/>For the sin we have committed before Thee through casting off the yoke<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_36"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_36"/>And for the sin we have committed before Thee through contentiousness<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_37"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_37"/>For the sin we have committed before Thee by trapping our fellow-man<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_38"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_38"/>And for the sin we have committed before Thee through an envious eye<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_39"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_39"/>For the sin we have committed before Thee through frivolity<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_40"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_40"/>And for the sin we have committed before Thee through stiff-neckedness<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_41"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_41"/>For the sin we have committed before Thee in that our feet hastened to evil<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_42"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_42"/>And for the sin we have committed before Thee through tale-bearing<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_43"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_43"/>For the sin we have committed before Thee through a vain oath<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_44"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_44"/>And for the sin we have committed before Thee through causeless hatred<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_45"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_45"/>For the sin we have committed before Thee through breach of trust<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_46"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_46"/>And for the sin we have committed before Thee through confusion of the heart<tei:milestone unit="stanza"/></tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_35"/>
+          <tei:p xml:id="al_chet_35">For the sin we have committed before Thee through casting off the yoke</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_36"/>
+          <tei:p xml:id="al_chet_36">And for the sin we have committed before Thee through contentiousness</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_37"/>
+          <tei:p xml:id="al_chet_37">For the sin we have committed before Thee by trapping our fellow-man</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_38"/>
+          <tei:p xml:id="al_chet_38">And for the sin we have committed before Thee through an envious eye</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_39"/>
+          <tei:p xml:id="al_chet_39">For the sin we have committed before Thee through frivolity</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_40"/>
+          <tei:p xml:id="al_chet_40">And for the sin we have committed before Thee through stiff-neckedness</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_41"/>
+          <tei:p xml:id="al_chet_41">For the sin we have committed before Thee in that our feet hastened to evil</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_42"/>
+          <tei:p xml:id="al_chet_42">And for the sin we have committed before Thee through tale-bearing</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_43"/>
+          <tei:p xml:id="al_chet_43">For the sin we have committed before Thee through a vain oath</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_44"/>
+          <tei:p xml:id="al_chet_44">And for the sin we have committed before Thee through causeless hatred</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_45"/>
+          <tei:p xml:id="al_chet_45">For the sin we have committed before Thee through breach of trust</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_46"/>
+          <tei:p xml:id="al_chet_46">And for the sin we have committed before Thee through confusion of the heart</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/al_chet_refrain_occurrence_47"/>
           <tei:p xml:id="al_chet_47">
-            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/al_chet_refrain_occurrence_47"/>
             <tei:seg source="urn:x-opensiddur:text:prayer:al_chet/refrain" type="refrain">And for all these, O God of forgiveness, forgive us, pardon us, grant us atonement</tei:seg>
-            <tei:milestone unit="stanza"/>
           </tei:p>
-          <tei:p xml:id="al_chet_48"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_48"/>And for the sins for which we owe a whole-offering<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_49"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_49"/>And for the sins for which we owe a sin-offering<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="al_chet_50"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_50"/>And for the sins for which we owe an offering that varies with rich and poor<tei:milestone unit="stanza"/></tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_48"/>
+          <tei:p xml:id="al_chet_48">And for the sins for which we owe a whole-offering</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_49"/>
+          <tei:p xml:id="al_chet_49">And for the sins for which we owe a sin-offering</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/verse_50"/>
+          <tei:p xml:id="al_chet_50">And for the sins for which we owe an offering that varies with rich and poor</tei:p>
+          <tei:milestone unit="stanza"/>
           <tei:pb n="14" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n26_medium.jpg" xml:id="eve_minchah_viddui_s27"/>
           <j:conditional xml:id="eve_diplomatic_frankfurt_reference">
             <tei:fs type="opensiddur:paratext">
@@ -350,11 +504,21 @@
               </tei:f>
             </tei:fs>
           </j:conditional>
-          <tei:p xml:id="ordinary_penalties_1"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/ordinary_penalties_1"/>And for the sins for which we owe a guilt-offering for certain or doubtful offences<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="ordinary_penalties_2"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/ordinary_penalties_2"/>And for the sins for which we have incurred blows of chastisement<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="ordinary_penalties_3"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/ordinary_penalties_3"/>And for the sins for which we have incurred forty blows<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="ordinary_penalties_4"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/ordinary_penalties_4"/>And for the sins for which we have incurred death at the hands of Heaven<tei:milestone unit="stanza"/></tei:p>
-          <tei:p xml:id="ordinary_penalties_5"><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/ordinary_penalties_5"/>And for the sins for which we have incurred extermination and childlessness<tei:milestone unit="stanza"/></tei:p>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/ordinary_penalties_1"/>
+          <tei:p xml:id="ordinary_penalties_1">And for the sins for which we owe a guilt-offering for certain or doubtful offences</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/ordinary_penalties_2"/>
+          <tei:p xml:id="ordinary_penalties_2">And for the sins for which we have incurred blows of chastisement</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/ordinary_penalties_3"/>
+          <tei:p xml:id="ordinary_penalties_3">And for the sins for which we have incurred forty blows</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/ordinary_penalties_4"/>
+          <tei:p xml:id="ordinary_penalties_4">And for the sins for which we have incurred death at the hands of Heaven</tei:p>
+          <tei:milestone unit="stanza"/>
+          <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/ordinary_penalties_5"/>
+          <tei:p xml:id="ordinary_penalties_5">And for the sins for which we have incurred extermination and childlessness</tei:p>
+          <tei:milestone unit="stanza"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_chet/refrain@prayerbook_for_the_eve_of_atonement-marmorstein-1965-en"/>
           <j:endConditional target="#eve_gate_ordinary_penalties_1"/>
           <j:conditional xml:id="eve_frankfurt_expanded">
@@ -374,7 +538,9 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/frankfurt_penalties@prayerbook_for_the_eve_of_atonement-marmorstein-1965-en"/>
           <j:endConditional target="#eve_frankfurt_expanded_rite"/>
           <j:endConditional target="#eve_frankfurt_expanded"/>
-          <tei:p xml:id="capital_penalties"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/capital_penalties"/>And for the sins for which we have incurred the four legal death penalties: stoning, burning, beheading and strangling, because of positive commandments and negative, whether linked with a positive commandment or not, and because of those that are known to us, and not known to us. Those known to us we have already declared and confessed before Thee; as for those unknown to us, before Thee they are known and revealed, according to the word that has been said: <tei:milestone unit="chapter" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/capital_penalties/quotation/deuteronomy/29"/><tei:milestone unit="verse" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/capital_penalties/quotation/deuteronomy/29/28"/><tei:seg type="quotation" source="urn:x-opensiddur:text:bible:deuteronomy/29/28">The secret things belong to the Lord our God but the</tei:seg><tei:milestone unit="verse"/><tei:milestone unit="chapter"/><tei:milestone unit="prayer-part"/></tei:p>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/capital_penalties"/>
+          <tei:p xml:id="capital_penalties">And for the sins for which we have incurred the four legal death penalties: stoning, burning, beheading and strangling, because of positive commandments and negative, whether linked with a positive commandment or not, and because of those that are known to us, and not known to us. Those known to us we have already declared and confessed before Thee; as for those unknown to us, before Thee they are known and revealed, according to the word that has been said: <tei:milestone unit="chapter" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/capital_penalties/quotation/deuteronomy/29"/><tei:milestone unit="verse" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/capital_penalties/quotation/deuteronomy/29/28"/><tei:seg type="quotation" source="urn:x-opensiddur:text:bible:deuteronomy/29/28">The secret things belong to the Lord our God but the</tei:seg><tei:milestone unit="verse"/><tei:milestone unit="chapter"/></tei:p>
+          <tei:milestone unit="prayer-part"/>
           <j:conditional xml:id="eve_frankfurt_documentary">
             <tei:fs type="opensiddur:paratext">
               <tei:f name="performance-rubrics">
@@ -392,13 +558,21 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/frankfurt_penalties@prayerbook_for_the_eve_of_atonement-marmorstein-1965-en"/>
           <j:endConditional target="#eve_frankfurt_documentary_rite"/>
           <j:endConditional target="#eve_frankfurt_documentary"/>
-          <tei:p xml:id="capital_penalties_continued"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/capital_penalties_continued"/><tei:milestone unit="chapter" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/capital_penalties_continued/quotation/deuteronomy/29"/><tei:milestone unit="verse" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/capital_penalties_continued/quotation/deuteronomy/29/28"/><tei:seg type="quotation" source="urn:x-opensiddur:text:bible:deuteronomy/29/28"><tei:pb n="15" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n28_medium.jpg" xml:id="eve_minchah_viddui_s29"/>revealed are incumbent upon us and our children for ever to fulfil all the words of this Torah.</tei:seg><tei:milestone unit="verse"/><tei:milestone unit="chapter"/> For Thou dost forgive Israel and pardon the tribes of Jeshurun in every generation, and besides Thee we have no King who pardons and forgives.<tei:milestone unit="prayer-part"/></tei:p>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/capital_penalties_continued"/>
+          <tei:p xml:id="capital_penalties_continued"><tei:milestone unit="chapter" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/capital_penalties_continued/quotation/deuteronomy/29"/><tei:milestone unit="verse" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/capital_penalties_continued/quotation/deuteronomy/29/28"/><tei:seg type="quotation" source="urn:x-opensiddur:text:bible:deuteronomy/29/28"><tei:pb n="15" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n28_medium.jpg" xml:id="eve_minchah_viddui_s29"/>revealed are incumbent upon us and our children for ever to fulfil all the words of this Torah.</tei:seg><tei:milestone unit="verse"/><tei:milestone unit="chapter"/> For Thou dost forgive Israel and pardon the tribes of Jeshurun in every generation, and besides Thee we have no King who pardons and forgives.</tei:p>
+          <tei:milestone unit="prayer-part"/>
           <tei:milestone unit="prayer"/>
-          <tei:p xml:id="elohai_ad_shelo"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/elohai_ad_shelo"/>My God, before I was formed I was of no worth and now that I have been formed, it is as though I had not been formed. Dust am I during my life, how much more so after my death. Behold, I am before Thee like a vessel filled with shame and disgrace. May it be Thy will, O Lord my God and God of my fathers, that I may sin no more, and whatever I have sinned before Thee, blot out in Thy great compassion but not through sufferings and grievous illnesses.<tei:milestone unit="prayer-part"/></tei:p>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/elohai_ad_shelo"/>
+          <tei:p xml:id="elohai_ad_shelo">My God, before I was formed I was of no worth and now that I have been formed, it is as though I had not been formed. Dust am I during my life, how much more so after my death. Behold, I am before Thee like a vessel filled with shame and disgrace. May it be Thy will, O Lord my God and God of my fathers, that I may sin no more, and whatever I have sinned before Thee, blot out in Thy great compassion but not through sufferings and grievous illnesses.</tei:p>
+          <tei:milestone unit="prayer-part"/>
         </tei:div>
         <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/closing">
-          <tei:p xml:id="elohai_netzor"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/elohai_netzor"/><tei:pb n="15" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n28_medium.jpg" xml:id="eve_minchah_closing_s29"/>My God, guard my tongue from evil and my lips from speaking falsehood. Towards those who curse me, let my soul be silent and let my soul be as dust in relation to everything. Open my heart to Thy Torah and let my soul pursue Thy commandments and as for all those that devise evil against me, speedily frustrate their counsel and upset their plan. Do this for the sake of Thy Name, do this for the sake of Thy right hand, do this for the sake of Thy holiness, do this for the sake of Thy Torah <tei:milestone unit="chapter" corresp="urn:x-opensiddur:text:prayer:amidah/elohai_netzor/quotation/psalms/60"/><tei:milestone unit="verse" corresp="urn:x-opensiddur:text:bible:psalms/60/7"/><tei:seg type="quotation" source="urn:x-opensiddur:text:bible:psalms/60/7">so that those who love Thee may be delivered. Save with Thy right hand and respond to me.</tei:seg><tei:milestone unit="verse"/><tei:milestone unit="chapter"/> <tei:milestone unit="chapter" corresp="urn:x-opensiddur:text:prayer:amidah/elohai_netzor/quotation/psalms/19"/><tei:milestone unit="verse" corresp="urn:x-opensiddur:text:bible:psalms/19/15"/><tei:seg type="quotation" source="urn:x-opensiddur:text:bible:psalms/19/15">May the words of my mouth and the meditation of my heart find favour before Thee, O Lord, my Rock and my Redeemer.</tei:seg><tei:milestone unit="verse"/><tei:milestone unit="chapter"/> May He who makes peace in His heights, make peace for us and for all Israel, and say, Amen.<tei:milestone unit="prayer-part"/></tei:p>
-          <tei:p xml:id="yehi_ratzon"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/>May it find favour before Thee, O Lord our God and God of our fathers that the sanctuary be rebuilt speedily in our days, and grant our portion in Thy Torah. There we will serve Thee in awe as in the days of old and as in former years. <tei:milestone unit="chapter" corresp="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon/quotation/malachi/3"/><tei:milestone unit="verse" corresp="urn:x-opensiddur:text:bible:malachi/3/4"/><tei:seg type="quotation" source="urn:x-opensiddur:text:bible:malachi/3/4">And pleasant unto the Lord shall be the offering of Judah and Jerusalem as in the days of old and former years.</tei:seg><tei:milestone unit="verse"/><tei:milestone unit="chapter"/><tei:milestone unit="prayer-part"/></tei:p>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/elohai_netzor"/>
+          <tei:p xml:id="elohai_netzor"><tei:pb n="15" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n28_medium.jpg" xml:id="eve_minchah_closing_s29"/>My God, guard my tongue from evil and my lips from speaking falsehood. Towards those who curse me, let my soul be silent and let my soul be as dust in relation to everything. Open my heart to Thy Torah and let my soul pursue Thy commandments and as for all those that devise evil against me, speedily frustrate their counsel and upset their plan. Do this for the sake of Thy Name, do this for the sake of Thy right hand, do this for the sake of Thy holiness, do this for the sake of Thy Torah <tei:milestone unit="chapter" corresp="urn:x-opensiddur:text:prayer:amidah/elohai_netzor/quotation/psalms/60"/><tei:milestone unit="verse" corresp="urn:x-opensiddur:text:bible:psalms/60/7"/><tei:seg type="quotation" source="urn:x-opensiddur:text:bible:psalms/60/7">so that those who love Thee may be delivered. Save with Thy right hand and respond to me.</tei:seg><tei:milestone unit="verse"/><tei:milestone unit="chapter"/> <tei:milestone unit="chapter" corresp="urn:x-opensiddur:text:prayer:amidah/elohai_netzor/quotation/psalms/19"/><tei:milestone unit="verse" corresp="urn:x-opensiddur:text:bible:psalms/19/15"/><tei:seg type="quotation" source="urn:x-opensiddur:text:bible:psalms/19/15">May the words of my mouth and the meditation of my heart find favour before Thee, O Lord, my Rock and my Redeemer.</tei:seg><tei:milestone unit="verse"/><tei:milestone unit="chapter"/> May He who makes peace in His heights, make peace for us and for all Israel, and say, Amen.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/>
+          <tei:p xml:id="yehi_ratzon">May it find favour before Thee, O Lord our God and God of our fathers that the sanctuary be rebuilt speedily in our days, and grant our portion in Thy Torah. There we will serve Thee in awe as in the days of old and as in former years. <tei:milestone unit="chapter" corresp="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon/quotation/malachi/3"/><tei:milestone unit="verse" corresp="urn:x-opensiddur:text:bible:malachi/3/4"/><tei:seg type="quotation" source="urn:x-opensiddur:text:bible:malachi/3/4">And pleasant unto the Lord shall be the offering of Judah and Jerusalem as in the days of old and former years.</tei:seg><tei:milestone unit="verse"/><tei:milestone unit="chapter"/></tei:p>
+          <tei:milestone unit="prayer-part"/>
         </tei:div>
         <tei:note type="instruction" xml:lang="en"><tei:milestone unit="rubric" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/repetition_direction"/>The Reader repeats the <tei:foreign xml:lang="he">שמנה עשרה</tei:foreign> aloud, but only until <tei:foreign xml:lang="he">עושה השלום</tei:foreign> omitting the <tei:foreign xml:lang="he">וידוי</tei:foreign> and says the complete Kaddish, followed by <tei:foreign xml:lang="he">עלינו</tei:foreign>.<tei:milestone unit="rubric"/></tei:note>
       </tei:div>
