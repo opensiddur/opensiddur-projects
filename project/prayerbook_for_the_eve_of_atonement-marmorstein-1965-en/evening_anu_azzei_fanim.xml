@@ -24,6 +24,47 @@
           <tei:licence target="http://www.creativecommons.org/publicdomain/zero/1.0">Creative Commons Zero (Public Domain Dedication)</tei:licence>
         </tei:availability>
       </tei:publicationStmt>
-      <tei:sourceDesc><tei:bibl><tei:ptr target="/prayerbook_for_the_eve_of_atonement-marmorstein-1965-en/index#eve_source_bibl"/></tei:bibl></tei:sourceDesc></tei:fileDesc>
+      <tei:sourceDesc>
+        <tei:bibl>
+          <tei:ptr target="/prayerbook_for_the_eve_of_atonement-marmorstein-1965-en/index#eve_source_bibl"/>
+        </tei:bibl>
+      </tei:sourceDesc>
+    </tei:fileDesc>
   </tei:teiHeader>
-  <tei:text><tei:body><tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/maariv/selichot_following/anu_azzei_fanim"><tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/maariv/selichot_following/anu_azzei_fanim/frankfurt"><j:conditional xml:id="anu_azzei_fanim_frankfurt"><tei:fs type="opensiddur:rite"><tei:f name="frankfurt_am_main"><tei:binary value="true"/></tei:f></tei:fs></j:conditional><tei:p xml:id="eve_anu_azzei_fanim_frankfurt_frankfurt_direction"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/maariv/selichot_following/anu_azzei_fanim/frankfurt/frankfurt_direction"/><tei:note type="instruction" xml:lang="en"><tei:seg type="optional-page-reference">In Frankfurt a. M. <tei:foreign xml:lang="he">אנא תבא לפניך</tei:foreign>, page <tei:ref type="page" target="urn:x-opensiddur:text:siddur:yom_kippur/eve/maariv/confession/ana_tavo@prayerbook_for_the_eve_of_atonement-marmorstein-1965-en"/>, is now said.</tei:seg></tei:note><tei:milestone unit="prayer-part"/></tei:p><j:endConditional target="#anu_azzei_fanim_frankfurt"/></tei:div><tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/maariv/selichot_following/anu_azzei_fanim/customary"><j:conditional xml:id="anu_azzei_fanim_customary"><tei:fs type="opensiddur:rite"><tei:f name="frankfurt_am_main"><tei:binary value="false"/></tei:f></tei:fs></j:conditional><tei:p xml:id="eve_anu_azzei_fanim_customary_ordinary_response"><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/maariv/selichot_following/anu_azzei_fanim/customary/ordinary_response"/><tei:choice><tei:sic>Wer</tei:sic><tei:corr>We</tei:corr></tei:choice> are insolent but Thou art merciful and gracious, we are stiff-necked but Thou art forbearing, we are full of iniquity but Thou art full of compassion, our days are as a passing shadow but Thou art He whose years are without end.<tei:milestone unit="prayer-part"/></tei:p><j:endConditional target="#anu_azzei_fanim_customary"/></tei:div></tei:div></tei:body></tei:text></tei:TEI>
+  <tei:text>
+    <tei:body>
+      <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/maariv/selichot_following/anu_azzei_fanim">
+        <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/maariv/selichot_following/anu_azzei_fanim/frankfurt">
+          <j:conditional xml:id="anu_azzei_fanim_frankfurt">
+            <tei:fs type="opensiddur:rite">
+              <tei:f name="frankfurt_am_main">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:conditional>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/maariv/selichot_following/anu_azzei_fanim/frankfurt/frankfurt_direction"/>
+          <tei:p xml:id="eve_anu_azzei_fanim_frankfurt_frankfurt_direction">
+            <tei:note type="instruction" xml:lang="en">
+              <tei:seg type="optional-page-reference">In Frankfurt a. M. <tei:foreign xml:lang="he">אנא תבא לפניך</tei:foreign>, page <tei:ref type="page" target="urn:x-opensiddur:text:siddur:yom_kippur/eve/maariv/confession/ana_tavo@prayerbook_for_the_eve_of_atonement-marmorstein-1965-en"/>, is now said.</tei:seg>
+            </tei:note>
+          </tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <j:endConditional target="#anu_azzei_fanim_frankfurt"/>
+        </tei:div>
+        <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/maariv/selichot_following/anu_azzei_fanim/customary">
+          <j:conditional xml:id="anu_azzei_fanim_customary">
+            <tei:fs type="opensiddur:rite">
+              <tei:f name="frankfurt_am_main">
+                <tei:binary value="false"/>
+              </tei:f>
+            </tei:fs>
+          </j:conditional>
+          <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/maariv/selichot_following/anu_azzei_fanim/customary/ordinary_response"/>
+          <tei:p xml:id="eve_anu_azzei_fanim_customary_ordinary_response"><tei:choice><tei:sic>Wer</tei:sic><tei:corr>We</tei:corr></tei:choice> are insolent but Thou art merciful and gracious, we are stiff-necked but Thou art forbearing, we are full of iniquity but Thou art full of compassion, our days are as a passing shadow but Thou art He whose years are without end.</tei:p>
+          <tei:milestone unit="prayer-part"/>
+          <j:endConditional target="#anu_azzei_fanim_customary"/>
+        </tei:div>
+      </tei:div>
+    </tei:body>
+  </tei:text>
+</tei:TEI>
