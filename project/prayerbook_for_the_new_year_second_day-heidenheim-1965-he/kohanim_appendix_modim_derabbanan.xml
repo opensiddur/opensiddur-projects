@@ -1,4 +1,3 @@
-<?xml version='1.0' encoding='UTF-8'?>
 <tei:TEI xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:j="http://jewishliturgy.org/ns/jlptei/2" xml:lang="he">
   <tei:teiHeader>
     <tei:fileDesc>
@@ -36,10 +35,25 @@
   <tei:text>
     <tei:body>
       <tei:div corresp="urn:x-opensiddur:text:siddur:rosh_hashanah/hosafot/birkat_kohanim/modim_derabbanan" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n376.jpg">
+        <j:declare xml:id="kohanim_appendix_modim_derabbanan_wording">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim_derabbanan/heidenheim_1965_printing_1/earlier">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim_derabbanan/heidenheim_1965_printing_1/kohanim_appendix">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim_derabbanan/heidenheim_1965_printing_2/earlier">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim_derabbanan/heidenheim_1965_printing_2/kohanim_appendix">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
         <tei:note type="description" xml:lang="he">הקהל.</tei:note>
-        <tei:p>
-          <tei:seg source="urn:x-opensiddur:text:prayer:amidah/hodaah/modim_derabbanan">מוֹדִים אֲנַֽחְנוּ לָךְ שָׁאַתָּה הוּא <j:divineName>יְיָ</j:divineName> <j:divineName>אֱלֹהֵֽינוּ</j:divineName> וֵ<j:divineName>אלֹהֵי</j:divineName> אֲבוֹתֵֽינוּ <j:divineName>אֱלֹהֵי</j:divineName> כָל־בָּשָׂר יוֹצְרֵֽנוּ יוֹצֵר בְּרֵאשִׁית בְּרָכוֹת וְהוֹדָאוֹת לְשִׁמְךָ הַגָּדוֹל וְהַקָּדוֹשׁ עַל שֶׁהֶחֱיִיתָֽנוּ וְקִיַּמְתָּֽנוּ כֵּן תְּחַיֵּֽנוּ וּתְקַיְּמֵֽנוּ וְתֶאֱסוֹף גָּלֻיּוֹתֵֽינוּ לְחַצְרֹת קָדְשֶֽׁךָ לִשְׁמֹר חֻקֶּֽיךָ וְלַעֲשׂוֹת רְצוֹנֶֽךָ וּלְעָבְדְּךָ בְּלֵבָב שָׁלֵם עַל שֶׁאֲנַֽחְנוּ מוֹדִים לָךְ. בָּרוּךְ <j:divineName>אֵל</j:divineName> הַהוֹדָאוֹת: </tei:seg>
-        </tei:p>
+        <tei:p><j:transclude type="inline" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim_derabbanan@prayerbook_for_the_new_year-heidenheim-1965-he"/> </tei:p>
+        <j:endDeclare target="#kohanim_appendix_modim_derabbanan_wording"/>
       </tei:div>
     </tei:body>
   </tei:text>
