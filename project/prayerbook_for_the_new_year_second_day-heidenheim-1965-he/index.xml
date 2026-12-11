@@ -121,6 +121,20 @@
           <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/codex">נספחים</tei:head>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:hosafot/hymns_appendix@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
           <tei:div xml:id="day_two_kohanim_appendix">
+            <j:conditional xml:id="day_two_kohanim_appendix_condition">
+              <j:all>
+                <tei:fs type="opensiddur:quorum">
+                  <tei:f name="minyan">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+                <tei:fs type="opensiddur:practice">
+                  <tei:f name="birkat-kohanim">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:all>
+            </j:conditional>
             <tei:pb ed="1965" n="20" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n375.jpg"/>
             <tei:head xml:lang="he">סדר נשיאת כפים.</tei:head>
             <tei:note type="instruction" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n375.jpg">כשהחזן אומר ומפני חטאינו תאמר זה:</tei:note>
@@ -158,31 +172,128 @@
             <tei:note type="instruction" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n379.jpg">הכהנים יזהרו בנעילת מנעליהם שלא יגעו בם בידים ואם נגעו יחזרו ליטול ידיהם.</tei:note>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/hosafot/birkat_kohanim/sim_shalom@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/hosafot/birkat_kohanim/besefer@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:endConditional target="#day_two_kohanim_appendix_condition"/>
           </tei:div>
           <tei:div xml:id="day_two_daily_psalms">
             <tei:pb ed="1965" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n380.jpg"/>
             <tei:head xml:lang="he">שיר של יום.</tei:head>
-            <tei:note type="description" xml:lang="de-Hebr" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n380.jpg">אַם זאָננטאַג.</tei:note>
-            <tei:note type="description" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n380.jpg">היום ראשון בשבת שבו הלויים היו אומרים במקדש</tei:note>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/hosafot/daily_psalms/sunday@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-            <tei:note type="description" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n380.jpg"><tei:foreign xml:lang="de-Hebr">אַם מאָנטאַג.</tei:foreign> היום שני בשבת שבו הלויים היו אומרים במקדש</tei:note>
-            <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/48@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-            <tei:note type="description" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n381.jpg"><tei:foreign xml:lang="de-Hebr">אַם דיענסטאַג.</tei:foreign> היום שלישי בשבת שבו הלויים היו אומרים במקדש</tei:note>
-            <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/82@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-            <tei:note type="description" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n381.jpg"><tei:foreign xml:lang="de-Hebr">אַם מיטטוואָך.</tei:foreign> היום רביעי בשבת שבו הלויים היו אומרים במקדש</tei:note>
-            <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/94@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-            <tei:note type="description" xml:lang="de-Hebr" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n382.jpg">אַם דאָננערסטאַג.</tei:note>
-            <tei:note type="description" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n382.jpg">היום חמישי בשבת שבו הלויים היו אומרים במקדש</tei:note>
-            <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/81@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-            <tei:pb ed="1965" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n383.jpg"/>
-            <tei:note type="description" xml:lang="de-Hebr" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n383.jpg">אַם פֿרייטאַג.</tei:note>
-            <tei:note type="description" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n383.jpg">היום ששי בשבת שבו הלויים היו אומרים במקדש</tei:note>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/hosafot/daily_psalms/93@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-            <tei:note type="description" xml:lang="de-Hebr" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n383.jpg">אַם שבת.</tei:note>
-            <tei:note type="description" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n383.jpg">היום יום שבת קודש שבו הלויים היו אומרים במקדש</tei:note>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/hosafot/daily_psalms/92@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <tei:div>
+              <j:conditional xml:id="day_two_daily_psalm_sunday">
+                <tei:note type="instruction" xml:lang="de-Hebr">אַם זאָננטאַג.</tei:note>
+                <j:all>
+                  <tei:fs type="opensiddur:day-of-week">
+                    <tei:f name="hebrew-day">
+                      <tei:numeric value="1"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:all>
+              </j:conditional>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/psalms/sunday/intro@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/hosafot/daily_psalms/sunday@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:endConditional target="#day_two_daily_psalm_sunday"/>
+            </tei:div>
+            <tei:div>
+              <j:conditional xml:id="day_two_daily_psalm_monday">
+                <tei:note type="instruction" xml:lang="de-Hebr">אַם מאָנטאַג.</tei:note>
+                <j:all>
+                  <tei:fs type="opensiddur:day-of-week">
+                    <tei:f name="hebrew-day">
+                      <tei:numeric value="2"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:all>
+              </j:conditional>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/psalms/monday/intro@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/48@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:endConditional target="#day_two_daily_psalm_monday"/>
+            </tei:div>
+            <tei:div>
+              <j:conditional xml:id="day_two_daily_psalm_tuesday">
+                <tei:note type="instruction" xml:lang="de-Hebr">אַם דיענסטאַג.</tei:note>
+                <j:all>
+                  <tei:fs type="opensiddur:day-of-week">
+                    <tei:f name="hebrew-day">
+                      <tei:numeric value="3"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:all>
+              </j:conditional>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/psalms/tuesday/intro@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/82@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:endConditional target="#day_two_daily_psalm_tuesday"/>
+            </tei:div>
+            <tei:div>
+              <j:conditional xml:id="day_two_daily_psalm_wednesday">
+                <tei:note type="instruction" xml:lang="de-Hebr">אַם מיטטוואָך.</tei:note>
+                <j:all>
+                  <tei:fs type="opensiddur:day-of-week">
+                    <tei:f name="hebrew-day">
+                      <tei:numeric value="4"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:all>
+              </j:conditional>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/psalms/wednesday/intro@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/94@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:endConditional target="#day_two_daily_psalm_wednesday"/>
+            </tei:div>
+            <tei:div>
+              <j:conditional xml:id="day_two_daily_psalm_thursday">
+                <tei:note type="instruction" xml:lang="de-Hebr">אַם דאָננערסטאַג.</tei:note>
+                <j:all>
+                  <tei:fs type="opensiddur:day-of-week">
+                    <tei:f name="hebrew-day">
+                      <tei:numeric value="5"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:all>
+              </j:conditional>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/psalms/thursday/intro@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/81@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:endConditional target="#day_two_daily_psalm_thursday"/>
+            </tei:div>
+            <tei:div>
+              <tei:pb ed="1965" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n383.jpg"/>
+              <j:conditional xml:id="day_two_daily_psalm_friday">
+                <tei:note type="instruction" xml:lang="de-Hebr">אַם פֿרייטאַג.</tei:note>
+                <j:all>
+                  <tei:fs type="opensiddur:day-of-week">
+                    <tei:f name="hebrew-day">
+                      <tei:numeric value="6"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:all>
+              </j:conditional>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/psalms/friday/intro@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/hosafot/daily_psalms/93@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:endConditional target="#day_two_daily_psalm_friday"/>
+            </tei:div>
+            <tei:div>
+              <j:conditional xml:id="day_two_daily_psalm_shabbat">
+                <tei:note type="instruction" xml:lang="de-Hebr">אַם שבת.</tei:note>
+                <j:all>
+                  <tei:fs type="opensiddur:day-of-week">
+                    <tei:f name="hebrew-day">
+                      <tei:numeric value="7"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:all>
+              </j:conditional>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shir_shel_yom/introduction@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/hosafot/daily_psalms/92@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:endConditional target="#day_two_daily_psalm_shabbat"/>
+            </tei:div>
           </tei:div>
           <tei:div xml:id="day_two_kaddish_appendix">
+            <j:conditional xml:id="day_two_kaddish_appendix_condition">
+              <j:all>
+                <tei:fs type="opensiddur:quorum">
+                  <tei:f name="minyan">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:all>
+            </j:conditional>
             <tei:pb ed="1965" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n384.jpg"/>
             <tei:head xml:lang="he">קדיש.</tei:head>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/hosafot/kaddish/preface@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
@@ -200,6 +311,7 @@
             <j:endConditional target="#appendix_rabbinic_kaddish"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/yehe_shelama@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:endConditional target="#day_two_kaddish_appendix_condition"/>
           </tei:div>
         </tei:div>
       </tei:div>
