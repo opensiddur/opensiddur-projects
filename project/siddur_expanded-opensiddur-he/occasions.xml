@@ -38,7 +38,7 @@
   <tei:text>
     <tei:body>
       <tei:div corresp="urn:x-opensiddur:text:siddur:expanded/occasions">
-        <j:conditional xml:id="expanded_condition_2614">
+        <j:conditional xml:id="expanded_condition_2608">
           <tei:fs type="opensiddur:holiday-aggregate">
             <tei:f name="eruv-tavshilin">
               <tei:binary value="true"/>
@@ -53,8 +53,8 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eruv/blessing"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eruv_tavshilin/declaration"/>
         </tei:div>
-        <j:endConditional target="#expanded_condition_2614"/>
-        <j:conditional xml:id="expanded_condition_2615">
+        <j:endConditional target="#expanded_condition_2608"/>
+        <j:conditional xml:id="expanded_condition_2609">
           <j:all>
             <j:all>
               <tei:fs type="opensiddur:holiday-aggregate">
@@ -163,7 +163,7 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shehecheyanu"/>
           <j:endConditional target="#occurrence_395_festival_candles_shehecheyanu"/>
         </tei:div>
-        <j:endConditional target="#expanded_condition_2615"/>
+        <j:endConditional target="#expanded_condition_2609"/>
         <tei:div>
           <tei:pb n="669" ed="1949 rosh hashana and erev yom kippur" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n693_medium.jpg"/>
           <j:conditional xml:id="occurrence_399_festival_rh_tashlikh_day">
@@ -273,7 +273,7 @@
           </tei:div>
           <j:endConditional target="#occurrence_401_festival_rh_kapparot_day"/>
         </tei:div>
-        <j:conditional xml:id="expanded_condition_2616">
+        <j:conditional xml:id="expanded_condition_2610">
           <j:all>
             <tei:fs type="opensiddur:hebrew-date">
               <tei:f name="month">
@@ -308,8 +308,8 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hadlaqat_ner_yom_kippur/blessing"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/text/yk_shehecheyanu"/>
         </tei:div>
-        <j:endConditional target="#expanded_condition_2616"/>
-        <j:conditional xml:id="expanded_condition_2617">
+        <j:endConditional target="#expanded_condition_2610"/>
+        <j:conditional xml:id="expanded_condition_2611">
           <tei:fs type="opensiddur:hebrew-date">
             <tei:f name="day">
               <tei:numeric value="3" max="15"/>
@@ -317,7 +317,7 @@
           </tei:fs>
         </j:conditional>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:berakhot/birkat_halevanah"/>
-        <j:endConditional target="#expanded_condition_2617"/>
+        <j:endConditional target="#expanded_condition_2611"/>
       </tei:div>
     </tei:body>
   </tei:text>

@@ -38,7 +38,7 @@
   <tei:text>
     <tei:body>
       <tei:div corresp="urn:x-opensiddur:text:siddur:expanded/readings_afternoon_haftarah">
-        <j:conditional xml:id="expanded_condition_2487">
+        <j:conditional xml:id="expanded_condition_2481">
           <tei:note type="instruction" xml:lang="en">Fast Day (Afternoon)</tei:note>
           <j:any>
             <tei:fs type="opensiddur:holiday-aggregate">
@@ -53,9 +53,13 @@
             </tei:fs>
           </j:any>
         </j:conditional>
-        <j:transclude type="external" target="urn:x-opensiddur:text:bible:reading/fast_day_afternoon/haftarah"/>
-        <j:endConditional target="#expanded_condition_2487"/>
-        <j:conditional xml:id="expanded_condition_2489">
+        <tei:div>
+          <tei:head xml:lang="he">הפטרה — יוֹם תַּעֲנִית (מִנְחָה)</tei:head>
+          <tei:head xml:lang="en">Haftarah — Fast Day (Afternoon)</tei:head>
+          <j:transclude type="external" target="urn:x-opensiddur:text:bible:reading/fast_day_afternoon/haftarah"/>
+        </tei:div>
+        <j:endConditional target="#expanded_condition_2481"/>
+        <j:conditional xml:id="expanded_condition_2483">
           <tei:note type="instruction" xml:lang="en">Yom Kippur (Mincha, Traditional)</tei:note>
           <tei:fs type="opensiddur:holiday">
             <tei:f name="yom-kippur">
@@ -63,8 +67,12 @@
             </tei:f>
           </tei:fs>
         </j:conditional>
-        <j:transclude type="external" target="urn:x-opensiddur:text:bible:reading/yom_kippur_mincha_traditional/haftarah"/>
-        <j:endConditional target="#expanded_condition_2489"/>
+        <tei:div>
+          <tei:head xml:lang="he">הפטרה — יוֹם הַכִּפּוּרִים (מִנְחָה, מָסֹרֶת)</tei:head>
+          <tei:head xml:lang="en">Haftarah — Yom Kippur (Mincha, Traditional)</tei:head>
+          <j:transclude type="external" target="urn:x-opensiddur:text:bible:reading/yom_kippur_mincha_traditional/haftarah"/>
+        </tei:div>
+        <j:endConditional target="#expanded_condition_2483"/>
       </tei:div>
     </tei:body>
   </tei:text>
