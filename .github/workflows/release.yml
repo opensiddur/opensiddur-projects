@@ -31,6 +31,10 @@ permissions:
   contents: write
   # The downloads list, DOWNLOADS.md, is committed through a pull request the release merges.
   pull-requests: write
+  # The books published as web apps (electronic.pwa) are deployed to GitHub Pages
+  # (opensiddur-processor#423).
+  pages: write
+  id-token: write
 
 concurrency:
   group: release-${{ inputs.tag || 'new' }}-${{ inputs.book || 'all' }}
