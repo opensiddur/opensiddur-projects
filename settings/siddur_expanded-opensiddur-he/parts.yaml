@@ -1,4 +1,4 @@
-# electronic.layout, which builds the book in parts, is read from 0.10.0.
+# electronic.layout, which builds the book in parts, and electronic.pwa are read from 0.10.0.
 requires_processor: ">=0.10.0"
 
 description: Expanded Ashkenazi siddur in recitation order, with silent and repeated
@@ -20,6 +20,8 @@ electronic:
   psalm_titles: uniform
   # The whole book is 1.1 million elements, more than a low-memory device can build.
   layout: parts
+  # Also published as an installable offline web app on this repository's GitHub Pages site.
+  pwa: true
 typography:
   fonts:
     hebrew:
