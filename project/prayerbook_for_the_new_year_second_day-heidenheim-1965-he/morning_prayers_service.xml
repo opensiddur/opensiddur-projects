@@ -100,7 +100,16 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aval_anachnu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:lefikhakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/day_two/morning_occurrences/morning_shema_yisrael@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/day_two/morning_occurrences/morning_barukh_shem@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+          <j:declare xml:id="morning_barukh_shem_wording">
+            <tei:fs type="opensiddur:variant">
+              <tei:f name="urn:x-opensiddur:condition:prayer:shema/barukh_shem/second_day_printed_translation">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:declare>
+          <tei:pb ed="1965" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n37.jpg" n="8"/>
+          <tei:p><j:transclude type="inline" target="urn:x-opensiddur:text:prayer:shema/barukh_shem@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/> </tei:p>
+          <j:endDeclare target="#morning_barukh_shem_wording"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:attah_hu/ad_shelo-/uvishuatekha@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:attah_hu/bashamayim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
           <tei:note type="instruction" xml:lang="en" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n37.jpg">In most communities of the German rite the benedictions of the Torah <tei:seg type="optional-page-reference">(page <tei:ref type="page" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/laasoq@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>)</tei:seg> are inserted here.</tei:note>
@@ -118,7 +127,8 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/attah_seter@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/vearvah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:poem:anna_bekhoach@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/day_two/morning_occurrences/qorbanot_barukh_shem@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+          <tei:pb ed="1965" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n41.jpg" n="11"/>
+          <tei:p><j:transclude type="inline" target="urn:x-opensiddur:text:prayer:shema/barukh_shem@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/> </tei:p>
           <j:conditional xml:id="morning_qorbanot_musaf_shabbat_condition">
             <tei:note type="instruction" xml:lang="de-Hebr" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n42.jpg">אַם שַׁבָּת ווירד פֿאָלגענדעז איינגעסאַלטעט:</tei:note>
             <j:all>
@@ -315,7 +325,7 @@
               <tei:note type="instruction" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n145.jpg">סוגרים הארון.</tei:note>
             </tei:div>
             <tei:div xml:id="second_day_silluq_and_qedushah">
-              <tei:pb ed="1965" n="67" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n147.jpg"/>
+              <tei:pb ed="1965" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n147.jpg" n="67"/>
               <tei:note type="instruction" xml:lang="en" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n147.jpg">In Frankfurt a. M. and in most German communities <tei:foreign xml:lang="he">ובכן לך תעלה קדשה</tei:foreign> is recited here immediately.</tei:note>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:uvekhen_dayyan_emet_attah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <tei:note type="instruction" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n147.jpg">פותחים הארון.</tei:note>
@@ -383,7 +393,7 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ein_kamokha@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:av_harachamim/heitivah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
           </tei:div>
-          <tei:pb ed="1965" n="81" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n171.jpg"/>
+          <tei:pb ed="1965" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n171.jpg" n="81"/>
           <tei:note type="instruction" xml:lang="en" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n171.jpg">The Holy Ark is opened and, while the reader takes out two Torah scrolls, the congregation says:</tei:note>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/vayehi_binsoa@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/day_two/torah/torah_barukh_shenatan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
