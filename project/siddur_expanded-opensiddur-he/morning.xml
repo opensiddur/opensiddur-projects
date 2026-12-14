@@ -38,7 +38,7 @@
   <tei:text>
     <tei:body>
       <tei:div corresp="urn:x-opensiddur:text:siddur:expanded/morning">
-        <j:conditional xml:id="expanded_condition_2471">
+        <j:conditional xml:id="expanded_condition_2465">
           <tei:fs type="opensiddur:service-time">
             <tei:f name="shaharit">
               <tei:binary value="true"/>
@@ -48,7 +48,7 @@
         <tei:div>
           <tei:head xml:lang="he">תפילת שחרית</tei:head>
           <tei:head xml:lang="en">Morning service</tei:head>
-          <j:conditional xml:id="expanded_condition_2468">
+          <j:conditional xml:id="expanded_condition_2462">
             <j:none>
               <j:any>
                 <tei:fs type="opensiddur:holiday">
@@ -64,7 +64,7 @@
               </j:any>
             </j:none>
           </j:conditional>
-          <j:declare xml:id="expanded_context_2467">
+          <j:declare xml:id="expanded_context_2461">
             <tei:fs type="opensiddur:service-time">
               <tei:f name="shaharit">
                 <tei:binary value="true"/>
@@ -3286,7 +3286,7 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/haqqafot_exalt"/>
           </tei:div>
           <j:endConditional target="#expanded_condition_25"/>
-          <j:conditional xml:id="expanded_condition_2440">
+          <j:conditional xml:id="expanded_condition_2434">
             <tei:note type="instruction" xml:lang="en">Public Torah reading, with a minyan.</tei:note>
             <j:all>
               <tei:fs type="opensiddur:quorum">
@@ -3350,7 +3350,7 @@
               </j:any>
             </j:all>
           </j:conditional>
-          <j:conditional xml:id="expanded_condition_2430">
+          <j:conditional xml:id="expanded_condition_2424">
             <tei:note type="instruction" xml:lang="en">On Shabbat and festivals other than Simchat Torah:</tei:note>
             <j:all>
               <j:any>
@@ -3458,8 +3458,8 @@
             <j:endDeclare target="#occurrence_54_shabbat_torah_public_opening_public_context"/>
             <j:endConditional target="#occurrence_54_shabbat_torah_public_opening"/>
           </tei:div>
-          <j:endConditional target="#expanded_condition_2430"/>
-          <j:conditional xml:id="expanded_condition_2431">
+          <j:endConditional target="#expanded_condition_2424"/>
+          <j:conditional xml:id="expanded_condition_2425">
             <tei:note type="instruction" xml:lang="en">On Simchat Torah, continue after Gadlu at the end of the hakafot:</tei:note>
             <j:all>
               <j:any>
@@ -3513,8 +3513,8 @@
             <tei:note type="instruction" xml:lang="en">The Torah is placed on the desk. The Reader unrolls it and says:</tei:note>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:vayaazor"/>
           </tei:div>
-          <j:endConditional target="#expanded_condition_2431"/>
-          <j:conditional xml:id="expanded_condition_2432">
+          <j:endConditional target="#expanded_condition_2425"/>
+          <j:conditional xml:id="expanded_condition_2426">
             <j:none>
               <j:any>
                 <tei:fs type="opensiddur:holiday-aggregate">
@@ -3641,7 +3641,7 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/lekha_adonai"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:av_harachamim/hu_yerachem"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/vetiggaleh"/>
-          <j:endConditional target="#expanded_condition_2432"/>
+          <j:endConditional target="#expanded_condition_2426"/>
           <tei:div>
             <j:conditional xml:id="occurrence_56_shabbat_torah_public_reading">
               <tei:note type="instruction" xml:lang="en">When a minyan holds service:</tei:note>
@@ -3668,7 +3668,7 @@
             <tei:note type="instruction" xml:lang="en">The person called to the Torah recites:</tei:note>
             <tei:note type="instruction" xml:lang="en">He repeats the response and continues:</tei:note>
             <tei:div>
-              <j:conditional xml:id="occurrence_56_expanded_condition_2424">
+              <j:conditional xml:id="occurrence_56_expanded_condition_2418">
                 <tei:fs type="opensiddur:holiday">
                   <tei:f name="shavuot">
                     <tei:numeric value="1"/>
@@ -3687,8 +3687,27 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:poem:aqdamut"/>
                 <j:endConditional target="#occurrence_56_occurrence_52_festival_omer_aqdamut_shavuot"/>
               </tei:div>
-              <j:endConditional target="#occurrence_56_expanded_condition_2424"/>
+              <j:endConditional target="#occurrence_56_expanded_condition_2418"/>
+              <j:conditional xml:id="occurrence_56_expanded_readings_3">
+                <tei:fs type="opensiddur:volume">
+                  <tei:f name="readings">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:conditional>
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:expanded/readings_morning_torah"/>
+              <j:endConditional target="#occurrence_56_expanded_readings_3"/>
+              <j:conditional xml:id="occurrence_56_expanded_readings_4">
+                <j:none>
+                  <tei:fs type="opensiddur:volume">
+                    <tei:f name="readings">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:none>
+              </j:conditional>
+              <tei:note type="instruction" xml:lang="en">The Torah reading is not in this volume: read it from a humash.</tei:note>
+              <j:endConditional target="#occurrence_56_expanded_readings_4"/>
             </tei:div>
             <tei:note type="instruction" xml:lang="en">The Torah is read. Then he recites:</tei:note>
             <j:conditional xml:id="occurrence_56_shabbat_torah_hagomel">
@@ -3715,7 +3734,7 @@
                 </tei:f>
               </tei:fs>
             </j:conditional>
-            <j:conditional xml:id="occurrence_56_expanded_condition_2425">
+            <j:conditional xml:id="occurrence_56_expanded_condition_2419">
               <j:any>
                 <tei:fs type="opensiddur:holiday-aggregate">
                   <tei:f name="shabbat">
@@ -3730,10 +3749,10 @@
               </j:any>
             </j:conditional>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barukh_shepetrani"/>
-            <j:endConditional target="#occurrence_56_expanded_condition_2425"/>
+            <j:endConditional target="#occurrence_56_expanded_condition_2419"/>
             <j:endConditional target="#occurrence_56_shabbat_torah_bar_mitzvah"/>
             <tei:note type="instruction" xml:lang="en">On behalf of each person called to the Torah:</tei:note>
-            <j:conditional xml:id="occurrence_56_expanded_condition_2426">
+            <j:conditional xml:id="occurrence_56_expanded_condition_2420">
               <j:any>
                 <tei:fs type="opensiddur:holiday-aggregate">
                   <tei:f name="shabbat">
@@ -3748,7 +3767,7 @@
               </j:any>
             </j:conditional>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:mi_sheberakh/oleh_latorah"/>
-            <j:endConditional target="#occurrence_56_expanded_condition_2426"/>
+            <j:endConditional target="#occurrence_56_expanded_condition_2420"/>
             <j:conditional xml:id="occurrence_56_shabbat_torah_mi_daughter">
               <tei:note type="instruction" xml:lang="en">On the occasion of naming a new-born daughter:</tei:note>
               <tei:fs type="opensiddur:person">
@@ -3757,7 +3776,7 @@
                 </tei:f>
               </tei:fs>
             </j:conditional>
-            <j:conditional xml:id="occurrence_56_expanded_condition_2427">
+            <j:conditional xml:id="occurrence_56_expanded_condition_2421">
               <j:any>
                 <tei:fs type="opensiddur:holiday-aggregate">
                   <tei:f name="shabbat">
@@ -3772,7 +3791,7 @@
               </j:any>
             </j:conditional>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:mi_sheberakh/yoledet_ubat"/>
-            <j:endConditional target="#occurrence_56_expanded_condition_2427"/>
+            <j:endConditional target="#occurrence_56_expanded_condition_2421"/>
             <j:endConditional target="#occurrence_56_shabbat_torah_mi_daughter"/>
             <j:conditional xml:id="occurrence_56_shabbat_torah_mi_sick_man">
               <tei:note type="instruction" xml:lang="en">On behalf of a sick man:</tei:note>
@@ -3782,7 +3801,7 @@
                 </tei:f>
               </tei:fs>
             </j:conditional>
-            <j:conditional xml:id="occurrence_56_expanded_condition_2428">
+            <j:conditional xml:id="occurrence_56_expanded_condition_2422">
               <j:any>
                 <tei:fs type="opensiddur:holiday-aggregate">
                   <tei:f name="shabbat">
@@ -3797,7 +3816,7 @@
               </j:any>
             </j:conditional>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:mi_sheberakh/choleh"/>
-            <j:endConditional target="#occurrence_56_expanded_condition_2428"/>
+            <j:endConditional target="#occurrence_56_expanded_condition_2422"/>
             <j:endConditional target="#occurrence_56_shabbat_torah_mi_sick_man"/>
             <j:conditional xml:id="occurrence_56_shabbat_torah_mi_sick_woman">
               <tei:note type="instruction" xml:lang="en">On behalf of a sick woman:</tei:note>
@@ -3807,7 +3826,7 @@
                 </tei:f>
               </tei:fs>
             </j:conditional>
-            <j:conditional xml:id="occurrence_56_expanded_condition_2429">
+            <j:conditional xml:id="occurrence_56_expanded_condition_2423">
               <j:any>
                 <tei:fs type="opensiddur:holiday-aggregate">
                   <tei:f name="shabbat">
@@ -3822,7 +3841,7 @@
               </j:any>
             </j:conditional>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:mi_sheberakh/cholah"/>
-            <j:endConditional target="#occurrence_56_expanded_condition_2429"/>
+            <j:endConditional target="#occurrence_56_expanded_condition_2423"/>
             <j:endConditional target="#occurrence_56_shabbat_torah_mi_sick_woman"/>
             <tei:note type="instruction" xml:lang="en">After the reading of the Torah, the Reader recites:</tei:note>
             <tei:div>
@@ -3831,7 +3850,26 @@
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitbarakh"/>
             </tei:div>
+            <j:conditional xml:id="occurrence_56_expanded_readings_5">
+              <tei:fs type="opensiddur:volume">
+                <tei:f name="readings">
+                  <tei:binary value="true"/>
+                </tei:f>
+              </tei:fs>
+            </j:conditional>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:expanded/readings_morning_maftir"/>
+            <j:endConditional target="#occurrence_56_expanded_readings_5"/>
+            <j:conditional xml:id="occurrence_56_expanded_readings_6">
+              <j:none>
+                <tei:fs type="opensiddur:volume">
+                  <tei:f name="readings">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:none>
+            </j:conditional>
+            <tei:note type="instruction" xml:lang="en">The maftir reading is not in this volume: read it from a humash.</tei:note>
+            <j:endConditional target="#occurrence_56_expanded_readings_6"/>
             <tei:note type="instruction" xml:lang="en">The Torah is raised, and the Congregation recites:</tei:note>
             <tei:div>
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/vezot_hatorah"/>
@@ -3839,7 +3877,7 @@
             <j:endDeclare target="#occurrence_56_shabbat_torah_public_reading_public_context"/>
             <j:endConditional target="#occurrence_56_shabbat_torah_public_reading"/>
           </tei:div>
-          <j:conditional xml:id="expanded_condition_2433">
+          <j:conditional xml:id="expanded_condition_2427">
             <j:any>
               <j:any>
                 <tei:fs type="opensiddur:holiday-aggregate">
@@ -3882,7 +3920,26 @@
             <tei:note type="instruction" xml:lang="en">Before reading the Haftarah, the Maftir chants:</tei:note>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_haftarah/asher_bachar"/>
             <tei:note type="instruction" xml:lang="en">After reading the Haftarah:</tei:note>
+            <j:conditional xml:id="occurrence_57_expanded_readings_7">
+              <tei:fs type="opensiddur:volume">
+                <tei:f name="readings">
+                  <tei:binary value="true"/>
+                </tei:f>
+              </tei:fs>
+            </j:conditional>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:expanded/readings_morning_haftarah"/>
+            <j:endConditional target="#occurrence_57_expanded_readings_7"/>
+            <j:conditional xml:id="occurrence_57_expanded_readings_8">
+              <j:none>
+                <tei:fs type="opensiddur:volume">
+                  <tei:f name="readings">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:none>
+            </j:conditional>
+            <tei:note type="instruction" xml:lang="en">The haftarah is not in this volume: read it from a humash.</tei:note>
+            <j:endConditional target="#occurrence_57_expanded_readings_8"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_haftarah/after"/>
             <j:conditional xml:id="occurrence_57_shabbat_torah_haftarah_shabbat">
               <tei:note type="instruction" xml:lang="en">On Sabbaths, including Ḥol ha-Mo‘ed Passover:</tei:note>
@@ -3947,8 +4004,8 @@
             <j:endDeclare target="#occurrence_57_shabbat_torah_public_haftarah_public_context"/>
             <j:endConditional target="#occurrence_57_shabbat_torah_public_haftarah"/>
           </tei:div>
-          <j:endConditional target="#expanded_condition_2433"/>
-          <j:conditional xml:id="expanded_condition_2434">
+          <j:endConditional target="#expanded_condition_2427"/>
+          <j:conditional xml:id="expanded_condition_2428">
             <j:any>
               <tei:fs type="opensiddur:holiday-aggregate">
                 <tei:f name="shabbat">
@@ -3996,8 +4053,8 @@
             <j:endConditional target="#occurrence_58_shabbat_torah_yequm_public"/>
             <j:endConditional target="#occurrence_58_shabbat_torah_yequm_shabbat"/>
           </tei:div>
-          <j:endConditional target="#expanded_condition_2434"/>
-          <j:conditional xml:id="expanded_condition_2435">
+          <j:endConditional target="#expanded_condition_2428"/>
+          <j:conditional xml:id="expanded_condition_2429">
             <j:any>
               <tei:fs type="opensiddur:holiday-aggregate">
                 <tei:f name="shabbat">
@@ -4018,8 +4075,8 @@
             <tei:note type="instruction" xml:lang="en">The Reader takes the Torah and recites:</tei:note>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hanoten_teshuah"/>
           </tei:div>
-          <j:endConditional target="#expanded_condition_2435"/>
-          <j:conditional xml:id="expanded_condition_2436">
+          <j:endConditional target="#expanded_condition_2429"/>
+          <j:conditional xml:id="expanded_condition_2430">
             <j:any>
               <tei:fs type="opensiddur:holiday-aggregate">
                 <tei:f name="shabbat">
@@ -4061,8 +4118,8 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hachodesh/yechaddeshehu"/>
             <j:endConditional target="#occurrence_60_shabbat_torah_month"/>
           </tei:div>
-          <j:endConditional target="#expanded_condition_2436"/>
-          <j:conditional xml:id="expanded_condition_2437">
+          <j:endConditional target="#expanded_condition_2430"/>
+          <j:conditional xml:id="expanded_condition_2431">
             <j:any>
               <tei:fs type="opensiddur:holiday-aggregate">
                 <tei:f name="shabbat">
@@ -4150,8 +4207,8 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:av_harachamim/shokhen_meromim"/>
             <j:endConditional target="#occurrence_61_shabbat_torah_memorial"/>
           </tei:div>
-          <j:endConditional target="#expanded_condition_2437"/>
-          <j:conditional xml:id="expanded_condition_2438">
+          <j:endConditional target="#expanded_condition_2431"/>
+          <j:conditional xml:id="expanded_condition_2432">
             <j:any>
               <tei:fs type="opensiddur:holiday-aggregate">
                 <tei:f name="shabbat">
@@ -4328,8 +4385,8 @@
             <tei:pb n="383" ed="1949 shabbat/shacharit/torah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n407_medium.jpg"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ashrei"/>
           </tei:div>
-          <j:endConditional target="#expanded_condition_2438"/>
-          <j:conditional xml:id="expanded_condition_2439">
+          <j:endConditional target="#expanded_condition_2432"/>
+          <j:conditional xml:id="expanded_condition_2433">
             <j:none>
               <j:any>
                 <tei:fs type="opensiddur:holiday-aggregate">
@@ -4346,7 +4403,7 @@
             </j:none>
           </j:conditional>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yehi_ratzon_milifnei_avinu"/>
-          <j:endConditional target="#expanded_condition_2439"/>
+          <j:endConditional target="#expanded_condition_2433"/>
           <tei:div>
             <j:conditional xml:id="occurrence_67_shabbat_torah_public_return">
               <tei:note type="instruction" xml:lang="en">When a minyan holds service:</tei:note>
@@ -4406,8 +4463,8 @@
             <j:endDeclare target="#occurrence_67_shabbat_torah_public_return_public_context"/>
             <j:endConditional target="#occurrence_67_shabbat_torah_public_return"/>
           </tei:div>
-          <j:endConditional target="#expanded_condition_2440"/>
-          <j:conditional xml:id="expanded_condition_2441">
+          <j:endConditional target="#expanded_condition_2434"/>
+          <j:conditional xml:id="expanded_condition_2435">
             <tei:fs type="opensiddur:holiday">
               <tei:f name="purim-observed">
                 <tei:numeric value="1"/>
@@ -4468,8 +4525,8 @@
               <j:transclude type="external" target="urn:x-opensiddur:text:poem:shoshannat_yaaqov/charvonah"/>
             </tei:div>
           </tei:div>
-          <j:endConditional target="#expanded_condition_2441"/>
-          <j:conditional xml:id="expanded_condition_2442">
+          <j:endConditional target="#expanded_condition_2435"/>
+          <j:conditional xml:id="expanded_condition_2436">
             <j:none>
               <j:any>
                 <tei:fs type="opensiddur:holiday-aggregate">
@@ -4627,8 +4684,8 @@
             <j:endConditional target="#occurrence_71_kaddish_after_aleinu"/>
             <j:endDeclare target="#occurrence_71_unit_service"/>
           </tei:div>
-          <j:endConditional target="#expanded_condition_2442"/>
-          <j:conditional xml:id="expanded_condition_2443">
+          <j:endConditional target="#expanded_condition_2436"/>
+          <j:conditional xml:id="expanded_condition_2437">
             <j:any>
               <tei:fs type="opensiddur:holiday-aggregate">
                 <tei:f name="shabbat">
@@ -4670,8 +4727,8 @@
             <j:endDeclare target="#occurrence_73_shabbat_torah_final_kaddish_public_context"/>
             <j:endConditional target="#occurrence_73_shabbat_torah_final_kaddish"/>
           </tei:div>
-          <j:endConditional target="#expanded_condition_2443"/>
-          <j:conditional xml:id="expanded_condition_2457">
+          <j:endConditional target="#expanded_condition_2437"/>
+          <j:conditional xml:id="expanded_condition_2451">
             <tei:note type="instruction" xml:lang="en">Musaf on Shabbat, Rosh Chodesh and festivals.</tei:note>
             <j:all>
               <j:any>
@@ -4739,7 +4796,7 @@
           <tei:div>
             <tei:head xml:lang="he">מוסף</tei:head>
             <tei:head xml:lang="en">Musaf</tei:head>
-            <j:conditional xml:id="expanded_condition_2447">
+            <j:conditional xml:id="expanded_condition_2441">
               <j:all>
                 <tei:fs type="opensiddur:holiday-aggregate">
                   <tei:f name="shabbat">
@@ -4784,7 +4841,7 @@
                 </j:none>
               </j:all>
             </j:conditional>
-            <j:declare xml:id="expanded_context_2444">
+            <j:declare xml:id="expanded_context_2438">
               <tei:fs type="opensiddur:service-time">
                 <tei:f name="shaharit">
                   <tei:binary value="false"/>
@@ -5026,8 +5083,8 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/>
               </tei:div>
             </tei:div>
-            <j:endDeclare target="#expanded_context_2444"/>
-            <j:conditional xml:id="expanded_condition_2446">
+            <j:endDeclare target="#expanded_context_2438"/>
+            <j:conditional xml:id="expanded_condition_2440">
               <tei:note type="instruction" xml:lang="en">With a minyan: the reader repeats the Amidah.</tei:note>
               <tei:fs type="opensiddur:quorum">
                 <tei:f name="minyan">
@@ -5035,7 +5092,7 @@
                 </tei:f>
               </tei:fs>
             </j:conditional>
-            <j:declare xml:id="expanded_context_2445">
+            <j:declare xml:id="expanded_context_2439">
               <tei:fs type="opensiddur:service-time">
                 <tei:f name="shaharit">
                   <tei:binary value="false"/>
@@ -5282,10 +5339,10 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/>
               </tei:div>
             </tei:div>
-            <j:endDeclare target="#expanded_context_2445"/>
-            <j:endConditional target="#expanded_condition_2446"/>
-            <j:endConditional target="#expanded_condition_2447"/>
-            <j:conditional xml:id="expanded_condition_2451">
+            <j:endDeclare target="#expanded_context_2439"/>
+            <j:endConditional target="#expanded_condition_2440"/>
+            <j:endConditional target="#expanded_condition_2441"/>
+            <j:conditional xml:id="expanded_condition_2445">
               <j:any>
                 <j:all>
                   <tei:fs type="opensiddur:holiday-aggregate">
@@ -5323,7 +5380,7 @@
                 </tei:fs>
               </j:any>
             </j:conditional>
-            <j:declare xml:id="expanded_context_2448">
+            <j:declare xml:id="expanded_context_2442">
               <tei:fs type="opensiddur:service-time">
                 <tei:f name="shaharit">
                   <tei:binary value="false"/>
@@ -6315,8 +6372,8 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/yehi_ratzon"/>
               </tei:div>
             </tei:div>
-            <j:endDeclare target="#expanded_context_2448"/>
-            <j:conditional xml:id="expanded_condition_2450">
+            <j:endDeclare target="#expanded_context_2442"/>
+            <j:conditional xml:id="expanded_condition_2444">
               <tei:note type="instruction" xml:lang="en">With a minyan: the reader repeats the Amidah.</tei:note>
               <tei:fs type="opensiddur:quorum">
                 <tei:f name="minyan">
@@ -6324,7 +6381,7 @@
                 </tei:f>
               </tei:fs>
             </j:conditional>
-            <j:declare xml:id="expanded_context_2449">
+            <j:declare xml:id="expanded_context_2443">
               <tei:fs type="opensiddur:service-time">
                 <tei:f name="shaharit">
                   <tei:binary value="false"/>
@@ -7321,10 +7378,10 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/yehi_ratzon"/>
               </tei:div>
             </tei:div>
-            <j:endDeclare target="#expanded_context_2449"/>
-            <j:endConditional target="#expanded_condition_2450"/>
-            <j:endConditional target="#expanded_condition_2451"/>
-            <j:conditional xml:id="expanded_condition_2455">
+            <j:endDeclare target="#expanded_context_2443"/>
+            <j:endConditional target="#expanded_condition_2444"/>
+            <j:endConditional target="#expanded_condition_2445"/>
+            <j:conditional xml:id="expanded_condition_2449">
               <j:all>
                 <tei:fs type="opensiddur:holiday">
                   <tei:f name="rosh-hodesh">
@@ -7340,7 +7397,7 @@
                 </j:none>
               </j:all>
             </j:conditional>
-            <j:declare xml:id="expanded_context_2452">
+            <j:declare xml:id="expanded_context_2446">
               <tei:fs type="opensiddur:service-time">
                 <tei:f name="shaharit">
                   <tei:binary value="false"/>
@@ -7525,8 +7582,8 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/>
               </tei:div>
             </tei:div>
-            <j:endDeclare target="#expanded_context_2452"/>
-            <j:conditional xml:id="expanded_condition_2454">
+            <j:endDeclare target="#expanded_context_2446"/>
+            <j:conditional xml:id="expanded_condition_2448">
               <tei:note type="instruction" xml:lang="en">With a minyan: the reader repeats the Amidah.</tei:note>
               <tei:fs type="opensiddur:quorum">
                 <tei:f name="minyan">
@@ -7534,7 +7591,7 @@
                 </tei:f>
               </tei:fs>
             </j:conditional>
-            <j:declare xml:id="expanded_context_2453">
+            <j:declare xml:id="expanded_context_2447">
               <tei:fs type="opensiddur:service-time">
                 <tei:f name="shaharit">
                   <tei:binary value="false"/>
@@ -7724,10 +7781,10 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/>
               </tei:div>
             </tei:div>
-            <j:endDeclare target="#expanded_context_2453"/>
-            <j:endConditional target="#expanded_condition_2454"/>
-            <j:endConditional target="#expanded_condition_2455"/>
-            <j:conditional xml:id="expanded_condition_2456">
+            <j:endDeclare target="#expanded_context_2447"/>
+            <j:endConditional target="#expanded_condition_2448"/>
+            <j:endConditional target="#expanded_condition_2449"/>
+            <j:conditional xml:id="expanded_condition_2450">
               <tei:fs type="opensiddur:holiday">
                 <tei:f name="sukkot">
                   <tei:numeric value="1" max="7"/>
@@ -8375,13 +8432,13 @@
               </tei:div>
               <j:endConditional target="#occurrence_117_festival_sukkot_rabbah"/>
             </tei:div>
-            <j:endConditional target="#expanded_condition_2456"/>
+            <j:endConditional target="#expanded_condition_2450"/>
           </tei:div>
-          <j:endConditional target="#expanded_condition_2457"/>
+          <j:endConditional target="#expanded_condition_2451"/>
           <tei:div>
             <tei:head xml:lang="he">סיום התפילה</tei:head>
             <tei:head xml:lang="en">Concluding prayers</tei:head>
-            <j:conditional xml:id="expanded_condition_2460">
+            <j:conditional xml:id="expanded_condition_2454">
               <j:any>
                 <tei:fs type="opensiddur:holiday-aggregate">
                   <tei:f name="shabbat">
@@ -8494,7 +8551,8 @@
                 <j:endConditional target="#occurrence_132_occurrence_118_shabbat_musaf_full_kaddish"/>
               </tei:div>
               <tei:div>
-                <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">אין כ<j:divineName>אלהינו</j:divineName></tei:head>
+                <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">אין כ<j:divineName>אלהינו</j:divineName>
+                </tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">EN KELOHENU</tei:head>
                 <tei:pb n="405" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n429_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/qavveh"/>
@@ -8732,8 +8790,8 @@
               </tei:div>
               <j:endDeclare target="#occurrence_132_shabbat_musaf_service"/>
             </tei:div>
-            <j:endConditional target="#expanded_condition_2460"/>
-            <j:conditional xml:id="expanded_condition_2461">
+            <j:endConditional target="#expanded_condition_2454"/>
+            <j:conditional xml:id="expanded_condition_2455">
               <j:none>
                 <j:any>
                   <tei:fs type="opensiddur:holiday-aggregate">
@@ -8749,7 +8807,7 @@
                 </j:any>
               </j:none>
             </j:conditional>
-            <j:conditional xml:id="expanded_condition_2459">
+            <j:conditional xml:id="expanded_condition_2453">
               <tei:fs type="opensiddur:holiday">
                 <tei:f name="rosh-hodesh">
                   <tei:numeric value="1" max="2"/>
@@ -8785,9 +8843,9 @@
               <j:endDeclare target="#occurrence_135_shabbat_musaf_full_kaddish_public_context"/>
               <j:endConditional target="#occurrence_135_shabbat_musaf_full_kaddish"/>
             </tei:div>
-            <j:endConditional target="#expanded_condition_2459"/>
+            <j:endConditional target="#expanded_condition_2453"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/conclusion/aleinu"/>
-            <j:conditional xml:id="expanded_condition_2458">
+            <j:conditional xml:id="expanded_condition_2452">
               <tei:fs type="opensiddur:quorum">
                 <tei:f name="minyan">
                   <tei:binary value="true"/>
@@ -8795,7 +8853,7 @@
               </tei:fs>
             </j:conditional>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom"/>
-            <j:endConditional target="#expanded_condition_2458"/>
+            <j:endConditional target="#expanded_condition_2452"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/conclusion/al_tira"/>
             <tei:div>
               <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">מזמורים לימים ולמועדים</tei:head>
@@ -8990,9 +9048,9 @@
               <j:endConditional target="#occurrence_134_psalm_49_occasion"/>
               <j:endDeclare target="#occurrence_134_unit_service"/>
             </tei:div>
-            <j:endConditional target="#expanded_condition_2461"/>
+            <j:endConditional target="#expanded_condition_2455"/>
           </tei:div>
-          <j:conditional xml:id="expanded_condition_2465">
+          <j:conditional xml:id="expanded_condition_2459">
             <j:all>
               <j:any>
                 <tei:fs type="opensiddur:holiday-aggregate">
@@ -9049,7 +9107,7 @@
           <tei:div>
             <tei:head xml:lang="he">קידוש וסעודת היום</tei:head>
             <tei:head xml:lang="en">Daytime Kiddush and meal</tei:head>
-            <j:conditional xml:id="expanded_condition_2462">
+            <j:conditional xml:id="expanded_condition_2456">
               <j:all>
                 <tei:fs type="opensiddur:holiday-aggregate">
                   <tei:f name="yom-tov">
@@ -9150,8 +9208,8 @@
               </tei:div>
               <j:endConditional target="#occurrence_137_festival_musaf_morning_occasion"/>
             </tei:div>
-            <j:endConditional target="#expanded_condition_2462"/>
-            <j:conditional xml:id="expanded_condition_2463">
+            <j:endConditional target="#expanded_condition_2456"/>
+            <j:conditional xml:id="expanded_condition_2457">
               <j:all>
                 <tei:fs type="opensiddur:holiday-aggregate">
                   <tei:f name="shabbat">
@@ -9192,7 +9250,7 @@
               </j:all>
             </j:conditional>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/day_meal/kiddush"/>
-            <j:endConditional target="#expanded_condition_2463"/>
+            <j:endConditional target="#expanded_condition_2457"/>
             <tei:div>
               <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">ברכות לפני הסעודה</tei:head>
               <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Before meals</tei:head>
@@ -9201,7 +9259,7 @@
               <tei:note type="instruction" xml:lang="en">Over bread:</tei:note>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hamotzi"/>
             </tei:div>
-            <j:conditional xml:id="expanded_condition_2464">
+            <j:conditional xml:id="expanded_condition_2458">
               <tei:fs type="opensiddur:holiday-aggregate">
                 <tei:f name="shabbat">
                   <tei:binary value="true"/>
@@ -9219,7 +9277,7 @@
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/day_meal/yah_ribbon"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/day_meal/tzur_mishello"/>
             </tei:div>
-            <j:endConditional target="#expanded_condition_2464"/>
+            <j:endConditional target="#expanded_condition_2458"/>
             <tei:div>
               <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">לפני ברכת המזון</tei:head>
               <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Before grace</tei:head>
@@ -9503,8 +9561,8 @@
               </tei:div>
             </tei:div>
           </tei:div>
-          <j:endConditional target="#expanded_condition_2465"/>
-          <j:conditional xml:id="expanded_condition_2466">
+          <j:endConditional target="#expanded_condition_2459"/>
+          <j:conditional xml:id="expanded_condition_2460">
             <j:none>
               <j:any>
                 <tei:fs type="opensiddur:holiday-aggregate">
@@ -9527,10 +9585,10 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ani_maamin"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/final_readings/lishuatekha_qivviti"/>
           </tei:div>
-          <j:endConditional target="#expanded_condition_2466"/>
-          <j:endDeclare target="#expanded_context_2467"/>
-          <j:endConditional target="#expanded_condition_2468"/>
-          <j:conditional xml:id="expanded_condition_2470">
+          <j:endConditional target="#expanded_condition_2460"/>
+          <j:endDeclare target="#expanded_context_2461"/>
+          <j:endConditional target="#expanded_condition_2462"/>
+          <j:conditional xml:id="expanded_condition_2464">
             <j:any>
               <tei:fs type="opensiddur:holiday">
                 <tei:f name="rosh-hashana">
@@ -9545,7 +9603,7 @@
             </j:any>
           </j:conditional>
           <tei:note type="instruction" xml:lang="en">Birnbaum does not contain a complete Rosh Hashanah or Yom Kippur morning service; use a mahzor.</tei:note>
-          <j:conditional xml:id="expanded_condition_2469">
+          <j:conditional xml:id="expanded_condition_2463">
             <tei:fs type="opensiddur:holiday">
               <tei:f name="yom-kippur">
                 <tei:numeric value="1"/>
@@ -9709,10 +9767,10 @@
             </tei:div>
             <j:endConditional target="#occurrence_152_festival_yizkor_occasion"/>
           </tei:div>
-          <j:endConditional target="#expanded_condition_2469"/>
-          <j:endConditional target="#expanded_condition_2470"/>
+          <j:endConditional target="#expanded_condition_2463"/>
+          <j:endConditional target="#expanded_condition_2464"/>
         </tei:div>
-        <j:endConditional target="#expanded_condition_2471"/>
+        <j:endConditional target="#expanded_condition_2465"/>
       </tei:div>
     </tei:body>
   </tei:text>
