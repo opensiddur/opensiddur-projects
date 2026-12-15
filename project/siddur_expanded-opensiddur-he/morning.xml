@@ -903,45 +903,41 @@
               </j:declare>
               <tei:head xml:lang="en">SHEMONEH ESREH</tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai"/>
-              <tei:div>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/barukh_attah"/>
-                <j:conditional xml:id="occurrence_20_occurrence_15_cond_avot_aseret" type="marked">
-                  <tei:note type="instruction" xml:lang="en">Between Rosh Hashanah and Yom Kippur add:</tei:note>
-                  <tei:fs type="opensiddur:holiday-aggregate">
-                    <tei:f name="aseret-ymei-tshuva">
-                      <tei:binary value="true"/>
-                    </tei:f>
-                  </tei:fs>
-                </j:conditional>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/zokhrenu"/>
-                <j:endConditional target="#occurrence_20_occurrence_15_cond_avot_aseret"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/magen_avraham"/>
-              </tei:div>
-              <tei:div>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
-                <j:conditional xml:id="occurrence_20_occurrence_16_cond_gevurot_geshem" type="marked">
-                  <tei:note type="instruction" xml:lang="en">Between Sukkoth and Pesaḥ add:</tei:note>
-                  <tei:fs type="opensiddur:holiday-aggregate">
-                    <tei:f name="geshem">
-                      <tei:binary value="true"/>
-                    </tei:f>
-                  </tei:fs>
-                </j:conditional>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mashiv_haruach"/>
-                <j:endConditional target="#occurrence_20_occurrence_16_cond_gevurot_geshem"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mekhalkel_chayyim"/>
-                <j:conditional xml:id="occurrence_20_occurrence_16_cond_gevurot_aseret" type="marked">
-                  <tei:note type="instruction" xml:lang="en">Between Rosh Hashanah and Yom Kippur add:</tei:note>
-                  <tei:fs type="opensiddur:holiday-aggregate">
-                    <tei:f name="aseret-ymei-tshuva">
-                      <tei:binary value="true"/>
-                    </tei:f>
-                  </tei:fs>
-                </j:conditional>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mi_khamokha"/>
-                <j:endConditional target="#occurrence_20_occurrence_16_cond_gevurot_aseret"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mechayyeh_hametim"/>
-              </tei:div>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/barukh_attah"/>
+              <j:conditional xml:id="occurrence_20_occurrence_15_cond_avot_aseret" type="marked">
+                <tei:note type="instruction" xml:lang="en">Between Rosh Hashanah and Yom Kippur add:</tei:note>
+                <tei:fs type="opensiddur:holiday-aggregate">
+                  <tei:f name="aseret-ymei-tshuva">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:conditional>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/zokhrenu"/>
+              <j:endConditional target="#occurrence_20_occurrence_15_cond_avot_aseret"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/magen_avraham"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
+              <j:conditional xml:id="occurrence_20_occurrence_16_cond_gevurot_geshem" type="marked">
+                <tei:note type="instruction" xml:lang="en">Between Sukkoth and Pesaḥ add:</tei:note>
+                <tei:fs type="opensiddur:holiday-aggregate">
+                  <tei:f name="geshem">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:conditional>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mashiv_haruach"/>
+              <j:endConditional target="#occurrence_20_occurrence_16_cond_gevurot_geshem"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mekhalkel_chayyim"/>
+              <j:conditional xml:id="occurrence_20_occurrence_16_cond_gevurot_aseret" type="marked">
+                <tei:note type="instruction" xml:lang="en">Between Rosh Hashanah and Yom Kippur add:</tei:note>
+                <tei:fs type="opensiddur:holiday-aggregate">
+                  <tei:f name="aseret-ymei-tshuva">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:conditional>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mi_khamokha"/>
+              <j:endConditional target="#occurrence_20_occurrence_16_cond_gevurot_aseret"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mechayyeh_hametim"/>
               <j:conditional xml:id="occurrence_20_weekday_qedushah">
                 <j:all>
                   <tei:fs type="opensiddur:recitation">
@@ -1228,45 +1224,41 @@
               </j:declare>
               <tei:head xml:lang="en">SHEMONEH ESREH</tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai"/>
-              <tei:div>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/barukh_attah"/>
-                <j:conditional xml:id="occurrence_26_occurrence_21_cond_avot_aseret" type="marked">
-                  <tei:note type="instruction" xml:lang="en">Between Rosh Hashanah and Yom Kippur add:</tei:note>
-                  <tei:fs type="opensiddur:holiday-aggregate">
-                    <tei:f name="aseret-ymei-tshuva">
-                      <tei:binary value="true"/>
-                    </tei:f>
-                  </tei:fs>
-                </j:conditional>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/zokhrenu"/>
-                <j:endConditional target="#occurrence_26_occurrence_21_cond_avot_aseret"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/magen_avraham"/>
-              </tei:div>
-              <tei:div>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
-                <j:conditional xml:id="occurrence_26_occurrence_22_cond_gevurot_geshem" type="marked">
-                  <tei:note type="instruction" xml:lang="en">Between Sukkoth and Pesaḥ add:</tei:note>
-                  <tei:fs type="opensiddur:holiday-aggregate">
-                    <tei:f name="geshem">
-                      <tei:binary value="true"/>
-                    </tei:f>
-                  </tei:fs>
-                </j:conditional>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mashiv_haruach"/>
-                <j:endConditional target="#occurrence_26_occurrence_22_cond_gevurot_geshem"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mekhalkel_chayyim"/>
-                <j:conditional xml:id="occurrence_26_occurrence_22_cond_gevurot_aseret" type="marked">
-                  <tei:note type="instruction" xml:lang="en">Between Rosh Hashanah and Yom Kippur add:</tei:note>
-                  <tei:fs type="opensiddur:holiday-aggregate">
-                    <tei:f name="aseret-ymei-tshuva">
-                      <tei:binary value="true"/>
-                    </tei:f>
-                  </tei:fs>
-                </j:conditional>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mi_khamokha"/>
-                <j:endConditional target="#occurrence_26_occurrence_22_cond_gevurot_aseret"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mechayyeh_hametim"/>
-              </tei:div>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/barukh_attah"/>
+              <j:conditional xml:id="occurrence_26_occurrence_21_cond_avot_aseret" type="marked">
+                <tei:note type="instruction" xml:lang="en">Between Rosh Hashanah and Yom Kippur add:</tei:note>
+                <tei:fs type="opensiddur:holiday-aggregate">
+                  <tei:f name="aseret-ymei-tshuva">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:conditional>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/zokhrenu"/>
+              <j:endConditional target="#occurrence_26_occurrence_21_cond_avot_aseret"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/magen_avraham"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
+              <j:conditional xml:id="occurrence_26_occurrence_22_cond_gevurot_geshem" type="marked">
+                <tei:note type="instruction" xml:lang="en">Between Sukkoth and Pesaḥ add:</tei:note>
+                <tei:fs type="opensiddur:holiday-aggregate">
+                  <tei:f name="geshem">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:conditional>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mashiv_haruach"/>
+              <j:endConditional target="#occurrence_26_occurrence_22_cond_gevurot_geshem"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mekhalkel_chayyim"/>
+              <j:conditional xml:id="occurrence_26_occurrence_22_cond_gevurot_aseret" type="marked">
+                <tei:note type="instruction" xml:lang="en">Between Rosh Hashanah and Yom Kippur add:</tei:note>
+                <tei:fs type="opensiddur:holiday-aggregate">
+                  <tei:f name="aseret-ymei-tshuva">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:conditional>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mi_khamokha"/>
+              <j:endConditional target="#occurrence_26_occurrence_22_cond_gevurot_aseret"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mechayyeh_hametim"/>
               <j:conditional xml:id="occurrence_26_weekday_qedushah">
                 <j:all>
                   <tei:fs type="opensiddur:recitation">
