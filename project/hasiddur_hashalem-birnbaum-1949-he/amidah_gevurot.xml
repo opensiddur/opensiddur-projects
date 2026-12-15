@@ -48,9 +48,7 @@
             </tei:f>
           </tei:fs>
         </j:conditional>
-          <tei:div corresp="urn:x-opensiddur:text:prayer:amidah/gevurot/mashiv_haruach">
-            <tei:p>מַשִּׁיב הָרֽוּחַ וּמוֹרִיד הַגָּֽשֶׁם.</tei:p>
-          </tei:div>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mashiv_haruach"/>
         <j:endConditional target="#cond_gevurot_geshem"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mekhalkel_chayyim"/>
         <j:conditional xml:id="cond_gevurot_aseret" type="marked">
@@ -61,9 +59,7 @@
             </tei:f>
           </tei:fs>
         </j:conditional>
-          <tei:div corresp="urn:x-opensiddur:text:prayer:amidah/gevurot/mi_khamokha">
-            <tei:p>מִי כָמֽוֹךָ, אַב הָרַחֲמִים, זוֹכֵר יְצוּרָיו לְחַיִּים בְּרַחֲמִים.</tei:p>
-          </tei:div>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mi_khamokha"/>
         <j:endConditional target="#cond_gevurot_aseret"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mechayyeh_hametim"/>
         </tei:div>

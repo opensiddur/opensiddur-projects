@@ -236,9 +236,46 @@
                 <tei:pb n="391" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n415_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/32/3"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot"/>
-                <j:conditional xml:id="occurrence_323_shabbat_musaf_qedushah">
+                <tei:div>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/barukh_attah"/>
+                  <j:conditional xml:id="occurrence_361_occurrence_356_cond_avot_aseret" type="marked">
+                    <tei:note type="instruction" xml:lang="en">Between Rosh Hashanah and Yom Kippur add:</tei:note>
+                    <tei:fs type="opensiddur:holiday-aggregate">
+                      <tei:f name="aseret-ymei-tshuva">
+                        <tei:binary value="true"/>
+                      </tei:f>
+                    </tei:fs>
+                  </j:conditional>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/zokhrenu"/>
+                  <j:endConditional target="#occurrence_361_occurrence_356_cond_avot_aseret"/>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/magen_avraham"/>
+                </tei:div>
+                <tei:div>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
+                  <j:conditional xml:id="occurrence_361_occurrence_357_cond_gevurot_geshem" type="marked">
+                    <tei:note type="instruction" xml:lang="en">Between Sukkoth and Pesaḥ add:</tei:note>
+                    <tei:fs type="opensiddur:holiday-aggregate">
+                      <tei:f name="geshem">
+                        <tei:binary value="true"/>
+                      </tei:f>
+                    </tei:fs>
+                  </j:conditional>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mashiv_haruach"/>
+                  <j:endConditional target="#occurrence_361_occurrence_357_cond_gevurot_geshem"/>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mekhalkel_chayyim"/>
+                  <j:conditional xml:id="occurrence_361_occurrence_357_cond_gevurot_aseret" type="marked">
+                    <tei:note type="instruction" xml:lang="en">Between Rosh Hashanah and Yom Kippur add:</tei:note>
+                    <tei:fs type="opensiddur:holiday-aggregate">
+                      <tei:f name="aseret-ymei-tshuva">
+                        <tei:binary value="true"/>
+                      </tei:f>
+                    </tei:fs>
+                  </j:conditional>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mi_khamokha"/>
+                  <j:endConditional target="#occurrence_361_occurrence_357_cond_gevurot_aseret"/>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mechayyeh_hametim"/>
+                </tei:div>
+                <j:conditional xml:id="occurrence_361_shabbat_musaf_qedushah">
                   <j:all>
                     <tei:fs type="opensiddur:quorum">
                       <tei:f name="minyan">
@@ -269,7 +306,7 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/yimlokh"/>
                   <tei:note type="instruction" xml:lang="en">Reader:</tei:note>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/ledor_vador"/>
-                  <j:conditional xml:id="occurrence_323_occurrence_320_shabbat_musaf_hael_haqadosh">
+                  <j:conditional xml:id="occurrence_361_occurrence_358_shabbat_musaf_hael_haqadosh">
                     <tei:note type="instruction" xml:lang="en">Except during the Ten Days of Repentance:</tei:note>
                     <j:none>
                       <tei:fs type="opensiddur:holiday-aggregate">
@@ -280,8 +317,8 @@
                     </j:none>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/hael_haqadosh"/>
-                  <j:endConditional target="#occurrence_323_occurrence_320_shabbat_musaf_hael_haqadosh"/>
-                  <j:conditional xml:id="occurrence_323_occurrence_320_shabbat_musaf_hamelekh_haqadosh" type="marked">
+                  <j:endConditional target="#occurrence_361_occurrence_358_shabbat_musaf_hael_haqadosh"/>
+                  <j:conditional xml:id="occurrence_361_occurrence_358_shabbat_musaf_hamelekh_haqadosh" type="marked">
                     <tei:note type="instruction" xml:lang="en">Between Rosh Hashanah and Yom Kippur say:</tei:note>
                     <tei:fs type="opensiddur:holiday-aggregate">
                       <tei:f name="aseret-ymei-tshuva">
@@ -290,10 +327,10 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/hamelekh_haqadosh"/>
-                  <j:endConditional target="#occurrence_323_occurrence_320_shabbat_musaf_hamelekh_haqadosh"/>
+                  <j:endConditional target="#occurrence_361_occurrence_358_shabbat_musaf_hamelekh_haqadosh"/>
                 </tei:div>
-                <j:endConditional target="#occurrence_323_shabbat_musaf_qedushah"/>
-                <j:conditional xml:id="occurrence_323_shabbat_musaf_silent">
+                <j:endConditional target="#occurrence_361_shabbat_musaf_qedushah"/>
+                <j:conditional xml:id="occurrence_361_shabbat_musaf_silent">
                   <j:none>
                     <j:all>
                       <tei:fs type="opensiddur:quorum">
@@ -311,8 +348,8 @@
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">In silent devotion:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushat_hashem"/>
-                <j:endConditional target="#occurrence_323_shabbat_musaf_silent"/>
-                <j:conditional xml:id="occurrence_323_shabbat_musaf_ordinary">
+                <j:endConditional target="#occurrence_361_shabbat_musaf_silent"/>
+                <j:conditional xml:id="occurrence_361_shabbat_musaf_ordinary">
                   <tei:note type="instruction" xml:lang="en">On regular Sabbaths:</tei:note>
                   <j:none>
                     <tei:fs type="opensiddur:holiday">
@@ -332,8 +369,8 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yismechu_vemalkhutekha"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/retzeh_vimnuchatenu"/>
                 </tei:div>
-                <j:endConditional target="#occurrence_323_shabbat_musaf_ordinary"/>
-                <j:conditional xml:id="occurrence_323_shabbat_musaf_rosh_chodesh">
+                <j:endConditional target="#occurrence_361_shabbat_musaf_ordinary"/>
+                <j:conditional xml:id="occurrence_361_shabbat_musaf_rosh_chodesh">
                   <tei:note type="instruction" xml:lang="en">On Sabbath–Rosh Ḥodesh:</tei:note>
                   <tei:fs type="opensiddur:holiday">
                     <tei:f name="rosh-hodesh">
@@ -354,10 +391,10 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yismechu_vemalkhutekha"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/retzeh_vechaddesh"/>
                 </tei:div>
-                <j:endConditional target="#occurrence_323_shabbat_musaf_rosh_chodesh"/>
+                <j:endConditional target="#occurrence_361_shabbat_musaf_rosh_chodesh"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/retzeh"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/vetechezeinah"/>
-                <j:conditional xml:id="occurrence_323_shabbat_musaf_modim" type="marked">
+                <j:conditional xml:id="occurrence_361_shabbat_musaf_modim" type="marked">
                   <j:all>
                     <tei:fs type="opensiddur:quorum">
                       <tei:f name="minyan">
@@ -373,9 +410,9 @@
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">When the Reader repeats the Amidah, the Congregation responds here by saying:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim_derabbanan"/>
-                <j:endConditional target="#occurrence_323_shabbat_musaf_modim"/>
+                <j:endConditional target="#occurrence_361_shabbat_musaf_modim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim"/>
-                <j:conditional xml:id="occurrence_323_shabbat_musaf_chanukah" type="marked">
+                <j:conditional xml:id="occurrence_361_shabbat_musaf_chanukah" type="marked">
                   <tei:note type="instruction" xml:lang="en">On Ḥanukkah add:</tei:note>
                   <tei:fs type="opensiddur:holiday">
                     <tei:f name="hanukkah">
@@ -384,9 +421,9 @@
                   </tei:fs>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hanissim/chanukah"/>
-                <j:endConditional target="#occurrence_323_shabbat_musaf_chanukah"/>
+                <j:endConditional target="#occurrence_361_shabbat_musaf_chanukah"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/veal_kullam"/>
-                <j:conditional xml:id="occurrence_323_shabbat_musaf_ukhetov" type="marked">
+                <j:conditional xml:id="occurrence_361_shabbat_musaf_ukhetov" type="marked">
                   <tei:note type="instruction" xml:lang="en">Between Rosh Hashanah and Yom Kippur add:</tei:note>
                   <tei:fs type="opensiddur:holiday-aggregate">
                     <tei:f name="aseret-ymei-tshuva">
@@ -395,9 +432,9 @@
                   </tei:fs>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/ukhetov"/>
-                <j:endConditional target="#occurrence_323_shabbat_musaf_ukhetov"/>
+                <j:endConditional target="#occurrence_361_shabbat_musaf_ukhetov"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha"/>
-                <j:conditional xml:id="occurrence_323_shabbat_musaf_kohanim">
+                <j:conditional xml:id="occurrence_361_shabbat_musaf_kohanim">
                   <tei:note type="instruction" xml:lang="en">During the Reader’s repetition:</tei:note>
                   <j:all>
                     <tei:fs type="opensiddur:quorum">
@@ -413,9 +450,9 @@
                   </j:all>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/birkat_kohanim"/>
-                <j:endConditional target="#occurrence_323_shabbat_musaf_kohanim"/>
+                <j:endConditional target="#occurrence_361_shabbat_musaf_kohanim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalom"/>
-                <j:conditional xml:id="occurrence_323_shabbat_musaf_meditation">
+                <j:conditional xml:id="occurrence_361_shabbat_musaf_meditation">
                   <j:none>
                     <j:all>
                       <tei:fs type="opensiddur:quorum">
@@ -435,7 +472,7 @@
                 <tei:div>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/elohai_netzor/text"/>
                 </tei:div>
-                <j:endConditional target="#occurrence_323_shabbat_musaf_meditation"/>
+                <j:endConditional target="#occurrence_361_shabbat_musaf_meditation"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/>
               </tei:div>
             </tei:div>
@@ -492,9 +529,46 @@
                 <tei:pb n="391" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n415_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/32/3"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot"/>
-                <j:conditional xml:id="occurrence_327_shabbat_musaf_qedushah">
+                <tei:div>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/barukh_attah"/>
+                  <j:conditional xml:id="occurrence_367_occurrence_362_cond_avot_aseret" type="marked">
+                    <tei:note type="instruction" xml:lang="en">Between Rosh Hashanah and Yom Kippur add:</tei:note>
+                    <tei:fs type="opensiddur:holiday-aggregate">
+                      <tei:f name="aseret-ymei-tshuva">
+                        <tei:binary value="true"/>
+                      </tei:f>
+                    </tei:fs>
+                  </j:conditional>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/zokhrenu"/>
+                  <j:endConditional target="#occurrence_367_occurrence_362_cond_avot_aseret"/>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/magen_avraham"/>
+                </tei:div>
+                <tei:div>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
+                  <j:conditional xml:id="occurrence_367_occurrence_363_cond_gevurot_geshem" type="marked">
+                    <tei:note type="instruction" xml:lang="en">Between Sukkoth and Pesaḥ add:</tei:note>
+                    <tei:fs type="opensiddur:holiday-aggregate">
+                      <tei:f name="geshem">
+                        <tei:binary value="true"/>
+                      </tei:f>
+                    </tei:fs>
+                  </j:conditional>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mashiv_haruach"/>
+                  <j:endConditional target="#occurrence_367_occurrence_363_cond_gevurot_geshem"/>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mekhalkel_chayyim"/>
+                  <j:conditional xml:id="occurrence_367_occurrence_363_cond_gevurot_aseret" type="marked">
+                    <tei:note type="instruction" xml:lang="en">Between Rosh Hashanah and Yom Kippur add:</tei:note>
+                    <tei:fs type="opensiddur:holiday-aggregate">
+                      <tei:f name="aseret-ymei-tshuva">
+                        <tei:binary value="true"/>
+                      </tei:f>
+                    </tei:fs>
+                  </j:conditional>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mi_khamokha"/>
+                  <j:endConditional target="#occurrence_367_occurrence_363_cond_gevurot_aseret"/>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mechayyeh_hametim"/>
+                </tei:div>
+                <j:conditional xml:id="occurrence_367_shabbat_musaf_qedushah">
                   <j:all>
                     <tei:fs type="opensiddur:quorum">
                       <tei:f name="minyan">
@@ -525,7 +599,7 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/yimlokh"/>
                   <tei:note type="instruction" xml:lang="en">Reader:</tei:note>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/ledor_vador"/>
-                  <j:conditional xml:id="occurrence_327_occurrence_324_shabbat_musaf_hael_haqadosh">
+                  <j:conditional xml:id="occurrence_367_occurrence_364_shabbat_musaf_hael_haqadosh">
                     <tei:note type="instruction" xml:lang="en">Except during the Ten Days of Repentance:</tei:note>
                     <j:none>
                       <tei:fs type="opensiddur:holiday-aggregate">
@@ -536,8 +610,8 @@
                     </j:none>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/hael_haqadosh"/>
-                  <j:endConditional target="#occurrence_327_occurrence_324_shabbat_musaf_hael_haqadosh"/>
-                  <j:conditional xml:id="occurrence_327_occurrence_324_shabbat_musaf_hamelekh_haqadosh" type="marked">
+                  <j:endConditional target="#occurrence_367_occurrence_364_shabbat_musaf_hael_haqadosh"/>
+                  <j:conditional xml:id="occurrence_367_occurrence_364_shabbat_musaf_hamelekh_haqadosh" type="marked">
                     <tei:note type="instruction" xml:lang="en">Between Rosh Hashanah and Yom Kippur say:</tei:note>
                     <tei:fs type="opensiddur:holiday-aggregate">
                       <tei:f name="aseret-ymei-tshuva">
@@ -546,10 +620,10 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/hamelekh_haqadosh"/>
-                  <j:endConditional target="#occurrence_327_occurrence_324_shabbat_musaf_hamelekh_haqadosh"/>
+                  <j:endConditional target="#occurrence_367_occurrence_364_shabbat_musaf_hamelekh_haqadosh"/>
                 </tei:div>
-                <j:endConditional target="#occurrence_327_shabbat_musaf_qedushah"/>
-                <j:conditional xml:id="occurrence_327_shabbat_musaf_silent">
+                <j:endConditional target="#occurrence_367_shabbat_musaf_qedushah"/>
+                <j:conditional xml:id="occurrence_367_shabbat_musaf_silent">
                   <j:none>
                     <j:all>
                       <tei:fs type="opensiddur:quorum">
@@ -567,8 +641,8 @@
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">In silent devotion:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushat_hashem"/>
-                <j:endConditional target="#occurrence_327_shabbat_musaf_silent"/>
-                <j:conditional xml:id="occurrence_327_shabbat_musaf_ordinary">
+                <j:endConditional target="#occurrence_367_shabbat_musaf_silent"/>
+                <j:conditional xml:id="occurrence_367_shabbat_musaf_ordinary">
                   <tei:note type="instruction" xml:lang="en">On regular Sabbaths:</tei:note>
                   <j:none>
                     <tei:fs type="opensiddur:holiday">
@@ -588,8 +662,8 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yismechu_vemalkhutekha"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/retzeh_vimnuchatenu"/>
                 </tei:div>
-                <j:endConditional target="#occurrence_327_shabbat_musaf_ordinary"/>
-                <j:conditional xml:id="occurrence_327_shabbat_musaf_rosh_chodesh">
+                <j:endConditional target="#occurrence_367_shabbat_musaf_ordinary"/>
+                <j:conditional xml:id="occurrence_367_shabbat_musaf_rosh_chodesh">
                   <tei:note type="instruction" xml:lang="en">On Sabbath–Rosh Ḥodesh:</tei:note>
                   <tei:fs type="opensiddur:holiday">
                     <tei:f name="rosh-hodesh">
@@ -610,10 +684,10 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yismechu_vemalkhutekha"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/retzeh_vechaddesh"/>
                 </tei:div>
-                <j:endConditional target="#occurrence_327_shabbat_musaf_rosh_chodesh"/>
+                <j:endConditional target="#occurrence_367_shabbat_musaf_rosh_chodesh"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/retzeh"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/vetechezeinah"/>
-                <j:conditional xml:id="occurrence_327_shabbat_musaf_modim" type="marked">
+                <j:conditional xml:id="occurrence_367_shabbat_musaf_modim" type="marked">
                   <j:all>
                     <tei:fs type="opensiddur:quorum">
                       <tei:f name="minyan">
@@ -629,9 +703,9 @@
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">When the Reader repeats the Amidah, the Congregation responds here by saying:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim_derabbanan"/>
-                <j:endConditional target="#occurrence_327_shabbat_musaf_modim"/>
+                <j:endConditional target="#occurrence_367_shabbat_musaf_modim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim"/>
-                <j:conditional xml:id="occurrence_327_shabbat_musaf_chanukah" type="marked">
+                <j:conditional xml:id="occurrence_367_shabbat_musaf_chanukah" type="marked">
                   <tei:note type="instruction" xml:lang="en">On Ḥanukkah add:</tei:note>
                   <tei:fs type="opensiddur:holiday">
                     <tei:f name="hanukkah">
@@ -640,9 +714,9 @@
                   </tei:fs>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hanissim/chanukah"/>
-                <j:endConditional target="#occurrence_327_shabbat_musaf_chanukah"/>
+                <j:endConditional target="#occurrence_367_shabbat_musaf_chanukah"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/veal_kullam"/>
-                <j:conditional xml:id="occurrence_327_shabbat_musaf_ukhetov" type="marked">
+                <j:conditional xml:id="occurrence_367_shabbat_musaf_ukhetov" type="marked">
                   <tei:note type="instruction" xml:lang="en">Between Rosh Hashanah and Yom Kippur add:</tei:note>
                   <tei:fs type="opensiddur:holiday-aggregate">
                     <tei:f name="aseret-ymei-tshuva">
@@ -651,9 +725,9 @@
                   </tei:fs>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/ukhetov"/>
-                <j:endConditional target="#occurrence_327_shabbat_musaf_ukhetov"/>
+                <j:endConditional target="#occurrence_367_shabbat_musaf_ukhetov"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha"/>
-                <j:conditional xml:id="occurrence_327_shabbat_musaf_kohanim">
+                <j:conditional xml:id="occurrence_367_shabbat_musaf_kohanim">
                   <tei:note type="instruction" xml:lang="en">During the Reader’s repetition:</tei:note>
                   <j:all>
                     <tei:fs type="opensiddur:quorum">
@@ -669,9 +743,9 @@
                   </j:all>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/birkat_kohanim"/>
-                <j:endConditional target="#occurrence_327_shabbat_musaf_kohanim"/>
+                <j:endConditional target="#occurrence_367_shabbat_musaf_kohanim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalom"/>
-                <j:conditional xml:id="occurrence_327_shabbat_musaf_meditation">
+                <j:conditional xml:id="occurrence_367_shabbat_musaf_meditation">
                   <j:none>
                     <j:all>
                       <tei:fs type="opensiddur:quorum">
@@ -691,7 +765,7 @@
                 <tei:div>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/elohai_netzor/text"/>
                 </tei:div>
-                <j:endConditional target="#occurrence_327_shabbat_musaf_meditation"/>
+                <j:endConditional target="#occurrence_367_shabbat_musaf_meditation"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/>
               </tei:div>
             </tei:div>
@@ -772,9 +846,10 @@
               <tei:div>
                 <tei:head>מוּסָף לְשָׁלֹשׁ רְגָלִים</tei:head>
                 <tei:head>MUSAF FOR FESTIVALS</tei:head>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/ki_shem"/>
+                <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/32/3"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sefatai"/>
-                <j:conditional xml:id="occurrence_337_festival_musaf_tal">
+                <j:conditional xml:id="occurrence_377_festival_musaf_tal">
                   <tei:note type="instruction" xml:lang="en">On the first day of Pesaḥ, during the Reader’s repetition:</tei:note>
                   <j:all>
                     <j:all>
@@ -804,7 +879,8 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/tal_avot"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/tal_bereshuto"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/tal_avot_end"/>
-                  <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/gevurot"/>
+                  <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/tal_tehomot"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/tal_intro"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/tal_1"/>
@@ -818,8 +894,8 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/tal_response_2"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/tal_response_3"/>
                 </tei:div>
-                <j:endConditional target="#occurrence_337_festival_musaf_tal"/>
-                <j:conditional xml:id="occurrence_337_festival_musaf_geshem">
+                <j:endConditional target="#occurrence_377_festival_musaf_tal"/>
+                <j:conditional xml:id="occurrence_377_festival_musaf_geshem">
                   <tei:note type="instruction" xml:lang="en">On Shemini Atsereth, during the Reader’s repetition:</tei:note>
                   <j:all>
                     <j:all>
@@ -851,7 +927,8 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/geshem_avot"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/geshem_af_beri"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/geshem_avot_close"/>
-                  <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/geshem_gevurot"/>
+                  <tei:pb n="697" ed="1949 sukkot rites" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n721_medium.jpg"/>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/geshem_yatriach"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/geshem_our_god"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/geshem_abraham_begin"/>
@@ -878,8 +955,8 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/geshem_life"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/geshem_plenty"/>
                 </tei:div>
-                <j:endConditional target="#occurrence_337_festival_musaf_geshem"/>
-                <j:conditional xml:id="occurrence_337_festival_musaf_ordinary_opening">
+                <j:endConditional target="#occurrence_377_festival_musaf_geshem"/>
+                <j:conditional xml:id="occurrence_377_festival_musaf_ordinary_opening">
                   <tei:note type="instruction" xml:lang="en">Except during the prayers for dew and rain:</tei:note>
                   <j:none>
                     <j:any>
@@ -929,8 +1006,9 @@
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/avot"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/melekh"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/gevurot"/>
-                <j:conditional xml:id="occurrence_337_festival_musaf_rain">
+                <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
+                <j:conditional xml:id="occurrence_377_festival_musaf_rain">
                   <tei:note type="instruction" xml:lang="en">On Shemini Atsereth and Simḥath Torah add:</tei:note>
                   <tei:fs type="opensiddur:holiday">
                     <tei:f name="shmini-atzeret">
@@ -939,11 +1017,11 @@
                   </tei:fs>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/rain"/>
-                <j:endConditional target="#occurrence_337_festival_musaf_rain"/>
-                <j:endConditional target="#occurrence_337_festival_musaf_ordinary_opening"/>
+                <j:endConditional target="#occurrence_377_festival_musaf_rain"/>
+                <j:endConditional target="#occurrence_377_festival_musaf_ordinary_opening"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/mekhalkel"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mechayyeh_hametim"/>
-                <j:conditional xml:id="occurrence_337_festival_musaf_qedushah_major">
+                <j:conditional xml:id="occurrence_377_festival_musaf_qedushah_major">
                   <tei:note type="instruction" xml:lang="en">During the Reader’s repetition on major festivals and Sabbaths:</tei:note>
                   <j:all>
                     <j:all>
@@ -1012,8 +1090,8 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/uvedivrei"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/yimlokh_major"/>
                 </tei:div>
-                <j:endConditional target="#occurrence_337_festival_musaf_qedushah_major"/>
-                <j:conditional xml:id="occurrence_337_festival_musaf_qedushah_chol">
+                <j:endConditional target="#occurrence_377_festival_musaf_qedushah_major"/>
+                <j:conditional xml:id="occurrence_377_festival_musaf_qedushah_chol">
                   <tei:note type="instruction" xml:lang="en">During the Reader’s repetition on weekday Ḥol ha-Mo‘ed:</tei:note>
                   <j:all>
                     <j:all>
@@ -1052,8 +1130,8 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/uvedivrei_chol"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/yimlokh_chol"/>
                 </tei:div>
-                <j:endConditional target="#occurrence_337_festival_musaf_qedushah_chol"/>
-                <j:conditional xml:id="occurrence_337_festival_musaf_ledor">
+                <j:endConditional target="#occurrence_377_festival_musaf_qedushah_chol"/>
+                <j:conditional xml:id="occurrence_377_festival_musaf_ledor">
                   <j:all>
                     <tei:fs type="opensiddur:quorum">
                       <tei:f name="minyan">
@@ -1069,8 +1147,8 @@
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">Reader:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/text/ledor"/>
-                <j:endConditional target="#occurrence_337_festival_musaf_ledor"/>
-                <j:conditional xml:id="occurrence_337_festival_musaf_attah_qadosh">
+                <j:endConditional target="#occurrence_377_festival_musaf_ledor"/>
+                <j:conditional xml:id="occurrence_377_festival_musaf_attah_qadosh">
                   <j:none>
                     <j:all>
                       <tei:fs type="opensiddur:quorum">
@@ -1088,13 +1166,14 @@
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">In silent devotion:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/text/attah_qadosh"/>
-                <j:endConditional target="#occurrence_337_festival_musaf_attah_qadosh"/>
+                <j:endConditional target="#occurrence_377_festival_musaf_attah_qadosh"/>
                 <tei:div>
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">קדושת היום</tei:head>
                   <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Sanctification of the festival</tei:head>
-                  <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/attah_vechartanu"/>
+                  <tei:pb n="613" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n637_medium.jpg"/>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/attah_vechartanu_mikol"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/vattitten"/>
-                  <j:conditional xml:id="occurrence_337_occurrence_333_festival_musaf_amidahpesach">
+                  <j:conditional xml:id="occurrence_377_occurrence_373_festival_musaf_amidahpesach">
                     <tei:note type="instruction" xml:lang="en">Pesaḥ</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="pesah">
@@ -1103,8 +1182,8 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/text/amidah_pesach"/>
-                  <j:endConditional target="#occurrence_337_occurrence_333_festival_musaf_amidahpesach"/>
-                  <j:conditional xml:id="occurrence_337_occurrence_333_festival_musaf_amidahshavuot">
+                  <j:endConditional target="#occurrence_377_occurrence_373_festival_musaf_amidahpesach"/>
+                  <j:conditional xml:id="occurrence_377_occurrence_373_festival_musaf_amidahshavuot">
                     <tei:note type="instruction" xml:lang="en">Shavuoth</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="shavuot">
@@ -1113,8 +1192,8 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/text/amidah_shavuot"/>
-                  <j:endConditional target="#occurrence_337_occurrence_333_festival_musaf_amidahshavuot"/>
-                  <j:conditional xml:id="occurrence_337_occurrence_333_festival_musaf_amidahsukkot">
+                  <j:endConditional target="#occurrence_377_occurrence_373_festival_musaf_amidahshavuot"/>
+                  <j:conditional xml:id="occurrence_377_occurrence_373_festival_musaf_amidahsukkot">
                     <tei:note type="instruction" xml:lang="en">Sukkoth</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="sukkot">
@@ -1123,8 +1202,8 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/text/amidah_sukkot"/>
-                  <j:endConditional target="#occurrence_337_occurrence_333_festival_musaf_amidahsukkot"/>
-                  <j:conditional xml:id="occurrence_337_occurrence_333_festival_musaf_amidahshemini">
+                  <j:endConditional target="#occurrence_377_occurrence_373_festival_musaf_amidahsukkot"/>
+                  <j:conditional xml:id="occurrence_377_occurrence_373_festival_musaf_amidahshemini">
                     <tei:note type="instruction" xml:lang="en">Shemini Atsereth and Simḥath Torah</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="shmini-atzeret">
@@ -1133,12 +1212,12 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/text/amidah_shemini"/>
-                  <j:endConditional target="#occurrence_337_occurrence_333_festival_musaf_amidahshemini"/>
+                  <j:endConditional target="#occurrence_377_occurrence_373_festival_musaf_amidahshemini"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/miqra"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/umippenei"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/avinu_malkenu"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/musaf_intro"/>
-                  <j:conditional xml:id="occurrence_337_occurrence_333_festival_musaf_musafpesach">
+                  <j:conditional xml:id="occurrence_377_occurrence_373_festival_musaf_musafpesach">
                     <tei:note type="instruction" xml:lang="en">Pesaḥ</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="pesah">
@@ -1147,8 +1226,8 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/musaf_pesach"/>
-                  <j:endConditional target="#occurrence_337_occurrence_333_festival_musaf_musafpesach"/>
-                  <j:conditional xml:id="occurrence_337_occurrence_333_festival_musaf_musafshavuot">
+                  <j:endConditional target="#occurrence_377_occurrence_373_festival_musaf_musafpesach"/>
+                  <j:conditional xml:id="occurrence_377_occurrence_373_festival_musaf_musafshavuot">
                     <tei:note type="instruction" xml:lang="en">Shavuoth</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="shavuot">
@@ -1157,8 +1236,8 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/musaf_shavuot"/>
-                  <j:endConditional target="#occurrence_337_occurrence_333_festival_musaf_musafshavuot"/>
-                  <j:conditional xml:id="occurrence_337_occurrence_333_festival_musaf_musafsukkot">
+                  <j:endConditional target="#occurrence_377_occurrence_373_festival_musaf_musafshavuot"/>
+                  <j:conditional xml:id="occurrence_377_occurrence_373_festival_musaf_musafsukkot">
                     <tei:note type="instruction" xml:lang="en">Sukkoth</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="sukkot">
@@ -1167,8 +1246,8 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/musaf_sukkot"/>
-                  <j:endConditional target="#occurrence_337_occurrence_333_festival_musaf_musafsukkot"/>
-                  <j:conditional xml:id="occurrence_337_occurrence_333_festival_musaf_musafshemini">
+                  <j:endConditional target="#occurrence_377_occurrence_373_festival_musaf_musafsukkot"/>
+                  <j:conditional xml:id="occurrence_377_occurrence_373_festival_musaf_musafshemini">
                     <tei:note type="instruction" xml:lang="en">Shemini Atsereth and Simḥath Torah</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="shmini-atzeret">
@@ -1177,12 +1256,12 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/musaf_shemini"/>
-                  <j:endConditional target="#occurrence_337_occurrence_333_festival_musaf_musafshemini"/>
+                  <j:endConditional target="#occurrence_377_occurrence_373_festival_musaf_musafshemini"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/naaseh"/>
                   <tei:div>
                     <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">קרבנות המועדים</tei:head>
                     <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Festival offerings</tei:head>
-                    <j:conditional xml:id="occurrence_337_occurrence_333_occurrence_332_festival_musaf_shabbat_offering">
+                    <j:conditional xml:id="occurrence_377_occurrence_373_occurrence_372_festival_musaf_shabbat_offering">
                       <tei:note type="instruction" xml:lang="en">On Sabbath:</tei:note>
                       <tei:fs type="opensiddur:holiday-aggregate">
                         <tei:f name="shabbat">
@@ -1191,8 +1270,8 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/shabbat_offering"/>
-                    <j:endConditional target="#occurrence_337_occurrence_333_occurrence_332_festival_musaf_shabbat_offering"/>
-                    <j:conditional xml:id="occurrence_337_occurrence_333_occurrence_332_festival_musaf_pesach_open">
+                    <j:endConditional target="#occurrence_377_occurrence_373_occurrence_372_festival_musaf_shabbat_offering"/>
+                    <j:conditional xml:id="occurrence_377_occurrence_373_occurrence_372_festival_musaf_pesach_open">
                       <tei:note type="instruction" xml:lang="en">On the first two days of Pesaḥ (first day in Israel):</tei:note>
                       <j:any>
                         <j:all>
@@ -1222,8 +1301,8 @@
                       </j:any>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/pesach_opening"/>
-                    <j:endConditional target="#occurrence_337_occurrence_333_occurrence_332_festival_musaf_pesach_open"/>
-                    <j:conditional xml:id="occurrence_337_occurrence_333_occurrence_332_festival_musaf_pesach_all">
+                    <j:endConditional target="#occurrence_377_occurrence_373_occurrence_372_festival_musaf_pesach_open"/>
+                    <j:conditional xml:id="occurrence_377_occurrence_373_occurrence_372_festival_musaf_pesach_all">
                       <tei:note type="instruction" xml:lang="en">On all the eight days of Pesaḥ (seven in Israel):</tei:note>
                       <tei:fs type="opensiddur:holiday">
                         <tei:f name="pesah">
@@ -1232,8 +1311,8 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/pesach_offering"/>
-                    <j:endConditional target="#occurrence_337_occurrence_333_occurrence_332_festival_musaf_pesach_all"/>
-                    <j:conditional xml:id="occurrence_337_occurrence_333_occurrence_332_festival_musaf_shavuot_offer">
+                    <j:endConditional target="#occurrence_377_occurrence_373_occurrence_372_festival_musaf_pesach_all"/>
+                    <j:conditional xml:id="occurrence_377_occurrence_373_occurrence_372_festival_musaf_shavuot_offer">
                       <tei:note type="instruction" xml:lang="en">On Shavuoth:</tei:note>
                       <tei:fs type="opensiddur:holiday">
                         <tei:f name="shavuot">
@@ -1242,8 +1321,8 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/shavuot_offering"/>
-                    <j:endConditional target="#occurrence_337_occurrence_333_occurrence_332_festival_musaf_shavuot_offer"/>
-                    <j:conditional xml:id="occurrence_337_occurrence_333_occurrence_332_festival_musaf_sukkot_open">
+                    <j:endConditional target="#occurrence_377_occurrence_373_occurrence_372_festival_musaf_shavuot_offer"/>
+                    <j:conditional xml:id="occurrence_377_occurrence_373_occurrence_372_festival_musaf_sukkot_open">
                       <tei:note type="instruction" xml:lang="en">On the first two days of Sukkoth (first day in Israel):</tei:note>
                       <j:any>
                         <j:all>
@@ -1273,8 +1352,8 @@
                       </j:any>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_opening"/>
-                    <j:endConditional target="#occurrence_337_occurrence_333_occurrence_332_festival_musaf_sukkot_open"/>
-                    <j:conditional xml:id="occurrence_337_occurrence_333_occurrence_332_festival_musaf_israel_sukkot_2">
+                    <j:endConditional target="#occurrence_377_occurrence_373_occurrence_372_festival_musaf_sukkot_open"/>
+                    <j:conditional xml:id="occurrence_377_occurrence_373_occurrence_372_festival_musaf_israel_sukkot_2">
                       <tei:note type="instruction" xml:lang="en">In Israel, day 2 of Sukkoth:</tei:note>
                       <j:all>
                         <tei:fs type="opensiddur:israel">
@@ -1290,8 +1369,8 @@
                       </j:all>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day2"/>
-                    <j:endConditional target="#occurrence_337_occurrence_333_occurrence_332_festival_musaf_israel_sukkot_2"/>
-                    <j:conditional xml:id="occurrence_337_occurrence_333_occurrence_332_festival_musaf_israel_sukkot_3">
+                    <j:endConditional target="#occurrence_377_occurrence_373_occurrence_372_festival_musaf_israel_sukkot_2"/>
+                    <j:conditional xml:id="occurrence_377_occurrence_373_occurrence_372_festival_musaf_israel_sukkot_3">
                       <tei:note type="instruction" xml:lang="en">In Israel, day 3 of Sukkoth:</tei:note>
                       <j:all>
                         <tei:fs type="opensiddur:israel">
@@ -1307,8 +1386,8 @@
                       </j:all>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day3"/>
-                    <j:endConditional target="#occurrence_337_occurrence_333_occurrence_332_festival_musaf_israel_sukkot_3"/>
-                    <j:conditional xml:id="occurrence_337_occurrence_333_occurrence_332_festival_musaf_diaspora_sukkot_3">
+                    <j:endConditional target="#occurrence_377_occurrence_373_occurrence_372_festival_musaf_israel_sukkot_3"/>
+                    <j:conditional xml:id="occurrence_377_occurrence_373_occurrence_372_festival_musaf_diaspora_sukkot_3">
                       <tei:note type="instruction" xml:lang="en">In the diaspora, day 1 of Ḥol ha-Mo‘ed Sukkoth:</tei:note>
                       <j:all>
                         <tei:fs type="opensiddur:israel">
@@ -1324,7 +1403,7 @@
                       </j:all>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day2"/>
-                    <j:conditional xml:id="occurrence_337_occurrence_333_occurrence_332_festival_musaf_repeat_3">
+                    <j:conditional xml:id="occurrence_377_occurrence_373_occurrence_372_festival_musaf_repeat_3">
                       <tei:note type="instruction" xml:lang="en">Some recite this after each day’s offering:</tei:note>
                       <tei:fs type="opensiddur:practice">
                         <tei:f name="uminchatam-after-each-day">
@@ -1333,10 +1412,10 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/uminchatam"/>
-                    <j:endConditional target="#occurrence_337_occurrence_333_occurrence_332_festival_musaf_repeat_3"/>
+                    <j:endConditional target="#occurrence_377_occurrence_373_occurrence_372_festival_musaf_repeat_3"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day3"/>
-                    <j:endConditional target="#occurrence_337_occurrence_333_occurrence_332_festival_musaf_diaspora_sukkot_3"/>
-                    <j:conditional xml:id="occurrence_337_occurrence_333_occurrence_332_festival_musaf_israel_sukkot_4">
+                    <j:endConditional target="#occurrence_377_occurrence_373_occurrence_372_festival_musaf_diaspora_sukkot_3"/>
+                    <j:conditional xml:id="occurrence_377_occurrence_373_occurrence_372_festival_musaf_israel_sukkot_4">
                       <tei:note type="instruction" xml:lang="en">In Israel, day 4 of Sukkoth:</tei:note>
                       <j:all>
                         <tei:fs type="opensiddur:israel">
@@ -1352,8 +1431,8 @@
                       </j:all>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day4"/>
-                    <j:endConditional target="#occurrence_337_occurrence_333_occurrence_332_festival_musaf_israel_sukkot_4"/>
-                    <j:conditional xml:id="occurrence_337_occurrence_333_occurrence_332_festival_musaf_diaspora_sukkot_4">
+                    <j:endConditional target="#occurrence_377_occurrence_373_occurrence_372_festival_musaf_israel_sukkot_4"/>
+                    <j:conditional xml:id="occurrence_377_occurrence_373_occurrence_372_festival_musaf_diaspora_sukkot_4">
                       <tei:note type="instruction" xml:lang="en">In the diaspora, day 2 of Ḥol ha-Mo‘ed Sukkoth:</tei:note>
                       <j:all>
                         <tei:fs type="opensiddur:israel">
@@ -1369,7 +1448,7 @@
                       </j:all>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day3_repeat"/>
-                    <j:conditional xml:id="occurrence_337_occurrence_333_occurrence_332_festival_musaf_repeat_4">
+                    <j:conditional xml:id="occurrence_377_occurrence_373_occurrence_372_festival_musaf_repeat_4">
                       <tei:note type="instruction" xml:lang="en">Some recite this after each day’s offering:</tei:note>
                       <tei:fs type="opensiddur:practice">
                         <tei:f name="uminchatam-after-each-day">
@@ -1378,10 +1457,10 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/uminchatam"/>
-                    <j:endConditional target="#occurrence_337_occurrence_333_occurrence_332_festival_musaf_repeat_4"/>
+                    <j:endConditional target="#occurrence_377_occurrence_373_occurrence_372_festival_musaf_repeat_4"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day4"/>
-                    <j:endConditional target="#occurrence_337_occurrence_333_occurrence_332_festival_musaf_diaspora_sukkot_4"/>
-                    <j:conditional xml:id="occurrence_337_occurrence_333_occurrence_332_festival_musaf_israel_sukkot_5">
+                    <j:endConditional target="#occurrence_377_occurrence_373_occurrence_372_festival_musaf_diaspora_sukkot_4"/>
+                    <j:conditional xml:id="occurrence_377_occurrence_373_occurrence_372_festival_musaf_israel_sukkot_5">
                       <tei:note type="instruction" xml:lang="en">In Israel, day 5 of Sukkoth:</tei:note>
                       <j:all>
                         <tei:fs type="opensiddur:israel">
@@ -1397,8 +1476,8 @@
                       </j:all>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day5"/>
-                    <j:endConditional target="#occurrence_337_occurrence_333_occurrence_332_festival_musaf_israel_sukkot_5"/>
-                    <j:conditional xml:id="occurrence_337_occurrence_333_occurrence_332_festival_musaf_diaspora_sukkot_5">
+                    <j:endConditional target="#occurrence_377_occurrence_373_occurrence_372_festival_musaf_israel_sukkot_5"/>
+                    <j:conditional xml:id="occurrence_377_occurrence_373_occurrence_372_festival_musaf_diaspora_sukkot_5">
                       <tei:note type="instruction" xml:lang="en">In the diaspora, day 3 of Ḥol ha-Mo‘ed Sukkoth:</tei:note>
                       <j:all>
                         <tei:fs type="opensiddur:israel">
@@ -1414,7 +1493,7 @@
                       </j:all>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day4_repeat"/>
-                    <j:conditional xml:id="occurrence_337_occurrence_333_occurrence_332_festival_musaf_repeat_5">
+                    <j:conditional xml:id="occurrence_377_occurrence_373_occurrence_372_festival_musaf_repeat_5">
                       <tei:note type="instruction" xml:lang="en">Some recite this after each day’s offering:</tei:note>
                       <tei:fs type="opensiddur:practice">
                         <tei:f name="uminchatam-after-each-day">
@@ -1423,10 +1502,10 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/uminchatam"/>
-                    <j:endConditional target="#occurrence_337_occurrence_333_occurrence_332_festival_musaf_repeat_5"/>
+                    <j:endConditional target="#occurrence_377_occurrence_373_occurrence_372_festival_musaf_repeat_5"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day5"/>
-                    <j:endConditional target="#occurrence_337_occurrence_333_occurrence_332_festival_musaf_diaspora_sukkot_5"/>
-                    <j:conditional xml:id="occurrence_337_occurrence_333_occurrence_332_festival_musaf_israel_sukkot_6">
+                    <j:endConditional target="#occurrence_377_occurrence_373_occurrence_372_festival_musaf_diaspora_sukkot_5"/>
+                    <j:conditional xml:id="occurrence_377_occurrence_373_occurrence_372_festival_musaf_israel_sukkot_6">
                       <tei:note type="instruction" xml:lang="en">In Israel, day 6 of Sukkoth:</tei:note>
                       <j:all>
                         <tei:fs type="opensiddur:israel">
@@ -1442,8 +1521,8 @@
                       </j:all>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day6"/>
-                    <j:endConditional target="#occurrence_337_occurrence_333_occurrence_332_festival_musaf_israel_sukkot_6"/>
-                    <j:conditional xml:id="occurrence_337_occurrence_333_occurrence_332_festival_musaf_diaspora_sukkot_6">
+                    <j:endConditional target="#occurrence_377_occurrence_373_occurrence_372_festival_musaf_israel_sukkot_6"/>
+                    <j:conditional xml:id="occurrence_377_occurrence_373_occurrence_372_festival_musaf_diaspora_sukkot_6">
                       <tei:note type="instruction" xml:lang="en">In the diaspora, day 4 of Ḥol ha-Mo‘ed Sukkoth:</tei:note>
                       <j:all>
                         <tei:fs type="opensiddur:israel">
@@ -1459,7 +1538,7 @@
                       </j:all>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day5_repeat"/>
-                    <j:conditional xml:id="occurrence_337_occurrence_333_occurrence_332_festival_musaf_repeat_6">
+                    <j:conditional xml:id="occurrence_377_occurrence_373_occurrence_372_festival_musaf_repeat_6">
                       <tei:note type="instruction" xml:lang="en">Some recite this after each day’s offering:</tei:note>
                       <tei:fs type="opensiddur:practice">
                         <tei:f name="uminchatam-after-each-day">
@@ -1468,10 +1547,10 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/uminchatam"/>
-                    <j:endConditional target="#occurrence_337_occurrence_333_occurrence_332_festival_musaf_repeat_6"/>
+                    <j:endConditional target="#occurrence_377_occurrence_373_occurrence_372_festival_musaf_repeat_6"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day6"/>
-                    <j:endConditional target="#occurrence_337_occurrence_333_occurrence_332_festival_musaf_diaspora_sukkot_6"/>
-                    <j:conditional xml:id="occurrence_337_occurrence_333_occurrence_332_festival_musaf_israel_sukkot_7">
+                    <j:endConditional target="#occurrence_377_occurrence_373_occurrence_372_festival_musaf_diaspora_sukkot_6"/>
+                    <j:conditional xml:id="occurrence_377_occurrence_373_occurrence_372_festival_musaf_israel_sukkot_7">
                       <tei:note type="instruction" xml:lang="en">In Israel, day 7 of Sukkoth:</tei:note>
                       <j:all>
                         <tei:fs type="opensiddur:israel">
@@ -1487,8 +1566,8 @@
                       </j:all>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day7"/>
-                    <j:endConditional target="#occurrence_337_occurrence_333_occurrence_332_festival_musaf_israel_sukkot_7"/>
-                    <j:conditional xml:id="occurrence_337_occurrence_333_occurrence_332_festival_musaf_diaspora_sukkot_7">
+                    <j:endConditional target="#occurrence_377_occurrence_373_occurrence_372_festival_musaf_israel_sukkot_7"/>
+                    <j:conditional xml:id="occurrence_377_occurrence_373_occurrence_372_festival_musaf_diaspora_sukkot_7">
                       <tei:note type="instruction" xml:lang="en">In the diaspora, Hoshana Rabbah:</tei:note>
                       <j:all>
                         <tei:fs type="opensiddur:israel">
@@ -1504,7 +1583,7 @@
                       </j:all>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day6_repeat"/>
-                    <j:conditional xml:id="occurrence_337_occurrence_333_occurrence_332_festival_musaf_repeat_7">
+                    <j:conditional xml:id="occurrence_377_occurrence_373_occurrence_372_festival_musaf_repeat_7">
                       <tei:note type="instruction" xml:lang="en">Some recite this after each day’s offering:</tei:note>
                       <tei:fs type="opensiddur:practice">
                         <tei:f name="uminchatam-after-each-day">
@@ -1513,10 +1592,10 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/uminchatam"/>
-                    <j:endConditional target="#occurrence_337_occurrence_333_occurrence_332_festival_musaf_repeat_7"/>
+                    <j:endConditional target="#occurrence_377_occurrence_373_occurrence_372_festival_musaf_repeat_7"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day7"/>
-                    <j:endConditional target="#occurrence_337_occurrence_333_occurrence_332_festival_musaf_diaspora_sukkot_7"/>
-                    <j:conditional xml:id="occurrence_337_occurrence_333_occurrence_332_festival_musaf_shemini_offer">
+                    <j:endConditional target="#occurrence_377_occurrence_373_occurrence_372_festival_musaf_diaspora_sukkot_7"/>
+                    <j:conditional xml:id="occurrence_377_occurrence_373_occurrence_372_festival_musaf_shemini_offer">
                       <tei:note type="instruction" xml:lang="en">On Shemini Atsereth and Simḥath Torah:</tei:note>
                       <tei:fs type="opensiddur:holiday">
                         <tei:f name="shmini-atzeret">
@@ -1525,10 +1604,10 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/shemini_offering"/>
-                    <j:endConditional target="#occurrence_337_occurrence_333_occurrence_332_festival_musaf_shemini_offer"/>
+                    <j:endConditional target="#occurrence_377_occurrence_373_occurrence_372_festival_musaf_shemini_offer"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/uminchatam"/>
                   </tei:div>
-                  <j:conditional xml:id="occurrence_337_occurrence_333_festival_musaf_yismechu">
+                  <j:conditional xml:id="occurrence_377_occurrence_373_festival_musaf_yismechu">
                     <tei:note type="instruction" xml:lang="en">On Sabbath:</tei:note>
                     <tei:fs type="opensiddur:holiday-aggregate">
                       <tei:f name="shabbat">
@@ -1537,13 +1616,13 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/yismechu"/>
-                  <j:endConditional target="#occurrence_337_occurrence_333_festival_musaf_yismechu"/>
+                  <j:endConditional target="#occurrence_377_occurrence_373_festival_musaf_yismechu"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/melekh_rachaman"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/shalosh_peamim"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/vehasi"/>
                 </tei:div>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/retzeh"/>
-                <j:conditional xml:id="occurrence_337_festival_musaf_duchen_retzeh">
+                <j:conditional xml:id="occurrence_377_festival_musaf_duchen_retzeh">
                   <tei:note type="instruction" xml:lang="en">When the Kohanim bless the congregation:</tei:note>
                   <j:all>
                     <j:all>
@@ -1573,8 +1652,8 @@
                   <tei:note type="instruction" xml:lang="en">Reader:</tei:note>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sheotekha"/>
                 </tei:div>
-                <j:endConditional target="#occurrence_337_festival_musaf_duchen_retzeh"/>
-                <j:conditional xml:id="occurrence_337_festival_musaf_ordinary_retzeh">
+                <j:endConditional target="#occurrence_377_festival_musaf_duchen_retzeh"/>
+                <j:conditional xml:id="occurrence_377_festival_musaf_ordinary_retzeh">
                   <tei:note type="instruction" xml:lang="en">When the Kohanim do not bless the congregation:</tei:note>
                   <j:none>
                     <j:all>
@@ -1599,11 +1678,11 @@
                   </j:none>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/vetechezeinah"/>
-                <j:endConditional target="#occurrence_337_festival_musaf_ordinary_retzeh"/>
+                <j:endConditional target="#occurrence_377_festival_musaf_ordinary_retzeh"/>
                 <tei:div>
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">הודאה</tei:head>
                   <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Thanksgiving</tei:head>
-                  <j:conditional xml:id="occurrence_337_occurrence_335_festival_musaf_modim">
+                  <j:conditional xml:id="occurrence_377_occurrence_375_festival_musaf_modim">
                     <j:all>
                       <tei:fs type="opensiddur:quorum">
                         <tei:f name="minyan">
@@ -1619,12 +1698,12 @@
                   </j:conditional>
                   <tei:note type="description" xml:lang="en">When the Reader repeats the Amidah, the Congregation responds here by saying:</tei:note>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/modim_derabbanan"/>
-                  <j:endConditional target="#occurrence_337_occurrence_335_festival_musaf_modim"/>
+                  <j:endConditional target="#occurrence_377_occurrence_375_festival_musaf_modim"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/modim"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/veal_kullam"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha"/>
                 </tei:div>
-                <j:conditional xml:id="occurrence_337_festival_musaf_duchen">
+                <j:conditional xml:id="occurrence_377_festival_musaf_duchen">
                   <tei:note type="instruction" xml:lang="en">When the Kohanim bless the congregation:</tei:note>
                   <j:all>
                     <j:all>
@@ -1678,8 +1757,8 @@
                   <tei:note type="instruction" xml:lang="en">Kohanim:</tei:note>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/kohanim_ribbon"/>
                 </tei:div>
-                <j:endConditional target="#occurrence_337_festival_musaf_duchen"/>
-                <j:conditional xml:id="occurrence_337_festival_musaf_reader_blessing">
+                <j:endConditional target="#occurrence_377_festival_musaf_duchen"/>
+                <j:conditional xml:id="occurrence_377_festival_musaf_reader_blessing">
                   <j:all>
                     <j:all>
                       <tei:fs type="opensiddur:quorum">
@@ -1704,9 +1783,9 @@
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">Priestly blessing recited by the Reader:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/kohanim_reader"/>
-                <j:endConditional target="#occurrence_337_festival_musaf_reader_blessing"/>
+                <j:endConditional target="#occurrence_377_festival_musaf_reader_blessing"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sim_shalom"/>
-                <j:conditional xml:id="occurrence_337_festival_musaf_meditation">
+                <j:conditional xml:id="occurrence_377_festival_musaf_meditation">
                   <j:none>
                     <j:all>
                       <tei:fs type="opensiddur:quorum">
@@ -1724,7 +1803,7 @@
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">After the Amidah add the following meditation:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/elohai_netzor"/>
-                <j:endConditional target="#occurrence_337_festival_musaf_meditation"/>
+                <j:endConditional target="#occurrence_377_festival_musaf_meditation"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/yehi_ratzon"/>
               </tei:div>
             </tei:div>
@@ -1778,9 +1857,10 @@
               <tei:div>
                 <tei:head>מוּסָף לְשָׁלֹשׁ רְגָלִים</tei:head>
                 <tei:head>MUSAF FOR FESTIVALS</tei:head>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/ki_shem"/>
+                <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/32/3"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sefatai"/>
-                <j:conditional xml:id="occurrence_347_festival_musaf_tal">
+                <j:conditional xml:id="occurrence_387_festival_musaf_tal">
                   <tei:note type="instruction" xml:lang="en">On the first day of Pesaḥ, during the Reader’s repetition:</tei:note>
                   <j:all>
                     <j:all>
@@ -1810,7 +1890,8 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/tal_avot"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/tal_bereshuto"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/tal_avot_end"/>
-                  <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/gevurot"/>
+                  <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/tal_tehomot"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/tal_intro"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/tal_1"/>
@@ -1824,8 +1905,8 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/tal_response_2"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/tal_response_3"/>
                 </tei:div>
-                <j:endConditional target="#occurrence_347_festival_musaf_tal"/>
-                <j:conditional xml:id="occurrence_347_festival_musaf_geshem">
+                <j:endConditional target="#occurrence_387_festival_musaf_tal"/>
+                <j:conditional xml:id="occurrence_387_festival_musaf_geshem">
                   <tei:note type="instruction" xml:lang="en">On Shemini Atsereth, during the Reader’s repetition:</tei:note>
                   <j:all>
                     <j:all>
@@ -1857,7 +1938,8 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/geshem_avot"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/geshem_af_beri"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/geshem_avot_close"/>
-                  <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/geshem_gevurot"/>
+                  <tei:pb n="697" ed="1949 sukkot rites" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n721_medium.jpg"/>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/geshem_yatriach"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/geshem_our_god"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/geshem_abraham_begin"/>
@@ -1884,8 +1966,8 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/geshem_life"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/geshem_plenty"/>
                 </tei:div>
-                <j:endConditional target="#occurrence_347_festival_musaf_geshem"/>
-                <j:conditional xml:id="occurrence_347_festival_musaf_ordinary_opening">
+                <j:endConditional target="#occurrence_387_festival_musaf_geshem"/>
+                <j:conditional xml:id="occurrence_387_festival_musaf_ordinary_opening">
                   <tei:note type="instruction" xml:lang="en">Except during the prayers for dew and rain:</tei:note>
                   <j:none>
                     <j:any>
@@ -1935,8 +2017,9 @@
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/avot"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/melekh"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/gevurot"/>
-                <j:conditional xml:id="occurrence_347_festival_musaf_rain">
+                <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
+                <j:conditional xml:id="occurrence_387_festival_musaf_rain">
                   <tei:note type="instruction" xml:lang="en">On Shemini Atsereth and Simḥath Torah add:</tei:note>
                   <tei:fs type="opensiddur:holiday">
                     <tei:f name="shmini-atzeret">
@@ -1945,11 +2028,11 @@
                   </tei:fs>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/rain"/>
-                <j:endConditional target="#occurrence_347_festival_musaf_rain"/>
-                <j:endConditional target="#occurrence_347_festival_musaf_ordinary_opening"/>
+                <j:endConditional target="#occurrence_387_festival_musaf_rain"/>
+                <j:endConditional target="#occurrence_387_festival_musaf_ordinary_opening"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/mekhalkel"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mechayyeh_hametim"/>
-                <j:conditional xml:id="occurrence_347_festival_musaf_qedushah_major">
+                <j:conditional xml:id="occurrence_387_festival_musaf_qedushah_major">
                   <tei:note type="instruction" xml:lang="en">During the Reader’s repetition on major festivals and Sabbaths:</tei:note>
                   <j:all>
                     <j:all>
@@ -2018,8 +2101,8 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/uvedivrei"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/yimlokh_major"/>
                 </tei:div>
-                <j:endConditional target="#occurrence_347_festival_musaf_qedushah_major"/>
-                <j:conditional xml:id="occurrence_347_festival_musaf_qedushah_chol">
+                <j:endConditional target="#occurrence_387_festival_musaf_qedushah_major"/>
+                <j:conditional xml:id="occurrence_387_festival_musaf_qedushah_chol">
                   <tei:note type="instruction" xml:lang="en">During the Reader’s repetition on weekday Ḥol ha-Mo‘ed:</tei:note>
                   <j:all>
                     <j:all>
@@ -2058,8 +2141,8 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/uvedivrei_chol"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/yimlokh_chol"/>
                 </tei:div>
-                <j:endConditional target="#occurrence_347_festival_musaf_qedushah_chol"/>
-                <j:conditional xml:id="occurrence_347_festival_musaf_ledor">
+                <j:endConditional target="#occurrence_387_festival_musaf_qedushah_chol"/>
+                <j:conditional xml:id="occurrence_387_festival_musaf_ledor">
                   <j:all>
                     <tei:fs type="opensiddur:quorum">
                       <tei:f name="minyan">
@@ -2075,8 +2158,8 @@
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">Reader:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/text/ledor"/>
-                <j:endConditional target="#occurrence_347_festival_musaf_ledor"/>
-                <j:conditional xml:id="occurrence_347_festival_musaf_attah_qadosh">
+                <j:endConditional target="#occurrence_387_festival_musaf_ledor"/>
+                <j:conditional xml:id="occurrence_387_festival_musaf_attah_qadosh">
                   <j:none>
                     <j:all>
                       <tei:fs type="opensiddur:quorum">
@@ -2094,13 +2177,14 @@
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">In silent devotion:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/text/attah_qadosh"/>
-                <j:endConditional target="#occurrence_347_festival_musaf_attah_qadosh"/>
+                <j:endConditional target="#occurrence_387_festival_musaf_attah_qadosh"/>
                 <tei:div>
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">קדושת היום</tei:head>
                   <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Sanctification of the festival</tei:head>
-                  <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/attah_vechartanu"/>
+                  <tei:pb n="613" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n637_medium.jpg"/>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/attah_vechartanu_mikol"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/vattitten"/>
-                  <j:conditional xml:id="occurrence_347_occurrence_343_festival_musaf_amidahpesach">
+                  <j:conditional xml:id="occurrence_387_occurrence_383_festival_musaf_amidahpesach">
                     <tei:note type="instruction" xml:lang="en">Pesaḥ</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="pesah">
@@ -2109,8 +2193,8 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/text/amidah_pesach"/>
-                  <j:endConditional target="#occurrence_347_occurrence_343_festival_musaf_amidahpesach"/>
-                  <j:conditional xml:id="occurrence_347_occurrence_343_festival_musaf_amidahshavuot">
+                  <j:endConditional target="#occurrence_387_occurrence_383_festival_musaf_amidahpesach"/>
+                  <j:conditional xml:id="occurrence_387_occurrence_383_festival_musaf_amidahshavuot">
                     <tei:note type="instruction" xml:lang="en">Shavuoth</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="shavuot">
@@ -2119,8 +2203,8 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/text/amidah_shavuot"/>
-                  <j:endConditional target="#occurrence_347_occurrence_343_festival_musaf_amidahshavuot"/>
-                  <j:conditional xml:id="occurrence_347_occurrence_343_festival_musaf_amidahsukkot">
+                  <j:endConditional target="#occurrence_387_occurrence_383_festival_musaf_amidahshavuot"/>
+                  <j:conditional xml:id="occurrence_387_occurrence_383_festival_musaf_amidahsukkot">
                     <tei:note type="instruction" xml:lang="en">Sukkoth</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="sukkot">
@@ -2129,8 +2213,8 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/text/amidah_sukkot"/>
-                  <j:endConditional target="#occurrence_347_occurrence_343_festival_musaf_amidahsukkot"/>
-                  <j:conditional xml:id="occurrence_347_occurrence_343_festival_musaf_amidahshemini">
+                  <j:endConditional target="#occurrence_387_occurrence_383_festival_musaf_amidahsukkot"/>
+                  <j:conditional xml:id="occurrence_387_occurrence_383_festival_musaf_amidahshemini">
                     <tei:note type="instruction" xml:lang="en">Shemini Atsereth and Simḥath Torah</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="shmini-atzeret">
@@ -2139,12 +2223,12 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/text/amidah_shemini"/>
-                  <j:endConditional target="#occurrence_347_occurrence_343_festival_musaf_amidahshemini"/>
+                  <j:endConditional target="#occurrence_387_occurrence_383_festival_musaf_amidahshemini"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/miqra"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/umippenei"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/avinu_malkenu"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/musaf_intro"/>
-                  <j:conditional xml:id="occurrence_347_occurrence_343_festival_musaf_musafpesach">
+                  <j:conditional xml:id="occurrence_387_occurrence_383_festival_musaf_musafpesach">
                     <tei:note type="instruction" xml:lang="en">Pesaḥ</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="pesah">
@@ -2153,8 +2237,8 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/musaf_pesach"/>
-                  <j:endConditional target="#occurrence_347_occurrence_343_festival_musaf_musafpesach"/>
-                  <j:conditional xml:id="occurrence_347_occurrence_343_festival_musaf_musafshavuot">
+                  <j:endConditional target="#occurrence_387_occurrence_383_festival_musaf_musafpesach"/>
+                  <j:conditional xml:id="occurrence_387_occurrence_383_festival_musaf_musafshavuot">
                     <tei:note type="instruction" xml:lang="en">Shavuoth</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="shavuot">
@@ -2163,8 +2247,8 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/musaf_shavuot"/>
-                  <j:endConditional target="#occurrence_347_occurrence_343_festival_musaf_musafshavuot"/>
-                  <j:conditional xml:id="occurrence_347_occurrence_343_festival_musaf_musafsukkot">
+                  <j:endConditional target="#occurrence_387_occurrence_383_festival_musaf_musafshavuot"/>
+                  <j:conditional xml:id="occurrence_387_occurrence_383_festival_musaf_musafsukkot">
                     <tei:note type="instruction" xml:lang="en">Sukkoth</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="sukkot">
@@ -2173,8 +2257,8 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/musaf_sukkot"/>
-                  <j:endConditional target="#occurrence_347_occurrence_343_festival_musaf_musafsukkot"/>
-                  <j:conditional xml:id="occurrence_347_occurrence_343_festival_musaf_musafshemini">
+                  <j:endConditional target="#occurrence_387_occurrence_383_festival_musaf_musafsukkot"/>
+                  <j:conditional xml:id="occurrence_387_occurrence_383_festival_musaf_musafshemini">
                     <tei:note type="instruction" xml:lang="en">Shemini Atsereth and Simḥath Torah</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="shmini-atzeret">
@@ -2183,12 +2267,12 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/musaf_shemini"/>
-                  <j:endConditional target="#occurrence_347_occurrence_343_festival_musaf_musafshemini"/>
+                  <j:endConditional target="#occurrence_387_occurrence_383_festival_musaf_musafshemini"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/naaseh"/>
                   <tei:div>
                     <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">קרבנות המועדים</tei:head>
                     <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Festival offerings</tei:head>
-                    <j:conditional xml:id="occurrence_347_occurrence_343_occurrence_342_festival_musaf_shabbat_offering">
+                    <j:conditional xml:id="occurrence_387_occurrence_383_occurrence_382_festival_musaf_shabbat_offering">
                       <tei:note type="instruction" xml:lang="en">On Sabbath:</tei:note>
                       <tei:fs type="opensiddur:holiday-aggregate">
                         <tei:f name="shabbat">
@@ -2197,8 +2281,8 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/shabbat_offering"/>
-                    <j:endConditional target="#occurrence_347_occurrence_343_occurrence_342_festival_musaf_shabbat_offering"/>
-                    <j:conditional xml:id="occurrence_347_occurrence_343_occurrence_342_festival_musaf_pesach_open">
+                    <j:endConditional target="#occurrence_387_occurrence_383_occurrence_382_festival_musaf_shabbat_offering"/>
+                    <j:conditional xml:id="occurrence_387_occurrence_383_occurrence_382_festival_musaf_pesach_open">
                       <tei:note type="instruction" xml:lang="en">On the first two days of Pesaḥ (first day in Israel):</tei:note>
                       <j:any>
                         <j:all>
@@ -2228,8 +2312,8 @@
                       </j:any>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/pesach_opening"/>
-                    <j:endConditional target="#occurrence_347_occurrence_343_occurrence_342_festival_musaf_pesach_open"/>
-                    <j:conditional xml:id="occurrence_347_occurrence_343_occurrence_342_festival_musaf_pesach_all">
+                    <j:endConditional target="#occurrence_387_occurrence_383_occurrence_382_festival_musaf_pesach_open"/>
+                    <j:conditional xml:id="occurrence_387_occurrence_383_occurrence_382_festival_musaf_pesach_all">
                       <tei:note type="instruction" xml:lang="en">On all the eight days of Pesaḥ (seven in Israel):</tei:note>
                       <tei:fs type="opensiddur:holiday">
                         <tei:f name="pesah">
@@ -2238,8 +2322,8 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/pesach_offering"/>
-                    <j:endConditional target="#occurrence_347_occurrence_343_occurrence_342_festival_musaf_pesach_all"/>
-                    <j:conditional xml:id="occurrence_347_occurrence_343_occurrence_342_festival_musaf_shavuot_offer">
+                    <j:endConditional target="#occurrence_387_occurrence_383_occurrence_382_festival_musaf_pesach_all"/>
+                    <j:conditional xml:id="occurrence_387_occurrence_383_occurrence_382_festival_musaf_shavuot_offer">
                       <tei:note type="instruction" xml:lang="en">On Shavuoth:</tei:note>
                       <tei:fs type="opensiddur:holiday">
                         <tei:f name="shavuot">
@@ -2248,8 +2332,8 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/shavuot_offering"/>
-                    <j:endConditional target="#occurrence_347_occurrence_343_occurrence_342_festival_musaf_shavuot_offer"/>
-                    <j:conditional xml:id="occurrence_347_occurrence_343_occurrence_342_festival_musaf_sukkot_open">
+                    <j:endConditional target="#occurrence_387_occurrence_383_occurrence_382_festival_musaf_shavuot_offer"/>
+                    <j:conditional xml:id="occurrence_387_occurrence_383_occurrence_382_festival_musaf_sukkot_open">
                       <tei:note type="instruction" xml:lang="en">On the first two days of Sukkoth (first day in Israel):</tei:note>
                       <j:any>
                         <j:all>
@@ -2279,8 +2363,8 @@
                       </j:any>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_opening"/>
-                    <j:endConditional target="#occurrence_347_occurrence_343_occurrence_342_festival_musaf_sukkot_open"/>
-                    <j:conditional xml:id="occurrence_347_occurrence_343_occurrence_342_festival_musaf_israel_sukkot_2">
+                    <j:endConditional target="#occurrence_387_occurrence_383_occurrence_382_festival_musaf_sukkot_open"/>
+                    <j:conditional xml:id="occurrence_387_occurrence_383_occurrence_382_festival_musaf_israel_sukkot_2">
                       <tei:note type="instruction" xml:lang="en">In Israel, day 2 of Sukkoth:</tei:note>
                       <j:all>
                         <tei:fs type="opensiddur:israel">
@@ -2296,8 +2380,8 @@
                       </j:all>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day2"/>
-                    <j:endConditional target="#occurrence_347_occurrence_343_occurrence_342_festival_musaf_israel_sukkot_2"/>
-                    <j:conditional xml:id="occurrence_347_occurrence_343_occurrence_342_festival_musaf_israel_sukkot_3">
+                    <j:endConditional target="#occurrence_387_occurrence_383_occurrence_382_festival_musaf_israel_sukkot_2"/>
+                    <j:conditional xml:id="occurrence_387_occurrence_383_occurrence_382_festival_musaf_israel_sukkot_3">
                       <tei:note type="instruction" xml:lang="en">In Israel, day 3 of Sukkoth:</tei:note>
                       <j:all>
                         <tei:fs type="opensiddur:israel">
@@ -2313,8 +2397,8 @@
                       </j:all>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day3"/>
-                    <j:endConditional target="#occurrence_347_occurrence_343_occurrence_342_festival_musaf_israel_sukkot_3"/>
-                    <j:conditional xml:id="occurrence_347_occurrence_343_occurrence_342_festival_musaf_diaspora_sukkot_3">
+                    <j:endConditional target="#occurrence_387_occurrence_383_occurrence_382_festival_musaf_israel_sukkot_3"/>
+                    <j:conditional xml:id="occurrence_387_occurrence_383_occurrence_382_festival_musaf_diaspora_sukkot_3">
                       <tei:note type="instruction" xml:lang="en">In the diaspora, day 1 of Ḥol ha-Mo‘ed Sukkoth:</tei:note>
                       <j:all>
                         <tei:fs type="opensiddur:israel">
@@ -2330,7 +2414,7 @@
                       </j:all>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day2"/>
-                    <j:conditional xml:id="occurrence_347_occurrence_343_occurrence_342_festival_musaf_repeat_3">
+                    <j:conditional xml:id="occurrence_387_occurrence_383_occurrence_382_festival_musaf_repeat_3">
                       <tei:note type="instruction" xml:lang="en">Some recite this after each day’s offering:</tei:note>
                       <tei:fs type="opensiddur:practice">
                         <tei:f name="uminchatam-after-each-day">
@@ -2339,10 +2423,10 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/uminchatam"/>
-                    <j:endConditional target="#occurrence_347_occurrence_343_occurrence_342_festival_musaf_repeat_3"/>
+                    <j:endConditional target="#occurrence_387_occurrence_383_occurrence_382_festival_musaf_repeat_3"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day3"/>
-                    <j:endConditional target="#occurrence_347_occurrence_343_occurrence_342_festival_musaf_diaspora_sukkot_3"/>
-                    <j:conditional xml:id="occurrence_347_occurrence_343_occurrence_342_festival_musaf_israel_sukkot_4">
+                    <j:endConditional target="#occurrence_387_occurrence_383_occurrence_382_festival_musaf_diaspora_sukkot_3"/>
+                    <j:conditional xml:id="occurrence_387_occurrence_383_occurrence_382_festival_musaf_israel_sukkot_4">
                       <tei:note type="instruction" xml:lang="en">In Israel, day 4 of Sukkoth:</tei:note>
                       <j:all>
                         <tei:fs type="opensiddur:israel">
@@ -2358,8 +2442,8 @@
                       </j:all>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day4"/>
-                    <j:endConditional target="#occurrence_347_occurrence_343_occurrence_342_festival_musaf_israel_sukkot_4"/>
-                    <j:conditional xml:id="occurrence_347_occurrence_343_occurrence_342_festival_musaf_diaspora_sukkot_4">
+                    <j:endConditional target="#occurrence_387_occurrence_383_occurrence_382_festival_musaf_israel_sukkot_4"/>
+                    <j:conditional xml:id="occurrence_387_occurrence_383_occurrence_382_festival_musaf_diaspora_sukkot_4">
                       <tei:note type="instruction" xml:lang="en">In the diaspora, day 2 of Ḥol ha-Mo‘ed Sukkoth:</tei:note>
                       <j:all>
                         <tei:fs type="opensiddur:israel">
@@ -2375,7 +2459,7 @@
                       </j:all>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day3_repeat"/>
-                    <j:conditional xml:id="occurrence_347_occurrence_343_occurrence_342_festival_musaf_repeat_4">
+                    <j:conditional xml:id="occurrence_387_occurrence_383_occurrence_382_festival_musaf_repeat_4">
                       <tei:note type="instruction" xml:lang="en">Some recite this after each day’s offering:</tei:note>
                       <tei:fs type="opensiddur:practice">
                         <tei:f name="uminchatam-after-each-day">
@@ -2384,10 +2468,10 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/uminchatam"/>
-                    <j:endConditional target="#occurrence_347_occurrence_343_occurrence_342_festival_musaf_repeat_4"/>
+                    <j:endConditional target="#occurrence_387_occurrence_383_occurrence_382_festival_musaf_repeat_4"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day4"/>
-                    <j:endConditional target="#occurrence_347_occurrence_343_occurrence_342_festival_musaf_diaspora_sukkot_4"/>
-                    <j:conditional xml:id="occurrence_347_occurrence_343_occurrence_342_festival_musaf_israel_sukkot_5">
+                    <j:endConditional target="#occurrence_387_occurrence_383_occurrence_382_festival_musaf_diaspora_sukkot_4"/>
+                    <j:conditional xml:id="occurrence_387_occurrence_383_occurrence_382_festival_musaf_israel_sukkot_5">
                       <tei:note type="instruction" xml:lang="en">In Israel, day 5 of Sukkoth:</tei:note>
                       <j:all>
                         <tei:fs type="opensiddur:israel">
@@ -2403,8 +2487,8 @@
                       </j:all>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day5"/>
-                    <j:endConditional target="#occurrence_347_occurrence_343_occurrence_342_festival_musaf_israel_sukkot_5"/>
-                    <j:conditional xml:id="occurrence_347_occurrence_343_occurrence_342_festival_musaf_diaspora_sukkot_5">
+                    <j:endConditional target="#occurrence_387_occurrence_383_occurrence_382_festival_musaf_israel_sukkot_5"/>
+                    <j:conditional xml:id="occurrence_387_occurrence_383_occurrence_382_festival_musaf_diaspora_sukkot_5">
                       <tei:note type="instruction" xml:lang="en">In the diaspora, day 3 of Ḥol ha-Mo‘ed Sukkoth:</tei:note>
                       <j:all>
                         <tei:fs type="opensiddur:israel">
@@ -2420,7 +2504,7 @@
                       </j:all>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day4_repeat"/>
-                    <j:conditional xml:id="occurrence_347_occurrence_343_occurrence_342_festival_musaf_repeat_5">
+                    <j:conditional xml:id="occurrence_387_occurrence_383_occurrence_382_festival_musaf_repeat_5">
                       <tei:note type="instruction" xml:lang="en">Some recite this after each day’s offering:</tei:note>
                       <tei:fs type="opensiddur:practice">
                         <tei:f name="uminchatam-after-each-day">
@@ -2429,10 +2513,10 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/uminchatam"/>
-                    <j:endConditional target="#occurrence_347_occurrence_343_occurrence_342_festival_musaf_repeat_5"/>
+                    <j:endConditional target="#occurrence_387_occurrence_383_occurrence_382_festival_musaf_repeat_5"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day5"/>
-                    <j:endConditional target="#occurrence_347_occurrence_343_occurrence_342_festival_musaf_diaspora_sukkot_5"/>
-                    <j:conditional xml:id="occurrence_347_occurrence_343_occurrence_342_festival_musaf_israel_sukkot_6">
+                    <j:endConditional target="#occurrence_387_occurrence_383_occurrence_382_festival_musaf_diaspora_sukkot_5"/>
+                    <j:conditional xml:id="occurrence_387_occurrence_383_occurrence_382_festival_musaf_israel_sukkot_6">
                       <tei:note type="instruction" xml:lang="en">In Israel, day 6 of Sukkoth:</tei:note>
                       <j:all>
                         <tei:fs type="opensiddur:israel">
@@ -2448,8 +2532,8 @@
                       </j:all>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day6"/>
-                    <j:endConditional target="#occurrence_347_occurrence_343_occurrence_342_festival_musaf_israel_sukkot_6"/>
-                    <j:conditional xml:id="occurrence_347_occurrence_343_occurrence_342_festival_musaf_diaspora_sukkot_6">
+                    <j:endConditional target="#occurrence_387_occurrence_383_occurrence_382_festival_musaf_israel_sukkot_6"/>
+                    <j:conditional xml:id="occurrence_387_occurrence_383_occurrence_382_festival_musaf_diaspora_sukkot_6">
                       <tei:note type="instruction" xml:lang="en">In the diaspora, day 4 of Ḥol ha-Mo‘ed Sukkoth:</tei:note>
                       <j:all>
                         <tei:fs type="opensiddur:israel">
@@ -2465,7 +2549,7 @@
                       </j:all>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day5_repeat"/>
-                    <j:conditional xml:id="occurrence_347_occurrence_343_occurrence_342_festival_musaf_repeat_6">
+                    <j:conditional xml:id="occurrence_387_occurrence_383_occurrence_382_festival_musaf_repeat_6">
                       <tei:note type="instruction" xml:lang="en">Some recite this after each day’s offering:</tei:note>
                       <tei:fs type="opensiddur:practice">
                         <tei:f name="uminchatam-after-each-day">
@@ -2474,10 +2558,10 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/uminchatam"/>
-                    <j:endConditional target="#occurrence_347_occurrence_343_occurrence_342_festival_musaf_repeat_6"/>
+                    <j:endConditional target="#occurrence_387_occurrence_383_occurrence_382_festival_musaf_repeat_6"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day6"/>
-                    <j:endConditional target="#occurrence_347_occurrence_343_occurrence_342_festival_musaf_diaspora_sukkot_6"/>
-                    <j:conditional xml:id="occurrence_347_occurrence_343_occurrence_342_festival_musaf_israel_sukkot_7">
+                    <j:endConditional target="#occurrence_387_occurrence_383_occurrence_382_festival_musaf_diaspora_sukkot_6"/>
+                    <j:conditional xml:id="occurrence_387_occurrence_383_occurrence_382_festival_musaf_israel_sukkot_7">
                       <tei:note type="instruction" xml:lang="en">In Israel, day 7 of Sukkoth:</tei:note>
                       <j:all>
                         <tei:fs type="opensiddur:israel">
@@ -2493,8 +2577,8 @@
                       </j:all>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day7"/>
-                    <j:endConditional target="#occurrence_347_occurrence_343_occurrence_342_festival_musaf_israel_sukkot_7"/>
-                    <j:conditional xml:id="occurrence_347_occurrence_343_occurrence_342_festival_musaf_diaspora_sukkot_7">
+                    <j:endConditional target="#occurrence_387_occurrence_383_occurrence_382_festival_musaf_israel_sukkot_7"/>
+                    <j:conditional xml:id="occurrence_387_occurrence_383_occurrence_382_festival_musaf_diaspora_sukkot_7">
                       <tei:note type="instruction" xml:lang="en">In the diaspora, Hoshana Rabbah:</tei:note>
                       <j:all>
                         <tei:fs type="opensiddur:israel">
@@ -2510,7 +2594,7 @@
                       </j:all>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day6_repeat"/>
-                    <j:conditional xml:id="occurrence_347_occurrence_343_occurrence_342_festival_musaf_repeat_7">
+                    <j:conditional xml:id="occurrence_387_occurrence_383_occurrence_382_festival_musaf_repeat_7">
                       <tei:note type="instruction" xml:lang="en">Some recite this after each day’s offering:</tei:note>
                       <tei:fs type="opensiddur:practice">
                         <tei:f name="uminchatam-after-each-day">
@@ -2519,10 +2603,10 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/uminchatam"/>
-                    <j:endConditional target="#occurrence_347_occurrence_343_occurrence_342_festival_musaf_repeat_7"/>
+                    <j:endConditional target="#occurrence_387_occurrence_383_occurrence_382_festival_musaf_repeat_7"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkot_day7"/>
-                    <j:endConditional target="#occurrence_347_occurrence_343_occurrence_342_festival_musaf_diaspora_sukkot_7"/>
-                    <j:conditional xml:id="occurrence_347_occurrence_343_occurrence_342_festival_musaf_shemini_offer">
+                    <j:endConditional target="#occurrence_387_occurrence_383_occurrence_382_festival_musaf_diaspora_sukkot_7"/>
+                    <j:conditional xml:id="occurrence_387_occurrence_383_occurrence_382_festival_musaf_shemini_offer">
                       <tei:note type="instruction" xml:lang="en">On Shemini Atsereth and Simḥath Torah:</tei:note>
                       <tei:fs type="opensiddur:holiday">
                         <tei:f name="shmini-atzeret">
@@ -2531,10 +2615,10 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/shemini_offering"/>
-                    <j:endConditional target="#occurrence_347_occurrence_343_occurrence_342_festival_musaf_shemini_offer"/>
+                    <j:endConditional target="#occurrence_387_occurrence_383_occurrence_382_festival_musaf_shemini_offer"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/uminchatam"/>
                   </tei:div>
-                  <j:conditional xml:id="occurrence_347_occurrence_343_festival_musaf_yismechu">
+                  <j:conditional xml:id="occurrence_387_occurrence_383_festival_musaf_yismechu">
                     <tei:note type="instruction" xml:lang="en">On Sabbath:</tei:note>
                     <tei:fs type="opensiddur:holiday-aggregate">
                       <tei:f name="shabbat">
@@ -2543,13 +2627,13 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/yismechu"/>
-                  <j:endConditional target="#occurrence_347_occurrence_343_festival_musaf_yismechu"/>
+                  <j:endConditional target="#occurrence_387_occurrence_383_festival_musaf_yismechu"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/melekh_rachaman"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/shalosh_peamim"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/vehasi"/>
                 </tei:div>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/retzeh"/>
-                <j:conditional xml:id="occurrence_347_festival_musaf_duchen_retzeh">
+                <j:conditional xml:id="occurrence_387_festival_musaf_duchen_retzeh">
                   <tei:note type="instruction" xml:lang="en">When the Kohanim bless the congregation:</tei:note>
                   <j:all>
                     <j:all>
@@ -2579,8 +2663,8 @@
                   <tei:note type="instruction" xml:lang="en">Reader:</tei:note>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sheotekha"/>
                 </tei:div>
-                <j:endConditional target="#occurrence_347_festival_musaf_duchen_retzeh"/>
-                <j:conditional xml:id="occurrence_347_festival_musaf_ordinary_retzeh">
+                <j:endConditional target="#occurrence_387_festival_musaf_duchen_retzeh"/>
+                <j:conditional xml:id="occurrence_387_festival_musaf_ordinary_retzeh">
                   <tei:note type="instruction" xml:lang="en">When the Kohanim do not bless the congregation:</tei:note>
                   <j:none>
                     <j:all>
@@ -2605,11 +2689,11 @@
                   </j:none>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/vetechezeinah"/>
-                <j:endConditional target="#occurrence_347_festival_musaf_ordinary_retzeh"/>
+                <j:endConditional target="#occurrence_387_festival_musaf_ordinary_retzeh"/>
                 <tei:div>
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">הודאה</tei:head>
                   <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Thanksgiving</tei:head>
-                  <j:conditional xml:id="occurrence_347_occurrence_345_festival_musaf_modim">
+                  <j:conditional xml:id="occurrence_387_occurrence_385_festival_musaf_modim">
                     <j:all>
                       <tei:fs type="opensiddur:quorum">
                         <tei:f name="minyan">
@@ -2625,12 +2709,12 @@
                   </j:conditional>
                   <tei:note type="description" xml:lang="en">When the Reader repeats the Amidah, the Congregation responds here by saying:</tei:note>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/modim_derabbanan"/>
-                  <j:endConditional target="#occurrence_347_occurrence_345_festival_musaf_modim"/>
+                  <j:endConditional target="#occurrence_387_occurrence_385_festival_musaf_modim"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/modim"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/veal_kullam"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha"/>
                 </tei:div>
-                <j:conditional xml:id="occurrence_347_festival_musaf_duchen">
+                <j:conditional xml:id="occurrence_387_festival_musaf_duchen">
                   <tei:note type="instruction" xml:lang="en">When the Kohanim bless the congregation:</tei:note>
                   <j:all>
                     <j:all>
@@ -2684,8 +2768,8 @@
                   <tei:note type="instruction" xml:lang="en">Kohanim:</tei:note>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/kohanim_ribbon"/>
                 </tei:div>
-                <j:endConditional target="#occurrence_347_festival_musaf_duchen"/>
-                <j:conditional xml:id="occurrence_347_festival_musaf_reader_blessing">
+                <j:endConditional target="#occurrence_387_festival_musaf_duchen"/>
+                <j:conditional xml:id="occurrence_387_festival_musaf_reader_blessing">
                   <j:all>
                     <j:all>
                       <tei:fs type="opensiddur:quorum">
@@ -2710,9 +2794,9 @@
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">Priestly blessing recited by the Reader:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/kohanim_reader"/>
-                <j:endConditional target="#occurrence_347_festival_musaf_reader_blessing"/>
+                <j:endConditional target="#occurrence_387_festival_musaf_reader_blessing"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sim_shalom"/>
-                <j:conditional xml:id="occurrence_347_festival_musaf_meditation">
+                <j:conditional xml:id="occurrence_387_festival_musaf_meditation">
                   <j:none>
                     <j:all>
                       <tei:fs type="opensiddur:quorum">
@@ -2730,7 +2814,7 @@
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">After the Amidah add the following meditation:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/elohai_netzor"/>
-                <j:endConditional target="#occurrence_347_festival_musaf_meditation"/>
+                <j:endConditional target="#occurrence_387_festival_musaf_meditation"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/yehi_ratzon"/>
               </tei:div>
             </tei:div>
@@ -2793,9 +2877,10 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/32/3"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/barukh_attah"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/melekh"/>
+                <tei:pb n="575" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n599_medium.jpg"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/magen_avraham"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
-                <j:conditional xml:id="occurrence_350_rosh_chodesh_musaf_rain">
+                <j:conditional xml:id="occurrence_390_rosh_chodesh_musaf_rain">
                   <tei:note type="instruction" xml:lang="en">Between Sukkoth and Pesaḥ add:</tei:note>
                   <tei:fs type="opensiddur:holiday-aggregate">
                     <tei:f name="geshem">
@@ -2803,11 +2888,12 @@
                     </tei:f>
                   </tei:fs>
                 </j:conditional>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/rain"/>
-                <j:endConditional target="#occurrence_350_rosh_chodesh_musaf_rain"/>
+                <tei:pb n="575" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n599_medium.jpg"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mashiv_haruach"/>
+                <j:endConditional target="#occurrence_390_rosh_chodesh_musaf_rain"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mekhalkel_chayyim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mechayyeh_hametim"/>
-                <j:conditional xml:id="occurrence_350_rosh_chodesh_musaf_qedushah">
+                <j:conditional xml:id="occurrence_390_rosh_chodesh_musaf_qedushah">
                   <j:all>
                     <tei:fs type="opensiddur:quorum">
                       <tei:f name="minyan">
@@ -2836,8 +2922,8 @@
                   <tei:note type="instruction" xml:lang="en">Reader:</tei:note>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/ledor"/>
                 </tei:div>
-                <j:endConditional target="#occurrence_350_rosh_chodesh_musaf_qedushah"/>
-                <j:conditional xml:id="occurrence_350_rosh_chodesh_musaf_silent">
+                <j:endConditional target="#occurrence_390_rosh_chodesh_musaf_qedushah"/>
+                <j:conditional xml:id="occurrence_390_rosh_chodesh_musaf_silent">
                   <j:none>
                     <j:all>
                       <tei:fs type="opensiddur:quorum">
@@ -2855,19 +2941,20 @@
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">In silent devotion:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/attah_qadosh"/>
-                <j:endConditional target="#occurrence_350_rosh_chodesh_musaf_silent"/>
+                <j:endConditional target="#occurrence_390_rosh_chodesh_musaf_silent"/>
                 <tei:div>
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">ראשי חדשים</tei:head>
                   <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Sanctification of Rosh Hodesh</tei:head>
                   <tei:pb n="577" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n601_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/rashei_chodashim"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/offerings"/>
-                  <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/uminchatam"/>
+                  <tei:pb n="579" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n603_medium.jpg"/>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/chaddesh_aleinu"/>
                 </tei:div>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/retzeh"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/vetechezeinah"/>
-                <j:conditional xml:id="occurrence_350_rosh_chodesh_musaf_modim">
+                <j:conditional xml:id="occurrence_390_rosh_chodesh_musaf_modim">
                   <j:all>
                     <tei:fs type="opensiddur:quorum">
                       <tei:f name="minyan">
@@ -2883,9 +2970,9 @@
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">When the Reader repeats the Amidah, the Congregation responds here by saying:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/modim_derabbanan"/>
-                <j:endConditional target="#occurrence_350_rosh_chodesh_musaf_modim"/>
+                <j:endConditional target="#occurrence_390_rosh_chodesh_musaf_modim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/modim"/>
-                <j:conditional xml:id="occurrence_350_rosh_chodesh_musaf_chanukah">
+                <j:conditional xml:id="occurrence_390_rosh_chodesh_musaf_chanukah">
                   <tei:note type="instruction" xml:lang="en">On Ḥanukkah add:</tei:note>
                   <tei:fs type="opensiddur:holiday">
                     <tei:f name="hanukkah">
@@ -2893,12 +2980,14 @@
                     </tei:f>
                   </tei:fs>
                 </j:conditional>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/al_hanissim"/>
+                <tei:pb n="581" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n605_medium.jpg"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hanissim/chanukah/al_hanissim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/bimei"/>
-                <j:endConditional target="#occurrence_350_rosh_chodesh_musaf_chanukah"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/veal_kullam"/>
+                <j:endConditional target="#occurrence_390_rosh_chodesh_musaf_chanukah"/>
+                <tei:pb n="581" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n605_medium.jpg"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/veal_kullam"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha"/>
-                <j:conditional xml:id="occurrence_350_rosh_chodesh_musaf_kohanim">
+                <j:conditional xml:id="occurrence_390_rosh_chodesh_musaf_kohanim">
                   <j:all>
                     <tei:fs type="opensiddur:quorum">
                       <tei:f name="minyan">
@@ -2914,9 +3003,9 @@
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">Priestly blessing recited by the Reader:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/kohanim"/>
-                <j:endConditional target="#occurrence_350_rosh_chodesh_musaf_kohanim"/>
+                <j:endConditional target="#occurrence_390_rosh_chodesh_musaf_kohanim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/sim_shalom"/>
-                <j:conditional xml:id="occurrence_350_rosh_chodesh_musaf_meditation">
+                <j:conditional xml:id="occurrence_390_rosh_chodesh_musaf_meditation">
                   <j:none>
                     <j:all>
                       <tei:fs type="opensiddur:quorum">
@@ -2934,7 +3023,7 @@
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">After the Amidah add the following meditation:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/elohai"/>
-                <j:endConditional target="#occurrence_350_rosh_chodesh_musaf_meditation"/>
+                <j:endConditional target="#occurrence_390_rosh_chodesh_musaf_meditation"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/>
               </tei:div>
             </tei:div>
@@ -2992,9 +3081,10 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/32/3"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/barukh_attah"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/melekh"/>
+                <tei:pb n="575" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n599_medium.jpg"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/magen_avraham"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
-                <j:conditional xml:id="occurrence_353_rosh_chodesh_musaf_rain">
+                <j:conditional xml:id="occurrence_393_rosh_chodesh_musaf_rain">
                   <tei:note type="instruction" xml:lang="en">Between Sukkoth and Pesaḥ add:</tei:note>
                   <tei:fs type="opensiddur:holiday-aggregate">
                     <tei:f name="geshem">
@@ -3002,11 +3092,12 @@
                     </tei:f>
                   </tei:fs>
                 </j:conditional>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/rain"/>
-                <j:endConditional target="#occurrence_353_rosh_chodesh_musaf_rain"/>
+                <tei:pb n="575" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n599_medium.jpg"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mashiv_haruach"/>
+                <j:endConditional target="#occurrence_393_rosh_chodesh_musaf_rain"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mekhalkel_chayyim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mechayyeh_hametim"/>
-                <j:conditional xml:id="occurrence_353_rosh_chodesh_musaf_qedushah">
+                <j:conditional xml:id="occurrence_393_rosh_chodesh_musaf_qedushah">
                   <j:all>
                     <tei:fs type="opensiddur:quorum">
                       <tei:f name="minyan">
@@ -3035,8 +3126,8 @@
                   <tei:note type="instruction" xml:lang="en">Reader:</tei:note>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/ledor"/>
                 </tei:div>
-                <j:endConditional target="#occurrence_353_rosh_chodesh_musaf_qedushah"/>
-                <j:conditional xml:id="occurrence_353_rosh_chodesh_musaf_silent">
+                <j:endConditional target="#occurrence_393_rosh_chodesh_musaf_qedushah"/>
+                <j:conditional xml:id="occurrence_393_rosh_chodesh_musaf_silent">
                   <j:none>
                     <j:all>
                       <tei:fs type="opensiddur:quorum">
@@ -3054,19 +3145,20 @@
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">In silent devotion:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/attah_qadosh"/>
-                <j:endConditional target="#occurrence_353_rosh_chodesh_musaf_silent"/>
+                <j:endConditional target="#occurrence_393_rosh_chodesh_musaf_silent"/>
                 <tei:div>
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">ראשי חדשים</tei:head>
                   <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Sanctification of Rosh Hodesh</tei:head>
                   <tei:pb n="577" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n601_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/rashei_chodashim"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/offerings"/>
-                  <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/uminchatam"/>
+                  <tei:pb n="579" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n603_medium.jpg"/>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/chaddesh_aleinu"/>
                 </tei:div>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/retzeh"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/vetechezeinah"/>
-                <j:conditional xml:id="occurrence_353_rosh_chodesh_musaf_modim">
+                <j:conditional xml:id="occurrence_393_rosh_chodesh_musaf_modim">
                   <j:all>
                     <tei:fs type="opensiddur:quorum">
                       <tei:f name="minyan">
@@ -3082,9 +3174,9 @@
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">When the Reader repeats the Amidah, the Congregation responds here by saying:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/modim_derabbanan"/>
-                <j:endConditional target="#occurrence_353_rosh_chodesh_musaf_modim"/>
+                <j:endConditional target="#occurrence_393_rosh_chodesh_musaf_modim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/modim"/>
-                <j:conditional xml:id="occurrence_353_rosh_chodesh_musaf_chanukah">
+                <j:conditional xml:id="occurrence_393_rosh_chodesh_musaf_chanukah">
                   <tei:note type="instruction" xml:lang="en">On Ḥanukkah add:</tei:note>
                   <tei:fs type="opensiddur:holiday">
                     <tei:f name="hanukkah">
@@ -3092,12 +3184,14 @@
                     </tei:f>
                   </tei:fs>
                 </j:conditional>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/al_hanissim"/>
+                <tei:pb n="581" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n605_medium.jpg"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hanissim/chanukah/al_hanissim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/bimei"/>
-                <j:endConditional target="#occurrence_353_rosh_chodesh_musaf_chanukah"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/veal_kullam"/>
+                <j:endConditional target="#occurrence_393_rosh_chodesh_musaf_chanukah"/>
+                <tei:pb n="581" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n605_medium.jpg"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/veal_kullam"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha"/>
-                <j:conditional xml:id="occurrence_353_rosh_chodesh_musaf_kohanim">
+                <j:conditional xml:id="occurrence_393_rosh_chodesh_musaf_kohanim">
                   <j:all>
                     <tei:fs type="opensiddur:quorum">
                       <tei:f name="minyan">
@@ -3113,9 +3207,9 @@
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">Priestly blessing recited by the Reader:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/kohanim"/>
-                <j:endConditional target="#occurrence_353_rosh_chodesh_musaf_kohanim"/>
+                <j:endConditional target="#occurrence_393_rosh_chodesh_musaf_kohanim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/sim_shalom"/>
-                <j:conditional xml:id="occurrence_353_rosh_chodesh_musaf_meditation">
+                <j:conditional xml:id="occurrence_393_rosh_chodesh_musaf_meditation">
                   <j:none>
                     <j:all>
                       <tei:fs type="opensiddur:quorum">
@@ -3133,7 +3227,7 @@
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">After the Amidah add the following meditation:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/elohai"/>
-                <j:endConditional target="#occurrence_353_rosh_chodesh_musaf_meditation"/>
+                <j:endConditional target="#occurrence_393_rosh_chodesh_musaf_meditation"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/>
               </tei:div>
             </tei:div>
@@ -3153,7 +3247,7 @@
               <tei:note type="instruction" xml:lang="en">On Sukkoth after Musaf—numbered for special days of the week:<tei:lb/>If Monday is the first day of Sukkoth, the order is: <tei:foreign xml:lang="he">א</tei:foreign>, <tei:foreign xml:lang="he">ב</tei:foreign>, <tei:foreign xml:lang="he">ה</tei:foreign>, <tei:foreign xml:lang="he">ג</tei:foreign>, <tei:foreign xml:lang="he">ו</tei:foreign>, <tei:foreign xml:lang="he">ח</tei:foreign>.<tei:lb/>If Tuesday is the first day of Sukkoth, the order is: <tei:foreign xml:lang="he">א</tei:foreign>, <tei:foreign xml:lang="he">ב</tei:foreign>, <tei:foreign xml:lang="he">ה</tei:foreign>, <tei:foreign xml:lang="he">ו</tei:foreign>, <tei:foreign xml:lang="he">ח</tei:foreign>, <tei:foreign xml:lang="he">ד</tei:foreign>.<tei:lb/>If Thursday is the first day of Sukkoth, the order is: <tei:foreign xml:lang="he">א</tei:foreign>, <tei:foreign xml:lang="he">ב</tei:foreign>, <tei:foreign xml:lang="he">ח</tei:foreign>, <tei:foreign xml:lang="he">ה</tei:foreign>, <tei:foreign xml:lang="he">ו</tei:foreign>, <tei:foreign xml:lang="he">ד</tei:foreign>.<tei:lb/>If Sabbath is the first day of Sukkoth, the order is: <tei:foreign xml:lang="he">ח</tei:foreign>, <tei:foreign xml:lang="he">א</tei:foreign>, <tei:foreign xml:lang="he">ה</tei:foreign>, <tei:foreign xml:lang="he">ב</tei:foreign>, <tei:foreign xml:lang="he">ו</tei:foreign>, <tei:foreign xml:lang="he">ד</tei:foreign>.<tei:lb/>Number <tei:foreign xml:lang="he">ז</tei:foreign> is added on days other than Sabbath.<tei:lb/>On the seventh day of Sukkoth, all the Hoshanoth are recited.</tei:note>
               <tei:note type="instruction" xml:lang="en">Responsively</tei:note>
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/hoshanot_opening"/>
-              <j:conditional xml:id="occurrence_363_festival_sukkot_hoshana_1">
+              <j:conditional xml:id="occurrence_403_festival_sukkot_hoshana_1">
                 <tei:note type="instruction" xml:lang="en">Hoshana 1 according to the printed daily order:</tei:note>
                 <j:any>
                   <j:all>
@@ -3231,7 +3325,7 @@
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">
                   <tei:foreign xml:lang="he">א</tei:foreign> — Lema‘an amitekha</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/hoshanot_hoshana_a"/>
-                <j:conditional xml:id="occurrence_363_occurrence_354_festival_sukkot_a_add">
+                <j:conditional xml:id="occurrence_403_occurrence_394_festival_sukkot_a_add">
                   <tei:note type="instruction" xml:lang="en">On Hoshana Rabbah add:</tei:note>
                   <tei:fs type="opensiddur:hebrew-date">
                     <tei:f name="month">
@@ -3243,10 +3337,10 @@
                   </tei:fs>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/hoshanot_a_add"/>
-                <j:endConditional target="#occurrence_363_occurrence_354_festival_sukkot_a_add"/>
+                <j:endConditional target="#occurrence_403_occurrence_394_festival_sukkot_a_add"/>
               </tei:div>
-              <j:endConditional target="#occurrence_363_festival_sukkot_hoshana_1"/>
-              <j:conditional xml:id="occurrence_363_festival_sukkot_hoshana_2">
+              <j:endConditional target="#occurrence_403_festival_sukkot_hoshana_1"/>
+              <j:conditional xml:id="occurrence_403_festival_sukkot_hoshana_2">
                 <tei:note type="instruction" xml:lang="en">Hoshana 2 according to the printed daily order:</tei:note>
                 <j:any>
                   <j:all>
@@ -3324,7 +3418,7 @@
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">
                   <tei:foreign xml:lang="he">ב</tei:foreign> — Even shetiyah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/hoshanot_hoshana_b"/>
-                <j:conditional xml:id="occurrence_363_occurrence_355_festival_sukkot_b_add">
+                <j:conditional xml:id="occurrence_403_occurrence_395_festival_sukkot_b_add">
                   <tei:note type="instruction" xml:lang="en">On Hoshana Rabbah add:</tei:note>
                   <tei:fs type="opensiddur:hebrew-date">
                     <tei:f name="month">
@@ -3336,10 +3430,10 @@
                   </tei:fs>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/hoshanot_b_add"/>
-                <j:endConditional target="#occurrence_363_occurrence_355_festival_sukkot_b_add"/>
+                <j:endConditional target="#occurrence_403_occurrence_395_festival_sukkot_b_add"/>
               </tei:div>
-              <j:endConditional target="#occurrence_363_festival_sukkot_hoshana_2"/>
-              <j:conditional xml:id="occurrence_363_festival_sukkot_hoshana_3">
+              <j:endConditional target="#occurrence_403_festival_sukkot_hoshana_2"/>
+              <j:conditional xml:id="occurrence_403_festival_sukkot_hoshana_3">
                 <tei:note type="instruction" xml:lang="en">Hoshana 3 according to the printed daily order:</tei:note>
                 <j:any>
                   <j:all>
@@ -3372,7 +3466,7 @@
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">
                   <tei:foreign xml:lang="he">ג</tei:foreign> — Om ani chomah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/hoshanot_hoshana_c"/>
-                <j:conditional xml:id="occurrence_363_occurrence_356_festival_sukkot_c_add">
+                <j:conditional xml:id="occurrence_403_occurrence_396_festival_sukkot_c_add">
                   <tei:note type="instruction" xml:lang="en">On Hoshana Rabbah add:</tei:note>
                   <tei:fs type="opensiddur:hebrew-date">
                     <tei:f name="month">
@@ -3384,10 +3478,10 @@
                   </tei:fs>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/hoshanot_c_add"/>
-                <j:endConditional target="#occurrence_363_occurrence_356_festival_sukkot_c_add"/>
+                <j:endConditional target="#occurrence_403_occurrence_396_festival_sukkot_c_add"/>
               </tei:div>
-              <j:endConditional target="#occurrence_363_festival_sukkot_hoshana_3"/>
-              <j:conditional xml:id="occurrence_363_festival_sukkot_hoshana_4">
+              <j:endConditional target="#occurrence_403_festival_sukkot_hoshana_3"/>
+              <j:conditional xml:id="occurrence_403_festival_sukkot_hoshana_4">
                 <tei:note type="instruction" xml:lang="en">Hoshana 4 according to the printed daily order:</tei:note>
                 <j:any>
                   <j:all>
@@ -3450,7 +3544,7 @@
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">
                   <tei:foreign xml:lang="he">ד</tei:foreign> — Adon hamoshia</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/hoshanot_hoshia_start"/>
-                <j:conditional xml:id="occurrence_363_occurrence_357_festival_sukkot_hoshia_add">
+                <j:conditional xml:id="occurrence_403_occurrence_397_festival_sukkot_hoshia_add">
                   <tei:note type="instruction" xml:lang="en">On Hoshana Rabbah add:</tei:note>
                   <tei:fs type="opensiddur:hebrew-date">
                     <tei:f name="month">
@@ -3462,9 +3556,9 @@
                   </tei:fs>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/hoshanot_hoshia_add"/>
-                <j:endConditional target="#occurrence_363_occurrence_357_festival_sukkot_hoshia_add"/>
+                <j:endConditional target="#occurrence_403_occurrence_397_festival_sukkot_hoshia_add"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/hoshanot_adam"/>
-                <j:conditional xml:id="occurrence_363_occurrence_357_festival_sukkot_adam_add">
+                <j:conditional xml:id="occurrence_403_occurrence_397_festival_sukkot_adam_add">
                   <tei:note type="instruction" xml:lang="en">On Hoshana Rabbah add:</tei:note>
                   <tei:fs type="opensiddur:hebrew-date">
                     <tei:f name="month">
@@ -3476,9 +3570,9 @@
                   </tei:fs>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/hoshanot_adam_add"/>
-                <j:endConditional target="#occurrence_363_occurrence_357_festival_sukkot_adam_add"/>
+                <j:endConditional target="#occurrence_403_occurrence_397_festival_sukkot_adam_add"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/hoshanot_adamah"/>
-                <j:conditional xml:id="occurrence_363_occurrence_357_festival_sukkot_adamah_add">
+                <j:conditional xml:id="occurrence_403_occurrence_397_festival_sukkot_adamah_add">
                   <tei:note type="instruction" xml:lang="en">On Hoshana Rabbah add:</tei:note>
                   <tei:fs type="opensiddur:hebrew-date">
                     <tei:f name="month">
@@ -3490,12 +3584,12 @@
                   </tei:fs>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/hoshanot_adamah_add"/>
-                <j:endConditional target="#occurrence_363_occurrence_357_festival_sukkot_adamah_add"/>
+                <j:endConditional target="#occurrence_403_occurrence_397_festival_sukkot_adamah_add"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/hoshanot_lemaan_eitan"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/hoshanot_lekha"/>
               </tei:div>
-              <j:endConditional target="#occurrence_363_festival_sukkot_hoshana_4"/>
-              <j:conditional xml:id="occurrence_363_festival_sukkot_hoshana_5">
+              <j:endConditional target="#occurrence_403_festival_sukkot_hoshana_4"/>
+              <j:conditional xml:id="occurrence_403_festival_sukkot_hoshana_5">
                 <tei:note type="instruction" xml:lang="en">Hoshana 5 according to the printed daily order:</tei:note>
                 <j:any>
                   <j:all>
@@ -3574,8 +3668,8 @@
                   <tei:foreign xml:lang="he">ה</tei:foreign> — E‘erokh shu‘i</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/hoshanot_eerokh_start"/>
               </tei:div>
-              <j:endConditional target="#occurrence_363_festival_sukkot_hoshana_5"/>
-              <j:conditional xml:id="occurrence_363_festival_sukkot_hoshana_6">
+              <j:endConditional target="#occurrence_403_festival_sukkot_hoshana_5"/>
+              <j:conditional xml:id="occurrence_403_festival_sukkot_hoshana_6">
                 <tei:note type="instruction" xml:lang="en">Hoshana 6 according to the printed daily order:</tei:note>
                 <j:any>
                   <j:all>
@@ -3654,8 +3748,8 @@
                   <tei:foreign xml:lang="he">ו</tei:foreign> — El lemosha‘ot</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/hoshanot_el_lemoshaot"/>
               </tei:div>
-              <j:endConditional target="#occurrence_363_festival_sukkot_hoshana_6"/>
-              <j:conditional xml:id="occurrence_363_festival_sukkot_hoshana7">
+              <j:endConditional target="#occurrence_403_festival_sukkot_hoshana_6"/>
+              <j:conditional xml:id="occurrence_403_festival_sukkot_hoshana7">
                 <tei:note type="instruction" xml:lang="en">On days other than Sabbath add:</tei:note>
                 <j:none>
                   <tei:fs type="opensiddur:holiday-aggregate">
@@ -3674,8 +3768,8 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/hoshanot_ani_vaho_2"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/hoshanot_hoshiah_et_ammekha"/>
               </tei:div>
-              <j:endConditional target="#occurrence_363_festival_sukkot_hoshana7"/>
-              <j:conditional xml:id="occurrence_363_festival_sukkot_hoshana8">
+              <j:endConditional target="#occurrence_403_festival_sukkot_hoshana7"/>
+              <j:conditional xml:id="occurrence_403_festival_sukkot_hoshana8">
                 <tei:note type="instruction" xml:lang="en">On Sabbath:</tei:note>
                 <j:any>
                   <tei:fs type="opensiddur:holiday-aggregate">
@@ -3703,8 +3797,8 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/hoshanot_ani_vaho_4"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/hoshanot_hoshiah_et_ammekha_repeat"/>
               </tei:div>
-              <j:endConditional target="#occurrence_363_festival_sukkot_hoshana8"/>
-              <j:conditional xml:id="occurrence_363_festival_sukkot_rabbah">
+              <j:endConditional target="#occurrence_403_festival_sukkot_hoshana8"/>
+              <j:conditional xml:id="occurrence_403_festival_sukkot_rabbah">
                 <tei:note type="instruction" xml:lang="en">On Hoshana Rabbah:</tei:note>
                 <tei:fs type="opensiddur:hebrew-date">
                   <tei:f name="month">
@@ -3786,7 +3880,7 @@
                 <tei:note type="instruction" xml:lang="en">The hoshanas are struck five times.</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/hoshanot_yehi_ratzon_aravah"/>
               </tei:div>
-              <j:endConditional target="#occurrence_363_festival_sukkot_rabbah"/>
+              <j:endConditional target="#occurrence_403_festival_sukkot_rabbah"/>
             </tei:div>
             <j:endConditional target="#expanded_condition_2595"/>
           </tei:div>
@@ -3809,7 +3903,7 @@
               </j:any>
             </j:conditional>
             <tei:div>
-              <j:conditional xml:id="occurrence_378_shabbat_musaf_heading">
+              <j:conditional xml:id="occurrence_418_shabbat_musaf_heading">
                 <j:all>
                   <tei:fs type="opensiddur:holiday-aggregate">
                     <tei:f name="shabbat">
@@ -3830,9 +3924,9 @@
                   </j:none>
                 </j:all>
               </j:conditional>
-              <j:endConditional target="#occurrence_378_shabbat_musaf_heading"/>
+              <j:endConditional target="#occurrence_418_shabbat_musaf_heading"/>
               <tei:pb n="391" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n415_medium.jpg"/>
-              <j:declare xml:id="occurrence_378_shabbat_musaf_service">
+              <j:declare xml:id="occurrence_418_shabbat_musaf_service">
                 <tei:fs type="opensiddur:service-time">
                   <tei:f name="shaharit">
                     <tei:binary value="false"/>
@@ -3854,7 +3948,7 @@
                   </tei:f>
                 </tei:fs>
               </j:declare>
-              <j:conditional xml:id="occurrence_378_shabbat_musaf_sabbath_amidah">
+              <j:conditional xml:id="occurrence_418_shabbat_musaf_sabbath_amidah">
                 <tei:note type="instruction" xml:lang="en">On Sabbaths, including Rosh Ḥodesh, except on festivals and Ḥol ha-Mo‘ed:</tei:note>
                 <j:all>
                   <tei:fs type="opensiddur:holiday-aggregate">
@@ -3876,9 +3970,9 @@
                   </j:none>
                 </j:all>
               </j:conditional>
-              <j:endConditional target="#occurrence_378_shabbat_musaf_sabbath_amidah"/>
+              <j:endConditional target="#occurrence_418_shabbat_musaf_sabbath_amidah"/>
               <tei:div>
-                <j:conditional xml:id="occurrence_378_occurrence_364_shabbat_musaf_full_kaddish">
+                <j:conditional xml:id="occurrence_418_occurrence_404_shabbat_musaf_full_kaddish">
                   <tei:note type="instruction" xml:lang="en">When a minyan holds service:</tei:note>
                   <tei:fs type="opensiddur:quorum">
                     <tei:f name="minyan">
@@ -3886,7 +3980,7 @@
                     </tei:f>
                   </tei:fs>
                 </j:conditional>
-                <j:declare xml:id="occurrence_378_occurrence_364_shabbat_musaf_full_kaddish_public_context">
+                <j:declare xml:id="occurrence_418_occurrence_404_shabbat_musaf_full_kaddish_public_context">
                   <tei:fs type="opensiddur:quorum">
                     <tei:f name="minyan">
                       <tei:binary value="true"/>
@@ -3903,8 +3997,8 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/titqabbal"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/yehe_shelama"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom"/>
-                <j:endDeclare target="#occurrence_378_occurrence_364_shabbat_musaf_full_kaddish_public_context"/>
-                <j:endConditional target="#occurrence_378_occurrence_364_shabbat_musaf_full_kaddish"/>
+                <j:endDeclare target="#occurrence_418_occurrence_404_shabbat_musaf_full_kaddish_public_context"/>
+                <j:endConditional target="#occurrence_418_occurrence_404_shabbat_musaf_full_kaddish"/>
               </tei:div>
               <tei:div>
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">אין כ<j:divineName>אלהינו</j:divineName>
@@ -3942,7 +4036,7 @@
                 </tei:div>
               </tei:div>
               <tei:div>
-                <j:conditional xml:id="occurrence_378_occurrence_369_shabbat_musaf_study_kaddish">
+                <j:conditional xml:id="occurrence_418_occurrence_409_shabbat_musaf_study_kaddish">
                   <tei:note type="instruction" xml:lang="en">When a minyan holds service:</tei:note>
                   <tei:fs type="opensiddur:quorum">
                     <tei:f name="minyan">
@@ -3950,7 +4044,7 @@
                     </tei:f>
                   </tei:fs>
                 </j:conditional>
-                <j:declare xml:id="occurrence_378_occurrence_369_shabbat_musaf_study_kaddish_public_context">
+                <j:declare xml:id="occurrence_418_occurrence_409_shabbat_musaf_study_kaddish_public_context">
                   <tei:fs type="opensiddur:quorum">
                     <tei:f name="minyan">
                       <tei:binary value="true"/>
@@ -3967,8 +4061,8 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/derabbanan/al_yisrael"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/qabbalat_shabbat/study_kaddish/yehe_shelama"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/derabbanan/oseh_shalom"/>
-                <j:endDeclare target="#occurrence_378_occurrence_369_shabbat_musaf_study_kaddish_public_context"/>
-                <j:endConditional target="#occurrence_378_occurrence_369_shabbat_musaf_study_kaddish"/>
+                <j:endDeclare target="#occurrence_418_occurrence_409_shabbat_musaf_study_kaddish_public_context"/>
+                <j:endConditional target="#occurrence_418_occurrence_409_shabbat_musaf_study_kaddish"/>
               </tei:div>
               <tei:div>
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">עלינו</tei:head>
@@ -3976,7 +4070,7 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/conclusion/aleinu"/>
               </tei:div>
               <tei:div>
-                <j:conditional xml:id="occurrence_378_occurrence_371_shabbat_musaf_aleinu_kaddish">
+                <j:conditional xml:id="occurrence_418_occurrence_411_shabbat_musaf_aleinu_kaddish">
                   <tei:note type="instruction" xml:lang="en">When a minyan holds service:</tei:note>
                   <tei:fs type="opensiddur:quorum">
                     <tei:f name="minyan">
@@ -3984,7 +4078,7 @@
                     </tei:f>
                   </tei:fs>
                 </j:conditional>
-                <j:declare xml:id="occurrence_378_occurrence_371_shabbat_musaf_aleinu_kaddish_public_context">
+                <j:declare xml:id="occurrence_418_occurrence_411_shabbat_musaf_aleinu_kaddish_public_context">
                   <tei:fs type="opensiddur:quorum">
                     <tei:f name="minyan">
                       <tei:binary value="true"/>
@@ -3995,8 +4089,8 @@
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Mourners’ Kaddish</tei:head>
                 <tei:pb n="413" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n437_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom"/>
-                <j:endDeclare target="#occurrence_378_occurrence_371_shabbat_musaf_aleinu_kaddish_public_context"/>
-                <j:endConditional target="#occurrence_378_occurrence_371_shabbat_musaf_aleinu_kaddish"/>
+                <j:endDeclare target="#occurrence_418_occurrence_411_shabbat_musaf_aleinu_kaddish_public_context"/>
+                <j:endConditional target="#occurrence_418_occurrence_411_shabbat_musaf_aleinu_kaddish"/>
               </tei:div>
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/conclusion/al_tira"/>
               <tei:div>
@@ -4009,7 +4103,7 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/anim_end"/>
               </tei:div>
               <tei:div>
-                <j:conditional xml:id="occurrence_378_occurrence_373_shabbat_musaf_anim_kaddish">
+                <j:conditional xml:id="occurrence_418_occurrence_413_shabbat_musaf_anim_kaddish">
                   <tei:note type="instruction" xml:lang="en">When a minyan holds service:</tei:note>
                   <tei:fs type="opensiddur:quorum">
                     <tei:f name="minyan">
@@ -4017,7 +4111,7 @@
                     </tei:f>
                   </tei:fs>
                 </j:conditional>
-                <j:declare xml:id="occurrence_378_occurrence_373_shabbat_musaf_anim_kaddish_public_context">
+                <j:declare xml:id="occurrence_418_occurrence_413_shabbat_musaf_anim_kaddish_public_context">
                   <tei:fs type="opensiddur:quorum">
                     <tei:f name="minyan">
                       <tei:binary value="true"/>
@@ -4028,10 +4122,10 @@
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Mourners’ Kaddish</tei:head>
                 <tei:pb n="419" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n443_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom"/>
-                <j:endDeclare target="#occurrence_378_occurrence_373_shabbat_musaf_anim_kaddish_public_context"/>
-                <j:endConditional target="#occurrence_378_occurrence_373_shabbat_musaf_anim_kaddish"/>
+                <j:endDeclare target="#occurrence_418_occurrence_413_shabbat_musaf_anim_kaddish_public_context"/>
+                <j:endConditional target="#occurrence_418_occurrence_413_shabbat_musaf_anim_kaddish"/>
               </tei:div>
-              <j:conditional xml:id="occurrence_378_shabbat_musaf_sabbath_psalm">
+              <j:conditional xml:id="occurrence_418_shabbat_musaf_sabbath_psalm">
                 <tei:note type="instruction" xml:lang="en">On the Sabbath:</tei:note>
                 <tei:fs type="opensiddur:holiday-aggregate">
                   <tei:f name="shabbat">
@@ -4041,7 +4135,7 @@
               </j:conditional>
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shir_shel_yom"/>
               <tei:div>
-                <j:conditional xml:id="occurrence_378_occurrence_374_shabbat_musaf_psalm92_kaddish">
+                <j:conditional xml:id="occurrence_418_occurrence_414_shabbat_musaf_psalm92_kaddish">
                   <tei:note type="instruction" xml:lang="en">When a minyan holds service:</tei:note>
                   <tei:fs type="opensiddur:quorum">
                     <tei:f name="minyan">
@@ -4049,7 +4143,7 @@
                     </tei:f>
                   </tei:fs>
                 </j:conditional>
-                <j:declare xml:id="occurrence_378_occurrence_374_shabbat_musaf_psalm92_kaddish_public_context">
+                <j:declare xml:id="occurrence_418_occurrence_414_shabbat_musaf_psalm92_kaddish_public_context">
                   <tei:fs type="opensiddur:quorum">
                     <tei:f name="minyan">
                       <tei:binary value="true"/>
@@ -4060,11 +4154,11 @@
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Mourners’ Kaddish</tei:head>
                 <tei:pb n="421" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n445_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom"/>
-                <j:endDeclare target="#occurrence_378_occurrence_374_shabbat_musaf_psalm92_kaddish_public_context"/>
-                <j:endConditional target="#occurrence_378_occurrence_374_shabbat_musaf_psalm92_kaddish"/>
+                <j:endDeclare target="#occurrence_418_occurrence_414_shabbat_musaf_psalm92_kaddish_public_context"/>
+                <j:endConditional target="#occurrence_418_occurrence_414_shabbat_musaf_psalm92_kaddish"/>
               </tei:div>
-              <j:endConditional target="#occurrence_378_shabbat_musaf_sabbath_psalm"/>
-              <j:conditional xml:id="occurrence_378_shabbat_musaf_elul">
+              <j:endConditional target="#occurrence_418_shabbat_musaf_sabbath_psalm"/>
+              <j:conditional xml:id="occurrence_418_shabbat_musaf_elul">
                 <tei:note type="instruction" xml:lang="en">The following is recited from Rosh Ḥodesh Elul until Simḥath Torah.</tei:note>
                 <j:any>
                   <tei:fs type="opensiddur:hebrew-date">
@@ -4115,7 +4209,7 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/27"/>
               </tei:div>
               <tei:div>
-                <j:conditional xml:id="occurrence_378_occurrence_376_shabbat_musaf_psalm27_kaddish">
+                <j:conditional xml:id="occurrence_418_occurrence_416_shabbat_musaf_psalm27_kaddish">
                   <tei:note type="instruction" xml:lang="en">When a minyan holds service:</tei:note>
                   <tei:fs type="opensiddur:quorum">
                     <tei:f name="minyan">
@@ -4123,7 +4217,7 @@
                     </tei:f>
                   </tei:fs>
                 </j:conditional>
-                <j:declare xml:id="occurrence_378_occurrence_376_shabbat_musaf_psalm27_kaddish_public_context">
+                <j:declare xml:id="occurrence_418_occurrence_416_shabbat_musaf_psalm27_kaddish_public_context">
                   <tei:fs type="opensiddur:quorum">
                     <tei:f name="minyan">
                       <tei:binary value="true"/>
@@ -4134,17 +4228,17 @@
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Mourners’ Kaddish</tei:head>
                 <tei:pb n="421" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n445_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom"/>
-                <j:endDeclare target="#occurrence_378_occurrence_376_shabbat_musaf_psalm27_kaddish_public_context"/>
-                <j:endConditional target="#occurrence_378_occurrence_376_shabbat_musaf_psalm27_kaddish"/>
+                <j:endDeclare target="#occurrence_418_occurrence_416_shabbat_musaf_psalm27_kaddish_public_context"/>
+                <j:endConditional target="#occurrence_418_occurrence_416_shabbat_musaf_psalm27_kaddish"/>
               </tei:div>
-              <j:endConditional target="#occurrence_378_shabbat_musaf_elul"/>
+              <j:endConditional target="#occurrence_418_shabbat_musaf_elul"/>
               <tei:div>
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">אדון עולם</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">ADON OLAM</tei:head>
                 <tei:pb n="423" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n447_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:poem:adon_olam"/>
               </tei:div>
-              <j:endDeclare target="#occurrence_378_shabbat_musaf_service"/>
+              <j:endDeclare target="#occurrence_418_shabbat_musaf_service"/>
             </tei:div>
             <j:endConditional target="#expanded_condition_2599"/>
             <j:conditional xml:id="expanded_condition_2600">
@@ -4171,7 +4265,7 @@
               </tei:fs>
             </j:conditional>
             <tei:div>
-              <j:conditional xml:id="occurrence_381_shabbat_musaf_full_kaddish">
+              <j:conditional xml:id="occurrence_421_shabbat_musaf_full_kaddish">
                 <tei:note type="instruction" xml:lang="en">When a minyan holds service:</tei:note>
                 <tei:fs type="opensiddur:quorum">
                   <tei:f name="minyan">
@@ -4179,7 +4273,7 @@
                   </tei:f>
                 </tei:fs>
               </j:conditional>
-              <j:declare xml:id="occurrence_381_shabbat_musaf_full_kaddish_public_context">
+              <j:declare xml:id="occurrence_421_shabbat_musaf_full_kaddish_public_context">
                 <tei:fs type="opensiddur:quorum">
                   <tei:f name="minyan">
                     <tei:binary value="true"/>
@@ -4196,8 +4290,8 @@
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/titqabbal"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/yehe_shelama"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom"/>
-              <j:endDeclare target="#occurrence_381_shabbat_musaf_full_kaddish_public_context"/>
-              <j:endConditional target="#occurrence_381_shabbat_musaf_full_kaddish"/>
+              <j:endDeclare target="#occurrence_421_shabbat_musaf_full_kaddish_public_context"/>
+              <j:endConditional target="#occurrence_421_shabbat_musaf_full_kaddish"/>
             </tei:div>
             <j:endConditional target="#expanded_condition_2598"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/conclusion/aleinu"/>
@@ -4214,7 +4308,7 @@
             <tei:div>
               <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">מזמורים לימים ולמועדים</tei:head>
               <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Psalms for days and occasions</tei:head>
-              <j:declare xml:id="occurrence_380_unit_service">
+              <j:declare xml:id="occurrence_420_unit_service">
                 <tei:fs type="opensiddur:service-time">
                   <tei:f name="shaharit">
                     <tei:binary value="true"/>
@@ -4249,7 +4343,7 @@
                 <tei:head xml:lang="he">שִׁיר שֶׁל יוֹם</tei:head>
                 <tei:head xml:lang="en">PSALM OF THE DAY</tei:head>
                 <tei:note type="instruction" xml:lang="en">The following six psalms are recited on the respective days of the week.</tei:note>
-                <j:conditional xml:id="occurrence_380_occurrence_379_day_sunday">
+                <j:conditional xml:id="occurrence_420_occurrence_419_day_sunday">
                   <tei:note type="instruction" xml:lang="en">On Sundays:</tei:note>
                   <tei:fs type="opensiddur:day-of-week">
                     <tei:f name="hebrew-day">
@@ -4258,8 +4352,8 @@
                   </tei:fs>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/psalms/sunday"/>
-                <j:endConditional target="#occurrence_380_occurrence_379_day_sunday"/>
-                <j:conditional xml:id="occurrence_380_occurrence_379_day_monday">
+                <j:endConditional target="#occurrence_420_occurrence_419_day_sunday"/>
+                <j:conditional xml:id="occurrence_420_occurrence_419_day_monday">
                   <tei:note type="instruction" xml:lang="en">On Mondays:</tei:note>
                   <tei:fs type="opensiddur:day-of-week">
                     <tei:f name="hebrew-day">
@@ -4268,8 +4362,8 @@
                   </tei:fs>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/psalms/monday"/>
-                <j:endConditional target="#occurrence_380_occurrence_379_day_monday"/>
-                <j:conditional xml:id="occurrence_380_occurrence_379_day_tuesday">
+                <j:endConditional target="#occurrence_420_occurrence_419_day_monday"/>
+                <j:conditional xml:id="occurrence_420_occurrence_419_day_tuesday">
                   <tei:note type="instruction" xml:lang="en">On Tuesdays:</tei:note>
                   <tei:fs type="opensiddur:day-of-week">
                     <tei:f name="hebrew-day">
@@ -4278,8 +4372,8 @@
                   </tei:fs>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/psalms/tuesday"/>
-                <j:endConditional target="#occurrence_380_occurrence_379_day_tuesday"/>
-                <j:conditional xml:id="occurrence_380_occurrence_379_day_wednesday">
+                <j:endConditional target="#occurrence_420_occurrence_419_day_tuesday"/>
+                <j:conditional xml:id="occurrence_420_occurrence_419_day_wednesday">
                   <tei:note type="instruction" xml:lang="en">On Wednesdays:</tei:note>
                   <tei:fs type="opensiddur:day-of-week">
                     <tei:f name="hebrew-day">
@@ -4288,8 +4382,8 @@
                   </tei:fs>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/psalms/wednesday"/>
-                <j:endConditional target="#occurrence_380_occurrence_379_day_wednesday"/>
-                <j:conditional xml:id="occurrence_380_occurrence_379_day_thursday">
+                <j:endConditional target="#occurrence_420_occurrence_419_day_wednesday"/>
+                <j:conditional xml:id="occurrence_420_occurrence_419_day_thursday">
                   <tei:note type="instruction" xml:lang="en">On Thursdays:</tei:note>
                   <tei:fs type="opensiddur:day-of-week">
                     <tei:f name="hebrew-day">
@@ -4298,8 +4392,8 @@
                   </tei:fs>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/psalms/thursday"/>
-                <j:endConditional target="#occurrence_380_occurrence_379_day_thursday"/>
-                <j:conditional xml:id="occurrence_380_occurrence_379_day_friday">
+                <j:endConditional target="#occurrence_420_occurrence_419_day_thursday"/>
+                <j:conditional xml:id="occurrence_420_occurrence_419_day_friday">
                   <tei:note type="instruction" xml:lang="en">On Fridays:</tei:note>
                   <tei:fs type="opensiddur:day-of-week">
                     <tei:f name="hebrew-day">
@@ -4308,9 +4402,9 @@
                   </tei:fs>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/psalms/friday"/>
-                <j:endConditional target="#occurrence_380_occurrence_379_day_friday"/>
+                <j:endConditional target="#occurrence_420_occurrence_419_day_friday"/>
               </tei:div>
-              <j:conditional xml:id="occurrence_380_psalm_27_occasion">
+              <j:conditional xml:id="occurrence_420_psalm_27_occasion">
                 <tei:note type="instruction" xml:lang="en">The following is recited daily from Rosh Ḥodesh Elul until Simḥath Torah.</tei:note>
                 <j:any>
                   <tei:fs type="opensiddur:hebrew-date">
@@ -4355,14 +4449,14 @@
                 </j:any>
               </j:conditional>
               <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/27"/>
-              <j:conditional xml:id="occurrence_380_kaddish_psalm_27">
+              <j:conditional xml:id="occurrence_420_kaddish_psalm_27">
                 <tei:fs type="opensiddur:quorum">
                   <tei:f name="minyan">
                     <tei:binary value="true"/>
                   </tei:f>
                 </tei:fs>
               </j:conditional>
-              <j:declare xml:id="occurrence_380_kaddish_psalm_27_public_context">
+              <j:declare xml:id="occurrence_420_kaddish_psalm_27_public_context">
                 <tei:fs type="opensiddur:quorum">
                   <tei:f name="minyan">
                     <tei:binary value="true"/>
@@ -4371,10 +4465,10 @@
               </j:declare>
               <tei:note type="description" xml:lang="en">Mourners’ Kaddish.</tei:note>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom"/>
-              <j:endDeclare target="#occurrence_380_kaddish_psalm_27_public_context"/>
-              <j:endConditional target="#occurrence_380_kaddish_psalm_27"/>
-              <j:endConditional target="#occurrence_380_psalm_27_occasion"/>
-              <j:conditional xml:id="occurrence_380_psalm_49_occasion">
+              <j:endDeclare target="#occurrence_420_kaddish_psalm_27_public_context"/>
+              <j:endConditional target="#occurrence_420_kaddish_psalm_27"/>
+              <j:endConditional target="#occurrence_420_psalm_27_occasion"/>
+              <j:conditional xml:id="occurrence_420_psalm_49_occasion">
                 <tei:note type="instruction" xml:lang="en">The following is recited in the house of a mourner during the week of mourning.</tei:note>
                 <tei:fs type="opensiddur:override">
                   <tei:f name="house-of-mourning">
@@ -4383,14 +4477,14 @@
                 </tei:fs>
               </j:conditional>
               <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/49"/>
-              <j:conditional xml:id="occurrence_380_kaddish_psalm_49">
+              <j:conditional xml:id="occurrence_420_kaddish_psalm_49">
                 <tei:fs type="opensiddur:quorum">
                   <tei:f name="minyan">
                     <tei:binary value="true"/>
                   </tei:f>
                 </tei:fs>
               </j:conditional>
-              <j:declare xml:id="occurrence_380_kaddish_psalm_49_public_context">
+              <j:declare xml:id="occurrence_420_kaddish_psalm_49_public_context">
                 <tei:fs type="opensiddur:quorum">
                   <tei:f name="minyan">
                     <tei:binary value="true"/>
@@ -4399,10 +4493,10 @@
               </j:declare>
               <tei:note type="description" xml:lang="en">Mourners’ Kaddish.</tei:note>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom"/>
-              <j:endDeclare target="#occurrence_380_kaddish_psalm_49_public_context"/>
-              <j:endConditional target="#occurrence_380_kaddish_psalm_49"/>
-              <j:endConditional target="#occurrence_380_psalm_49_occasion"/>
-              <j:endDeclare target="#occurrence_380_unit_service"/>
+              <j:endDeclare target="#occurrence_420_kaddish_psalm_49_public_context"/>
+              <j:endConditional target="#occurrence_420_kaddish_psalm_49"/>
+              <j:endConditional target="#occurrence_420_psalm_49_occasion"/>
+              <j:endDeclare target="#occurrence_420_unit_service"/>
             </tei:div>
             <j:endConditional target="#expanded_condition_2600"/>
           </tei:div>
@@ -4479,7 +4573,7 @@
               </j:all>
             </j:conditional>
             <tei:div>
-              <j:conditional xml:id="occurrence_383_festival_musaf_morning_occasion">
+              <j:conditional xml:id="occurrence_423_festival_musaf_morning_occasion">
                 <tei:note type="instruction" xml:lang="en">On festivals:</tei:note>
                 <j:all>
                   <tei:fs type="opensiddur:holiday-aggregate">
@@ -4514,7 +4608,7 @@
               <tei:div>
                 <tei:head>קִדּוּשָׁא רַבָּה לְשָׁלֹשׁ רְגָלִים</tei:head>
                 <tei:head>MORNING KIDDUSH FOR FESTIVALS</tei:head>
-                <j:conditional xml:id="occurrence_383_occurrence_382_festival_musaf_morning_shabbat">
+                <j:conditional xml:id="occurrence_423_occurrence_422_festival_musaf_morning_shabbat">
                   <tei:note type="instruction" xml:lang="en">On Sabbath:</tei:note>
                   <tei:fs type="opensiddur:holiday-aggregate">
                     <tei:f name="shabbat">
@@ -4523,12 +4617,12 @@
                   </tei:fs>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/kiddush_shabbat"/>
-                <j:endConditional target="#occurrence_383_occurrence_382_festival_musaf_morning_shabbat"/>
+                <j:endConditional target="#occurrence_423_occurrence_422_festival_musaf_morning_shabbat"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/elleh_moadei"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/vayedaber"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/savri"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:borei_peri_hagafen"/>
-                <j:conditional xml:id="occurrence_383_occurrence_382_festival_musaf_morning_sukkah">
+                <j:conditional xml:id="occurrence_423_occurrence_422_festival_musaf_morning_sukkah">
                   <tei:note type="instruction" xml:lang="en">In the Sukkah:</tei:note>
                   <j:all>
                     <tei:fs type="opensiddur:holiday">
@@ -4544,9 +4638,9 @@
                   </j:all>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkah"/>
-                <j:endConditional target="#occurrence_383_occurrence_382_festival_musaf_morning_sukkah"/>
+                <j:endConditional target="#occurrence_423_occurrence_422_festival_musaf_morning_sukkah"/>
               </tei:div>
-              <j:endConditional target="#occurrence_383_festival_musaf_morning_occasion"/>
+              <j:endConditional target="#occurrence_423_festival_musaf_morning_occasion"/>
             </tei:div>
             <j:endConditional target="#expanded_condition_2601"/>
             <j:conditional xml:id="expanded_condition_2602">
@@ -4621,7 +4715,7 @@
             <tei:div>
               <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">לפני ברכת המזון</tei:head>
               <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Before grace</tei:head>
-              <j:conditional xml:id="occurrence_386_festival_concluding_psalm137">
+              <j:conditional xml:id="occurrence_426_festival_concluding_psalm137">
                 <tei:note type="instruction" xml:lang="en">Before grace on weekdays:</tei:note>
                 <j:none>
                   <tei:fs type="opensiddur:day-of-week">
@@ -4659,8 +4753,8 @@
                 </j:none>
               </j:conditional>
               <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/137"/>
-              <j:endConditional target="#occurrence_386_festival_concluding_psalm137"/>
-              <j:conditional xml:id="occurrence_386_festival_concluding_psalm126">
+              <j:endConditional target="#occurrence_426_festival_concluding_psalm137"/>
+              <j:conditional xml:id="occurrence_426_festival_concluding_psalm126">
                 <tei:note type="instruction" xml:lang="en">Before grace on Sabbaths and festivals:</tei:note>
                 <j:any>
                   <tei:fs type="opensiddur:day-of-week">
@@ -4698,12 +4792,12 @@
                 </j:any>
               </j:conditional>
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:concluding_prayers/text/psalm126"/>
-              <j:endConditional target="#occurrence_386_festival_concluding_psalm126"/>
+              <j:endConditional target="#occurrence_426_festival_concluding_psalm126"/>
             </tei:div>
             <tei:div>
               <tei:head>בִּרְכַּת הַמָּזוֹן</tei:head>
               <tei:head>GRACE AFTER MEALS</tei:head>
-              <j:conditional xml:id="occurrence_393_festival_concluding_zimmun">
+              <j:conditional xml:id="occurrence_433_festival_concluding_zimmun">
                 <tei:fs type="opensiddur:meal-context">
                   <tei:f name="zimmun">
                     <tei:binary value="true"/>
@@ -4724,13 +4818,13 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/zimmun/barukh_sheakhalnu"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/zimmun/barukh_hu"/>
               </tei:div>
-              <j:endConditional target="#occurrence_393_festival_concluding_zimmun"/>
+              <j:endConditional target="#occurrence_433_festival_concluding_zimmun"/>
               <tei:note type="instruction" xml:lang="en">All:</tei:note>
               <tei:div>
                 <tei:div>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/hazan"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/nodeh"/>
-                  <j:conditional xml:id="occurrence_393_occurrence_392_occurrence_388_festival_concluding_grace_chanukah">
+                  <j:conditional xml:id="occurrence_433_occurrence_432_occurrence_428_festival_concluding_grace_chanukah">
                     <tei:note type="instruction" xml:lang="en">On Ḥanukkah add:</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="hanukkah">
@@ -4739,8 +4833,8 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:concluding_prayers/text/grace_chanukah"/>
-                  <j:endConditional target="#occurrence_393_occurrence_392_occurrence_388_festival_concluding_grace_chanukah"/>
-                  <j:conditional xml:id="occurrence_393_occurrence_392_occurrence_388_festival_concluding_grace_purim">
+                  <j:endConditional target="#occurrence_433_occurrence_432_occurrence_428_festival_concluding_grace_chanukah"/>
+                  <j:conditional xml:id="occurrence_433_occurrence_432_occurrence_428_festival_concluding_grace_purim">
                     <tei:note type="instruction" xml:lang="en">On Purim add:</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="purim-observed">
@@ -4749,10 +4843,10 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:concluding_prayers/text/grace_purim"/>
-                  <j:endConditional target="#occurrence_393_occurrence_392_occurrence_388_festival_concluding_grace_purim"/>
+                  <j:endConditional target="#occurrence_433_occurrence_432_occurrence_428_festival_concluding_grace_purim"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/veal_hakol"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/rachem"/>
-                  <j:conditional xml:id="occurrence_393_occurrence_392_occurrence_388_festival_concluding_retzeh">
+                  <j:conditional xml:id="occurrence_433_occurrence_432_occurrence_428_festival_concluding_retzeh">
                     <tei:note type="instruction" xml:lang="en">On Sabbath add:</tei:note>
                     <tei:fs type="opensiddur:day-of-week">
                       <tei:f name="hebrew-day">
@@ -4761,8 +4855,8 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/retzeh_vehachalitzenu"/>
-                  <j:endConditional target="#occurrence_393_occurrence_392_occurrence_388_festival_concluding_retzeh"/>
-                  <j:conditional xml:id="occurrence_393_occurrence_392_occurrence_388_festival_concluding_yaaleh">
+                  <j:endConditional target="#occurrence_433_occurrence_432_occurrence_428_festival_concluding_retzeh"/>
+                  <j:conditional xml:id="occurrence_433_occurrence_432_occurrence_428_festival_concluding_yaaleh">
                     <tei:note type="instruction" xml:lang="en">On Rosh Ḥodesh and festivals add:</tei:note>
                     <j:any>
                       <tei:fs type="opensiddur:holiday">
@@ -4800,7 +4894,7 @@
                     </j:any>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/yaaleh_veyavo"/>
-                  <j:endConditional target="#occurrence_393_occurrence_392_occurrence_388_festival_concluding_yaaleh"/>
+                  <j:endConditional target="#occurrence_433_occurrence_432_occurrence_428_festival_concluding_yaaleh"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/uveneh_yerushalayim"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/hatov_vehametiv"/>
                 </tei:div>
@@ -4816,7 +4910,7 @@
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yishlach_berakhah"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yishlach_lanu"/>
                     <tei:note type="instruction" xml:lang="en">Variations suitable to different occasions:</tei:note>
-                    <j:conditional xml:id="occurrence_393_occurrence_392_occurrence_391_occurrence_389_festival_concluding_self">
+                    <j:conditional xml:id="occurrence_433_occurrence_432_occurrence_431_occurrence_429_festival_concluding_self">
                       <tei:note type="instruction" xml:lang="en">At one’s own table:</tei:note>
                       <j:none>
                         <tei:fs type="opensiddur:meal-context">
@@ -4827,8 +4921,8 @@
                       </j:none>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/self"/>
-                    <j:endConditional target="#occurrence_393_occurrence_392_occurrence_391_occurrence_389_festival_concluding_self"/>
-                    <j:conditional xml:id="occurrence_393_occurrence_392_occurrence_391_occurrence_389_festival_concluding_hosts">
+                    <j:endConditional target="#occurrence_433_occurrence_432_occurrence_431_occurrence_429_festival_concluding_self"/>
+                    <j:conditional xml:id="occurrence_433_occurrence_432_occurrence_431_occurrence_429_festival_concluding_hosts">
                       <tei:note type="instruction" xml:lang="en">When a guest:</tei:note>
                       <tei:fs type="opensiddur:meal-context">
                         <tei:f name="guest">
@@ -4837,12 +4931,12 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/hosts"/>
-                    <j:endConditional target="#occurrence_393_occurrence_392_occurrence_391_occurrence_389_festival_concluding_hosts"/>
+                    <j:endConditional target="#occurrence_433_occurrence_432_occurrence_431_occurrence_429_festival_concluding_hosts"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/all"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/bamarom"/>
                   </tei:div>
                   <tei:div>
-                    <j:conditional xml:id="occurrence_393_occurrence_392_occurrence_391_occurrence_390_festival_concluding_har_shabbat">
+                    <j:conditional xml:id="occurrence_433_occurrence_432_occurrence_431_occurrence_430_festival_concluding_har_shabbat">
                       <tei:note type="instruction" xml:lang="en">On Sabbath:</tei:note>
                       <tei:fs type="opensiddur:day-of-week">
                         <tei:f name="hebrew-day">
@@ -4851,8 +4945,8 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yanchilenu_shabbat"/>
-                    <j:endConditional target="#occurrence_393_occurrence_392_occurrence_391_occurrence_390_festival_concluding_har_shabbat"/>
-                    <j:conditional xml:id="occurrence_393_occurrence_392_occurrence_391_occurrence_390_festival_concluding_har_rc">
+                    <j:endConditional target="#occurrence_433_occurrence_432_occurrence_431_occurrence_430_festival_concluding_har_shabbat"/>
+                    <j:conditional xml:id="occurrence_433_occurrence_432_occurrence_431_occurrence_430_festival_concluding_har_rc">
                       <tei:note type="instruction" xml:lang="en">On Rosh Ḥodesh:</tei:note>
                       <tei:fs type="opensiddur:holiday">
                         <tei:f name="rosh-hodesh">
@@ -4861,8 +4955,8 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/rc"/>
-                    <j:endConditional target="#occurrence_393_occurrence_392_occurrence_391_occurrence_390_festival_concluding_har_rc"/>
-                    <j:conditional xml:id="occurrence_393_occurrence_392_occurrence_391_occurrence_390_festival_concluding_har_festival">
+                    <j:endConditional target="#occurrence_433_occurrence_432_occurrence_431_occurrence_430_festival_concluding_har_rc"/>
+                    <j:conditional xml:id="occurrence_433_occurrence_432_occurrence_431_occurrence_430_festival_concluding_har_festival">
                       <tei:note type="instruction" xml:lang="en">On festivals:</tei:note>
                       <tei:fs type="opensiddur:holiday-aggregate">
                         <tei:f name="yom-tov">
@@ -4871,8 +4965,8 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yanchilenu_tov"/>
-                    <j:endConditional target="#occurrence_393_occurrence_392_occurrence_391_occurrence_390_festival_concluding_har_festival"/>
-                    <j:conditional xml:id="occurrence_393_occurrence_392_occurrence_391_occurrence_390_festival_concluding_har_rh">
+                    <j:endConditional target="#occurrence_433_occurrence_432_occurrence_431_occurrence_430_festival_concluding_har_festival"/>
+                    <j:conditional xml:id="occurrence_433_occurrence_432_occurrence_431_occurrence_430_festival_concluding_har_rh">
                       <tei:note type="instruction" xml:lang="en">On Rosh Hashanah:</tei:note>
                       <tei:fs type="opensiddur:holiday">
                         <tei:f name="rosh-hashana">
@@ -4881,8 +4975,8 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/rh"/>
-                    <j:endConditional target="#occurrence_393_occurrence_392_occurrence_391_occurrence_390_festival_concluding_har_rh"/>
-                    <j:conditional xml:id="occurrence_393_occurrence_392_occurrence_391_occurrence_390_festival_concluding_har_sukkot">
+                    <j:endConditional target="#occurrence_433_occurrence_432_occurrence_431_occurrence_430_festival_concluding_har_rh"/>
+                    <j:conditional xml:id="occurrence_433_occurrence_432_occurrence_431_occurrence_430_festival_concluding_har_sukkot">
                       <tei:note type="instruction" xml:lang="en">On Sukkoth:</tei:note>
                       <tei:fs type="opensiddur:holiday">
                         <tei:f name="sukkot">
@@ -4891,7 +4985,7 @@
                       </tei:fs>
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/sukkot"/>
-                    <j:endConditional target="#occurrence_393_occurrence_392_occurrence_391_occurrence_390_festival_concluding_har_sukkot"/>
+                    <j:endConditional target="#occurrence_433_occurrence_432_occurrence_431_occurrence_430_festival_concluding_har_sukkot"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yezakkenu"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:concluding_prayers/text/magdil"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:concluding_prayers/text/grace_oseh"/>
