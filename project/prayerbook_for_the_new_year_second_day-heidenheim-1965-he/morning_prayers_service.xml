@@ -37,8 +37,31 @@
         <tei:div xml:id="morning_preliminaries">
           <tei:head xml:lang="he">תְּפִלּוֹת.</tei:head>
           <tei:note type="description" xml:lang="en" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n25.jpg">On entering the Synagogue:</tei:note>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/day_two/morning_occurrences/morning_entrance_verses@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/day_two/morning_occurrences/morning_mah_tovu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+          <j:declare xml:id="morning_entrance_verses_wording">
+            <tei:fs type="opensiddur:variant">
+              <tei:f name="urn:x-opensiddur:condition:siddur:rosh_hashanah/day_two/morning_translations">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:declare>
+          <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/5/8@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/55/15/b@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+          <j:endDeclare target="#morning_entrance_verses_wording"/>
+          <j:declare xml:id="morning_mah_tovu_wording">
+            <tei:fs type="opensiddur:variant">
+              <tei:f name="urn:x-opensiddur:condition:prayer:mah_tovu/second_day_morning_printing">
+                <tei:binary value="true"/>
+              </tei:f>
+              <tei:f name="urn:x-opensiddur:condition:prayer:mah_tovu/second_day_night_printing">
+                <tei:binary value="false"/>
+              </tei:f>
+              <tei:f name="urn:x-opensiddur:condition:siddur:rosh_hashanah/day_two/morning_translations">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:declare>
+          <tei:p><j:transclude type="inline" target="urn:x-opensiddur:text:prayer:mah_tovu/mah_tovu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/> <j:transclude type="inline" target="urn:x-opensiddur:text:prayer:mah_tovu/varani@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/> <j:transclude type="inline" target="urn:x-opensiddur:text:bible:psalms/26/8@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/> <j:transclude type="inline" target="urn:x-opensiddur:text:prayer:mah_tovu/varani/vaani_eshtachaveh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/> <j:transclude type="inline" target="urn:x-opensiddur:text:bible:psalms/69/14@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/> </tei:p>
+          <j:endDeclare target="#morning_mah_tovu_wording"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:poem:shachar_avaqeshkha_gabirol@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
           <tei:note type="description" xml:lang="en" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n25.jpg">Before the morning prayer:</tei:note>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/day_two/morning_occurrences/morning_before_prayer@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
@@ -46,94 +69,117 @@
         </tei:div>
         <tei:div xml:id="morning_blessings">
           <tei:head xml:lang="he">תְּפִלַּת שַׁחֲרִית.</tei:head>
-          <j:transclude type="external" target="urn:x-opensiddur:text:poem:adon_olam@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_netilat_yadayim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:asher_yatzar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <tei:note type="instruction" xml:lang="en" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n29.jpg">In most communities of the German rite <tei:foreign xml:lang="he"><j:divineName>אלהי</j:divineName> נשמה</tei:foreign> <tei:seg type="optional-page-reference">(P. <tei:ref type="page" target="urn:x-opensiddur:text:prayer:elohai_neshamah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>.)</tei:seg> follows here.</tei:note>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/laasoq@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/vehaarev@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/6/24-/6/26@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ellu_devarim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:elohai_neshamah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/lasekhvi@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/shelo_asani_goy@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/shelo_asani_aved@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:conditional xml:id="morning_birkhot_hashachar_shelo_asani_ishah_condition">
-            <j:all>
-              <tei:fs type="opensiddur:person">
-                <tei:f name="gender">
-                  <tei:symbol value="male"/>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:rosh_hashanah/day_two/shacharit/morning_blessings">
+            <j:transclude type="external" target="urn:x-opensiddur:text:poem:adon_olam@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_netilat_yadayim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:asher_yatzar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <tei:note type="instruction" xml:lang="en" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n29.jpg">In most communities of the German rite <tei:foreign xml:lang="he"><j:divineName>אלהי</j:divineName> נשמה</tei:foreign> <tei:seg type="optional-page-reference">(P. <tei:ref type="page" target="urn:x-opensiddur:text:prayer:elohai_neshamah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>.)</tei:seg> follows here.</tei:note>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/laasoq@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/vehaarev@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/6/24-/6/26@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ellu_devarim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:elohai_neshamah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/lasekhvi@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/shelo_asani_goy@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/shelo_asani_aved@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:conditional xml:id="morning_birkhot_hashachar_shelo_asani_ishah_condition">
+              <j:all>
+                <tei:fs type="opensiddur:person">
+                  <tei:f name="gender">
+                    <tei:symbol value="male"/>
+                  </tei:f>
+                </tei:fs>
+              </j:all>
+            </j:conditional>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/shelo_asani_ishah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:endConditional target="#morning_birkhot_hashachar_shelo_asani_ishah_condition"/>
+            <j:conditional xml:id="morning_birkhot_hashachar_sheasani_kirtzono_condition">
+              <tei:note type="instruction" xml:lang="en" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n33.jpg">In place of the preceding benediction women say:</tei:note>
+              <j:all>
+                <tei:fs type="opensiddur:person">
+                  <tei:f name="gender">
+                    <tei:symbol value="female"/>
+                  </tei:f>
+                </tei:fs>
+              </j:all>
+            </j:conditional>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/day_two/morning_blessings/womens_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:endConditional target="#morning_birkhot_hashachar_sheasani_kirtzono_condition"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/poqeach_ivrim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/malbish_arummim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/mattir_asurim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/zoqef_kefufim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/roqa_haaretz@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/sheasah_li@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/hamekhin@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/ozer_yisrael@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/oter_yisrael@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/hanoten_layaef@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/hamaavir_shenah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/shetargilenu-/gomel_chasadim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/shetatzileni@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <tei:note type="instruction" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n35.jpg">לְעוֹלָם יְהֵא אָדָם יְרֵא שָׁמַֽיִם בְּסֵֽתֶר וּמוֹדֶה עַל־הָאֱמֶת וְדוֹבֵר אֱמֶת בִּלְבָבוֹ וְיַשְׁכֵּם וְיֹאמַר:</tei:note>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ribbon_kol_haolamim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aval_anachnu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:lefikhakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:declare xml:id="morning_shema_yisrael_wording">
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:prayer:shema/shema_yisrael/second_day_morning_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:shema/shema_yisrael/second_day_night_printing">
+                  <tei:binary value="false"/>
                 </tei:f>
               </tei:fs>
-            </j:all>
-          </j:conditional>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/shelo_asani_ishah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:endConditional target="#morning_birkhot_hashachar_shelo_asani_ishah_condition"/>
-          <j:conditional xml:id="morning_birkhot_hashachar_sheasani_kirtzono_condition">
-            <tei:note type="instruction" xml:lang="en" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n33.jpg">In place of the preceding benediction women say:</tei:note>
-            <j:all>
-              <tei:fs type="opensiddur:person">
-                <tei:f name="gender">
-                  <tei:symbol value="female"/>
-                </tei:f>
-              </tei:fs>
-            </j:all>
-          </j:conditional>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/day_two/morning_blessings/womens_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:endConditional target="#morning_birkhot_hashachar_sheasani_kirtzono_condition"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/poqeach_ivrim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/malbish_arummim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/mattir_asurim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/zoqef_kefufim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/roqa_haaretz@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/sheasah_li@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/hamekhin@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/ozer_yisrael@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/oter_yisrael@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/hanoten_layaef@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/hamaavir_shenah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/shetargilenu-/gomel_chasadim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hashachar/shetatzileni@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <tei:note type="instruction" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n35.jpg">לְעוֹלָם יְהֵא אָדָם יְרֵא שָׁמַֽיִם בְּסֵֽתֶר וּמוֹדֶה עַל־הָאֱמֶת וְדוֹבֵר אֱמֶת בִּלְבָבוֹ וְיַשְׁכֵּם וְיֹאמַר:</tei:note>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ribbon_kol_haolamim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aval_anachnu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:lefikhakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/day_two/morning_occurrences/morning_shema_yisrael@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/day_two/morning_occurrences/morning_barukh_shem@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:attah_hu/ad_shelo-/uvishuatekha@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:attah_hu/bashamayim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <tei:note type="instruction" xml:lang="en" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n37.jpg">In most communities of the German rite the benedictions of the Torah <tei:seg type="optional-page-reference">(page <tei:ref type="page" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/laasoq@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>)</tei:seg> are inserted here.</tei:note>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/kiyyor@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:bible:leviticus/6/3-/6/4@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/tamid@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/veshachat@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/attah_hu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/qetoret@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/pittum_haqetoret@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/pittum_haqetoret/rashbag@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/pittum_haqetoret/rabbi_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/pittum_haqetoret/bar_kappara@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/pesuqim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/attah_seter@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/vearvah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:poem:anna_bekhoach@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/day_two/morning_occurrences/qorbanot_barukh_shem@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:conditional xml:id="morning_qorbanot_musaf_shabbat_condition">
-            <tei:note type="instruction" xml:lang="de-Hebr" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n42.jpg">אַם שַׁבָּת ווירד פֿאָלגענדעז איינגעסאַלטעט:</tei:note>
-            <j:all>
-              <tei:fs type="opensiddur:holiday-aggregate">
-                <tei:f name="shabbat">
+            </j:declare>
+            <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/6/4@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:endDeclare target="#morning_shema_yisrael_wording"/>
+            <j:declare xml:id="morning_barukh_shem_wording">
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:prayer:shema/barukh_shem/second_day_printed_translation">
                   <tei:binary value="true"/>
                 </tei:f>
               </tei:fs>
-            </j:all>
-          </j:conditional>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/musaf/shabbat@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:endConditional target="#morning_qorbanot_musaf_shabbat_condition"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eizehu_meqoman/1-/8@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:middot/lead-/13@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:middot/yehi_ratzon@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            </j:declare>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/barukh_shem@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:endDeclare target="#morning_barukh_shem_wording"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:attah_hu/ad_shelo-/uvishuatekha@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:attah_hu/bashamayim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+          </tei:div>
+          <tei:note type="instruction" xml:lang="en" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n37.jpg">In most communities of the German rite the benedictions of the Torah <tei:seg type="optional-page-reference">(page <tei:ref type="page" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/laasoq@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>)</tei:seg> are inserted here.</tei:note>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:rosh_hashanah/day_two/shacharit/qorbanot">
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/kiyyor@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:bible:leviticus/6/3-/6/4@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/tamid@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/veshachat@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/attah_hu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/qetoret@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/pittum_haqetoret@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/pittum_haqetoret/rashbag@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/pittum_haqetoret/rabbi_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/pittum_haqetoret/bar_kappara@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/pesuqim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/attah_seter@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/vearvah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:poem:anna_bekhoach@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/barukh_shem@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:conditional xml:id="morning_qorbanot_musaf_shabbat_condition">
+              <tei:note type="instruction" xml:lang="de-Hebr" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n42.jpg">אַם שַׁבָּת ווירד פֿאָלגענדעז איינגעסאַלטעט:</tei:note>
+              <j:all>
+                <tei:fs type="opensiddur:holiday-aggregate">
+                  <tei:f name="shabbat">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:all>
+            </j:conditional>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/musaf/shabbat@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:endConditional target="#morning_qorbanot_musaf_shabbat_condition"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eizehu_meqoman/1-/8@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:middot/lead-/13@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:middot/yehi_ratzon@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+          </tei:div>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/day_two/shacharit/pesuqei_dezimrah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
           <j:conditional xml:id="second_day_shacharit_quorum">
             <j:all>
@@ -315,7 +361,7 @@
               <tei:note type="instruction" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n145.jpg">סוגרים הארון.</tei:note>
             </tei:div>
             <tei:div xml:id="second_day_silluq_and_qedushah">
-              <tei:pb ed="1965" n="67" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n147.jpg"/>
+              <tei:pb ed="1965" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n147.jpg" n="67"/>
               <tei:note type="instruction" xml:lang="en" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n147.jpg">In Frankfurt a. M. and in most German communities <tei:foreign xml:lang="he">ובכן לך תעלה קדשה</tei:foreign> is recited here immediately.</tei:note>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:uvekhen_dayyan_emet_attah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <tei:note type="instruction" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n147.jpg">פותחים הארון.</tei:note>
@@ -383,7 +429,7 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ein_kamokha@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:av_harachamim/heitivah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
           </tei:div>
-          <tei:pb ed="1965" n="81" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n171.jpg"/>
+          <tei:pb ed="1965" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n171.jpg" n="81"/>
           <tei:note type="instruction" xml:lang="en" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n171.jpg">The Holy Ark is opened and, while the reader takes out two Torah scrolls, the congregation says:</tei:note>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/vayehi_binsoa@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/day_two/torah/torah_barukh_shenatan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>

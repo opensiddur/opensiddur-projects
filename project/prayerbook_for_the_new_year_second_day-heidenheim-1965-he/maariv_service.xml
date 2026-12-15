@@ -74,9 +74,28 @@
           </j:conditional>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/el_melekh_neeman@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
           <j:endConditional target="#second_night_individual_shema"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/shema_yisrael@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+          <j:declare xml:id="shema_yisrael_wording">
+            <tei:fs type="opensiddur:variant">
+              <tei:f name="urn:x-opensiddur:condition:prayer:shema/shema_yisrael/second_day_night_printing">
+                <tei:binary value="true"/>
+              </tei:f>
+              <tei:f name="urn:x-opensiddur:condition:prayer:shema/shema_yisrael/second_day_morning_printing">
+                <tei:binary value="false"/>
+              </tei:f>
+            </tei:fs>
+          </j:declare>
+          <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/6/4@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+          <j:endDeclare target="#shema_yisrael_wording"/>
           <tei:note type="description" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n5_medium.jpg">בלחש</tei:note>
+          <j:declare xml:id="barukh_shem_wording">
+            <tei:fs type="opensiddur:variant">
+              <tei:f name="urn:x-opensiddur:condition:prayer:shema/barukh_shem/second_day_printed_translation">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:declare>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/barukh_shem@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+          <j:endDeclare target="#barukh_shem_wording"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/6/5-/6/9@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/11/13-/11/21@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/15/37-/15/41@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
