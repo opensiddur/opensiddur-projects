@@ -34,9 +34,6 @@
   <tei:text>
     <tei:body>
       <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah">
-        <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/sections/entry">
-          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/service_occurrences/neilah_ashrei_service_rows/1"/>
-        </tei:div>
         <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/service_occurrences/neilah_uva_letziyyon_service_rows/1">
           <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/occurrences/uva_letziyyon/alignment/row_1"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/rows/neilah_uva_letziyyon/row_1@prayerbook_for_the_day_of_atonement-marmorstein-1965-en"/>
@@ -399,7 +396,6 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/rows/neilah_shaarei_armon/row_1@prayerbook_for_the_day_of_atonement-marmorstein-1965-en"/>
           <tei:milestone unit="stanza"/>
         </tei:div>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/service_occurrences/neilah_qedushah_kesod_service_rows/1"/>
         <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/service_occurrences/neilah_qedushah_intro_service_rows/1">
           <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/occurrences/qedushah_intro/alignment/row_1"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/rows/neilah_qedushah_intro/row_1@prayerbook_for_the_day_of_atonement-marmorstein-1965-en"/>
@@ -485,16 +481,6 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/rows/neilah_qedushah_ledor_vador/row_1@prayerbook_for_the_day_of_atonement-marmorstein-1965-en"/>
           <tei:milestone unit="stanza"/>
         </tei:div>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/service_occurrences/neilah_neilah_ki_maqdishekha_service_rows/1"/>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/service_occurrences/neilah_repetition_uvekhen_yitqaddash_service_rows/1"/>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/service_occurrences/neilah_repetition_uvekhen_pachdekha_service_rows/1"/>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/service_occurrences/neilah_repetition_uvekhen_kavod_service_rows/1"/>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/service_occurrences/neilah_repetition_uvekhen_tzaddiqim_service_rows/1"/>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/service_occurrences/neilah_repetition_vetimlokh_service_rows/1"/>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/service_occurrences/neilah_repetition_qadosh_attah_service_rows/1"/>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/service_occurrences/neilah_repetition_attah_vechartanu_service_rows/1"/>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/service_occurrences/neilah_repetition_vattitten_service_rows/1"/>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/service_occurrences/neilah_repetition_yaaleh_service_rows/1"/>
         <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/service_occurrences/neilah_petach_lanu_shaar_service_rows/1">
           <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/occurrences/petach_lanu_shaar/alignment/row_1"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/rows/neilah_petach_lanu_shaar/row_1@prayerbook_for_the_day_of_atonement-marmorstein-1965-en"/>
@@ -1250,7 +1236,7 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/rows/neilah_lashem_hayeshuah_chain/row_1@prayerbook_for_the_day_of_atonement-marmorstein-1965-en"/>
           <tei:milestone unit="stanza"/>
         </tei:div>
-      </tei:div>
+      <j:transclude target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/neilah/conclusion@prayerbook_for_the_day_of_atonement-marmorstein-1965-en" type="external"/></tei:div>
     </tei:body>
   </tei:text>
 </tei:TEI>
