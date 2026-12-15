@@ -41,10 +41,10 @@
         <tei:head xml:lang="he">ברכות ומעגל החיים</tei:head>
         <tei:head xml:lang="en">Meals, blessings and lifecycle</tei:head>
         <tei:note type="instruction" xml:lang="en">These prayers are for the indicated occasion; select the relevant item in the contents.</tei:note>
-        <tei:div>
+        <tei:div corresp="urn:x-opensiddur:text:siddur:berakhot/meals">
           <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">ברכות הסעודה</tei:head>
           <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Meal blessings</tei:head>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:berakhot/meals/before">
             <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">ברכות לפני הסעודה</tei:head>
             <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Before meals</tei:head>
             <tei:note type="instruction" xml:lang="en">Upon washing the hands before meals:</tei:note>
@@ -52,7 +52,7 @@
             <tei:note type="instruction" xml:lang="en">Over bread:</tei:note>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hamotzi"/>
           </tei:div>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:berakhot/meals/before_grace">
             <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">לפני ברכת המזון</tei:head>
             <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Before grace</tei:head>
             <j:conditional xml:id="occurrence_475_occurrence_466_festival_concluding_psalm137">
@@ -328,7 +328,6 @@
                   <j:endConditional target="#occurrence_475_occurrence_473_occurrence_472_occurrence_471_occurrence_470_festival_concluding_har_sukkot"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yezakkenu"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/migdol"/>
-                  <tei:pb n="769" ed="1949 concluding_prayers" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n793_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/grace_verses"/>
                 </tei:div>
@@ -336,14 +335,14 @@
             </tei:div>
           </tei:div>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:meein_shalosh"/>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:berakhot/meals/borei_nefashot">
             <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">בורא נפשות</tei:head>
             <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">After other foods</tei:head>
             <tei:note type="instruction" xml:lang="en">After any food or liquids requiring the blessing <tei:foreign xml:lang="he">שֶׁהַכֹּל</tei:foreign>:</tei:note>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:borei_nefashot"/>
           </tei:div>
         </tei:div>
-        <tei:div>
+        <tei:div corresp="urn:x-opensiddur:text:siddur:lifecycle/nissuin">
           <tei:head>נשואין</tei:head>
           <tei:head>MARRIAGE SERVICE</tei:head>
           <j:transclude type="external" target="urn:x-opensiddur:text:poem:mi_addir"/>
@@ -380,7 +379,7 @@
           </tei:div>
           <j:endDeclare target="#occurrence_484_festival_concluding_seven_public_context"/>
           <j:endConditional target="#occurrence_484_festival_concluding_seven"/>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:lifecycle/nissuin/grace">
             <tei:head>ברכת המזון לנשואין</tei:head>
             <tei:head>GRACE AFTER THE WEDDING MEAL</tei:head>
             <tei:note type="instruction" xml:lang="en">Leader:</tei:note>
@@ -556,7 +555,6 @@
                   <j:endConditional target="#occurrence_484_occurrence_483_occurrence_481_occurrence_480_occurrence_479_festival_concluding_har_sukkot"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yezakkenu"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/migdol"/>
-                  <tei:pb n="769" ed="1949 concluding_prayers" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n793_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/grace_verses"/>
                 </tei:div>
@@ -592,7 +590,7 @@
             <j:endConditional target="#occurrence_484_occurrence_483_festival_concluding_seven_meal"/>
           </tei:div>
         </tei:div>
-        <tei:div>
+        <tei:div corresp="urn:x-opensiddur:text:siddur:lifecycle/berit_milah">
           <tei:head>בְּרִית מִילָה</tei:head>
           <tei:head>BRITH MILAH</tei:head>
           <tei:note type="instruction" xml:lang="en">When the child is brought for circumcision, the guests rise and say:</tei:note>
@@ -614,7 +612,7 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:borei_peri_hagafen"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:asher_qiddesh_yedid"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:berit_milah/name"/>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:lifecycle/berit_milah/grace">
             <tei:head>בִּרְכַּת הַמָּזוֹן לִבְרִית מִילָה</tei:head>
             <tei:head>GRACE AFTER THE BRITH MILAH</tei:head>
             <tei:note type="instruction" xml:lang="en">Leader:</tei:note>
@@ -820,13 +818,12 @@
               <j:endConditional target="#occurrence_491_occurrence_490_occurrence_489_festival_concluding_har_sukkot"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yezakkenu"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/migdol"/>
-              <tei:pb n="769" ed="1949 concluding_prayers" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n793_medium.jpg"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/grace_verses"/>
             </tei:div>
           </tei:div>
         </tei:div>
-        <tei:div>
+        <tei:div corresp="urn:x-opensiddur:text:siddur:lifecycle/pidyon_haben">
           <tei:head>פִּדְיוֹן הַבֵּן</tei:head>
           <tei:head>REDEMPTION OF THE FIRST-BORN SON</tei:head>
           <tei:note type="instruction" xml:lang="en">Performed on the thirty-first day after birth. Should the child’s father be a kohen or a Levite, or the mother the daughter of a kohen or Levite, they are exempt from this duty. If the thirty-first day falls on a Sabbath or a major festival, the Pidyon ha-Ben is postponed until the following day.</tei:note>
@@ -844,31 +841,31 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:pidyon_haben/child_blessing"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:pidyon_haben/closing"/>
         </tei:div>
-        <tei:div>
+        <tei:div corresp="urn:x-opensiddur:text:siddur:berakhot/tefillat_haderekh">
           <tei:head>תְּפִלַּת הַדֶּרֶךְ</tei:head>
           <tei:head>BEFORE A JOURNEY</tei:head>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_haderekh"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/haderekh_genesis"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:bible:exodus/23/20"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/haderekh_kohanim"/>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:berakhot/tefillat_haderekh/psalm91">
             <tei:head>תהלים צא</tei:head>
             <tei:head>Psalm 91</tei:head>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/haderekh_psalm91"/>
           </tei:div>
         </tei:div>
-        <tei:div>
+        <tei:div corresp="urn:x-opensiddur:text:siddur:lifecycle/tefillah_lecholeh">
           <tei:head>תְּפִלָּה לְחוֹלֶה</tei:head>
           <tei:head>PRAYER FOR THE SICK</tei:head>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/sick_psalm6"/>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:lifecycle/tefillah_lecholeh/psalm23">
             <tei:head>תהלים כג</tei:head>
             <tei:head>Psalm 23</tei:head>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/23"/>
           </tei:div>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/refuah"/>
         </tei:div>
-        <tei:div>
+        <tei:div corresp="urn:x-opensiddur:text:siddur:lifecycle/burial">
           <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">סדר קבורה</tei:head>
           <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Burial service</tei:head>
           <j:conditional xml:id="occurrence_501_festival_tzidduq_calendar">
@@ -1130,12 +1127,9 @@
             <tei:head xml:lang="en">MOURNERS’ KADDISH</tei:head>
             <tei:note type="instruction" xml:lang="en">Recited after the burial</tei:note>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/deitchadata/opening"/>
-            <tei:pb n="739" ed="1949 lifecycle" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n763_medium.jpg"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/deitchadata/praise"/>
-            <tei:pb n="739" ed="1949 lifecycle" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n763_medium.jpg"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/yehe_shelama"/>
-            <tei:pb n="739" ed="1949 lifecycle" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n763_medium.jpg"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom"/>
           </tei:div>
           <j:endConditional target="#occurrence_501_festival_burial_expanded"/>
@@ -1271,7 +1265,7 @@
           <j:endConditional target="#occurrence_501_festival_burial_regular"/>
           <tei:note type="instruction" xml:lang="en">On leaving the burial ground all wash their hands and say:</tei:note>
           <j:transclude type="external" target="urn:x-opensiddur:text:bible:isaiah/25/8"/>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:lifecycle/burial/chapel">
             <tei:head xml:lang="en">FUNERAL SERVICE AT THE CHAPEL</tei:head>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yizkor/opening/psalms_144_3"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yizkor/opening/psalms_144_4"/>
@@ -1284,7 +1278,7 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/23"/>
           </tei:div>
         </tei:div>
-        <tei:div>
+        <tei:div corresp="urn:x-opensiddur:text:siddur:berakhot/various">
           <tei:head>בְּרָכוֹת שׁוֹנוֹת</tei:head>
           <tei:head>BLESSINGS</tei:head>
           <tei:note type="instruction" xml:lang="en">Recited on various occasions</tei:note>
@@ -1331,7 +1325,7 @@
           <tei:note type="instruction" xml:lang="en">On hearing good tidings:</tei:note>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hatov_vehametiv"/>
         </tei:div>
-        <tei:div>
+        <tei:div corresp="urn:x-opensiddur:text:siddur:bayit/qeriat_shema_al_hamittah">
           <tei:head>קְרִיאַת שְׁמַע עַל הַמִּטָּה</tei:head>
           <tei:head>BEDTIME PRAYERS</tei:head>
           <tei:note type="instruction" xml:lang="en">Recited before retiring</tei:note>
@@ -1339,14 +1333,14 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:torah_tzivvah/el_melekh_neeman"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/6/4"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/barukh_shem"/>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:bayit/text/bed_veahavta">
             <tei:p>
-              <tei:pb n="779" ed="1949 concluding_prayers" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n803_medium.jpg"/>
+              <tei:pb n="779" ed="1949 bayit/qeriat_shema_al_hamittah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n803_medium.jpg"/>
             </tei:p>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/6/5" targetEnd="urn:x-opensiddur:text:bible:deuteronomy/6/9"/>
           </tei:div>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_shema_al_hamittah/psalms_90_17"/>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:bayit/qeriat_shema_al_hamittah/psalm91">
             <tei:head>תהלים צא</tei:head>
             <tei:head>PSALM 91</tei:head>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/haderekh_psalm91"/>
@@ -1354,9 +1348,9 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_shema_al_hamittah/psalms_91_16_repeat"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/qeriat_shema_al_hamittah/psalm3"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_shema_al_hamittah/hashkivenu"/>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:bayit/text/bed_barukh">
             <tei:p>
-              <tei:pb n="781" ed="1949 concluding_prayers" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n805_medium.jpg"/>
+              <tei:pb n="781" ed="1949 bayit/qeriat_shema_al_hamittah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n805_medium.jpg"/>
             </tei:p>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barukh_adonai_leolam/by_day" targetEnd="urn:x-opensiddur:text:prayer:barukh_adonai_leolam/eloheinu"/>
           </tei:div>
@@ -1371,36 +1365,36 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_shema_al_hamittah/angels"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/bed_psalm128"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/4/5"/>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:bayit/qeriat_shema_al_hamittah/adon_olam">
             <tei:head>אֲדוֹן עוֹלָם</tei:head>
             <tei:head>ADON OLAM</tei:head>
             <j:transclude type="external" target="urn:x-opensiddur:text:poem:adon_olam"/>
           </tei:div>
         </tei:div>
-        <tei:div>
+        <tei:div corresp="urn:x-opensiddur:text:siddur:bayit/qeriat_shema_al_hamittah/yeladim">
           <tei:head>קריאת שמע לילדים</tei:head>
           <tei:head>BEDTIME PRAYERS FOR CHILDREN</tei:head>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_shema_al_hamittah/yeladim/hamappil"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_shema_al_hamittah/yeladim/yehi"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/6/4"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/barukh_shem"/>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:bayit/text/bed_veahavta">
             <tei:p>
-              <tei:pb n="779" ed="1949 concluding_prayers" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n803_medium.jpg"/>
+              <tei:pb n="779" ed="1949 bayit/qeriat_shema_al_hamittah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n803_medium.jpg"/>
             </tei:p>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/6/5" targetEnd="urn:x-opensiddur:text:bible:deuteronomy/6/9"/>
           </tei:div>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_shema_al_hamittah/yeladim/barukh"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_shema_al_hamittah/yeladim/psalms_121_4"/>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:bayit/text/child_commit">
             <tei:p>
-              <tei:pb n="787" ed="1949 concluding_prayers" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n811_medium.jpg"/>
+              <tei:pb n="787" ed="1949 bayit/qeriat_shema_al_hamittah/yeladim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n811_medium.jpg"/>
             </tei:p>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/31/6"/>
           </tei:div>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:bayit/text/child_salvation">
             <tei:p>
-              <tei:pb n="787" ed="1949 concluding_prayers" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n811_medium.jpg"/>
+              <tei:pb n="787" ed="1949 bayit/qeriat_shema_al_hamittah/yeladim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n811_medium.jpg"/>
             </tei:p>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:genesis/49/18"/>
           </tei:div>

@@ -94,7 +94,7 @@
               </tei:f>
             </tei:fs>
           </j:declare>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:all/shacharit/yeladim">
             <j:declare xml:id="occurrence_1_unit_service">
               <tei:fs type="opensiddur:service-time">
                 <tei:f name="shaharit">
@@ -130,7 +130,7 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yeladim/elohai_netzor"/>
             <j:endDeclare target="#occurrence_1_unit_service"/>
           </tei:div>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:all/shacharit/birkhot_hashachar">
             <j:declare xml:id="occurrence_2_unit_service">
               <tei:fs type="opensiddur:service-time">
                 <tei:f name="shaharit">
@@ -425,7 +425,7 @@
               </j:any>
             </j:none>
           </j:conditional>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:chol/shacharit/opening">
             <j:declare xml:id="occurrence_4_unit_service">
               <tei:fs type="opensiddur:service-time">
                 <tei:f name="shaharit">
@@ -484,12 +484,11 @@
               </tei:fs>
             </j:any>
           </j:conditional>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/opening">
             <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">פתיחת שחרית</tei:head>
             <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Morning service opening</tei:head>
-            <tei:pb n="299" ed="1949 shabbat/shacharit/pesuqei_dezimrah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n323_medium.jpg"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:mizmor_shir_chanukat_habayit"/>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/opening/kaddish">
               <j:conditional xml:id="occurrence_7_occurrence_6_shabbat_pesuqei_yatom">
                 <tei:note type="instruction" xml:lang="en">With a minyan:</tei:note>
                 <tei:fs type="opensiddur:quorum">
@@ -507,7 +506,6 @@
               </j:declare>
               <tei:head xml:lang="he">קדיש יתום</tei:head>
               <tei:head xml:lang="en">MOURNERS’ KADDISH</tei:head>
-              <tei:pb n="299" ed="1949 shabbat/shacharit/pesuqei_dezimrah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n323_medium.jpg"/>
               <tei:div>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
@@ -536,7 +534,7 @@
               </j:any>
             </j:none>
           </j:conditional>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah">
             <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">פְּסוּקֵי דְזִמְרָה</tei:head>
             <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Verses of praise</tei:head>
             <j:declare xml:id="occurrence_9_unit_service">
@@ -625,6 +623,7 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/ki_ladonai"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yishtabbach"/>
             <tei:div>
+              <tei:pb n="335" ed="1949 shabbat/shacharit/pesuqei_dezimrah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n359_medium.jpg"/>
               <tei:note type="instruction" xml:lang="en">Reader:</tei:note>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
@@ -647,10 +646,9 @@
               </tei:fs>
             </j:any>
           </j:conditional>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/pesuqei_dezimrah">
             <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">פסוקי דזמרה</tei:head>
             <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Pesukei Dezimrah</tei:head>
-            <tei:pb n="301" ed="1949 shabbat/shacharit/pesuqei_dezimrah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n325_medium.jpg"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hareini_mezammen"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:pesuqei_dezimrah/barukh_sheamar"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/hodu"/>
@@ -680,10 +678,9 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/vayyosha"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/az_yashir"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/ki_ladonai"/>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/pesuqei_dezimrah/nishmat">
               <tei:head xml:lang="he">נשמת</tei:head>
               <tei:head xml:lang="en">NISHMATH</tei:head>
-              <tei:pb n="331" ed="1949 shabbat/shacharit/pesuqei_dezimrah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n355_medium.jpg"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nishmat"/>
               <j:conditional xml:id="occurrence_13_occurrence_10_nishmat_reader_festival">
                 <tei:fs type="opensiddur:holiday-aggregate">
@@ -718,7 +715,7 @@
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:uvemaqhalot"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yishtabbach"/>
             </tei:div>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/pesuqei_dezimrah/kaddish">
               <j:conditional xml:id="occurrence_13_occurrence_12_shabbat_pesuqei_chatzi">
                 <tei:note type="instruction" xml:lang="en">With a minyan:</tei:note>
                 <tei:fs type="opensiddur:quorum">
@@ -736,8 +733,8 @@
               </j:declare>
               <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">חצי קדיש</tei:head>
               <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Half Kaddish</tei:head>
-              <tei:pb n="335" ed="1949 shabbat/shacharit/pesuqei_dezimrah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n359_medium.jpg"/>
               <tei:div>
+                <tei:pb n="335" ed="1949 shabbat/shacharit/pesuqei_dezimrah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n359_medium.jpg"/>
                 <tei:note type="instruction" xml:lang="en">Reader:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
@@ -764,7 +761,7 @@
               </j:any>
             </j:none>
           </j:conditional>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:chol/shacharit/shema">
             <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">קְרִיאַת שְׁמַע וּבִרְכוֹתֶיהָ</tei:head>
             <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Shema and its blessings</tei:head>
             <j:declare xml:id="occurrence_14_unit_service">
@@ -870,7 +867,7 @@
           <tei:div>
             <tei:head xml:lang="he">תפילת לחש</tei:head>
             <tei:head xml:lang="en">Silent Amidah</tei:head>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:chol/shacharit/amidah">
               <j:declare xml:id="occurrence_20_unit_service">
                 <tei:fs type="opensiddur:service-time">
                   <tei:f name="shaharit">
@@ -1191,7 +1188,7 @@
           <tei:div>
             <tei:head xml:lang="he">חזרת הש״ץ</tei:head>
             <tei:head xml:lang="en">Reader’s repetition</tei:head>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:chol/shacharit/amidah">
               <j:declare xml:id="occurrence_26_unit_service">
                 <tei:fs type="opensiddur:service-time">
                   <tei:f name="shaharit">
@@ -1517,7 +1514,7 @@
           <tei:div>
             <tei:head xml:lang="he">תפילת לחש</tei:head>
             <tei:head xml:lang="en">Silent Amidah</tei:head>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/amidah">
               <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">תפילת העמידה לשבת</tei:head>
               <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">AMIDAH</tei:head>
               <tei:pb n="349" ed="1949 shabbat/shacharit/amidah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n373_medium.jpg"/>
@@ -1576,10 +1573,9 @@
                 </j:all>
               </j:conditional>
               <tei:note type="description" xml:lang="en">When the Reader repeats the Amidah, the following Kedushah is said:</tei:note>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/amidah/qedushah">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">קדושה</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">KEDUSHAH</tei:head>
-                <tei:pb n="351" ed="1949 shabbat/shacharit/amidah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n375_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shabbat_shacharit/neqaddesh"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/qadosh"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/az_beqol_raash"/>
@@ -1730,7 +1726,7 @@
                 </j:none>
               </j:conditional>
               <tei:note type="description" xml:lang="en">After the Amidah add the following meditation:</tei:note>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/amidah/meditation">
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/elohai_netzor/text"/>
               </tei:div>
               <j:endConditional target="#occurrence_31_shabbat_amidah_meditation"/>
@@ -1784,7 +1780,7 @@
           <tei:div>
             <tei:head xml:lang="he">חזרת הש״ץ</tei:head>
             <tei:head xml:lang="en">Reader’s repetition</tei:head>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/amidah">
               <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">תפילת העמידה לשבת</tei:head>
               <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">AMIDAH</tei:head>
               <tei:pb n="349" ed="1949 shabbat/shacharit/amidah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n373_medium.jpg"/>
@@ -1843,10 +1839,9 @@
                 </j:all>
               </j:conditional>
               <tei:note type="description" xml:lang="en">When the Reader repeats the Amidah, the following Kedushah is said:</tei:note>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/amidah/qedushah">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">קדושה</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">KEDUSHAH</tei:head>
-                <tei:pb n="351" ed="1949 shabbat/shacharit/amidah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n375_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shabbat_shacharit/neqaddesh"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/qadosh"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/az_beqol_raash"/>
@@ -1997,7 +1992,7 @@
                 </j:none>
               </j:conditional>
               <tei:note type="description" xml:lang="en">After the Amidah add the following meditation:</tei:note>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/amidah/meditation">
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/elohai_netzor/text"/>
               </tei:div>
               <j:endConditional target="#occurrence_36_shabbat_amidah_meditation"/>
@@ -2071,10 +2066,10 @@
           <tei:div>
             <tei:head xml:lang="he">תפילת לחש</tei:head>
             <tei:head xml:lang="en">Silent Amidah</tei:head>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/amidah">
               <tei:head xml:lang="he">עֲמִידָה לְשָׁלֹשׁ רְגָלִים</tei:head>
               <tei:head xml:lang="en">AMIDAH FOR FESTIVALS</tei:head>
-              <tei:pb n="585" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n609_medium.jpg"/>
+              <tei:pb n="585" ed="1949 shalosh_regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n609_medium.jpg"/>
               <j:declare xml:id="occurrence_40_festival_amidah_context">
                 <tei:fs type="opensiddur:holiday-aggregate">
                   <tei:f name="yom-tov">
@@ -2090,7 +2085,6 @@
                   </tei:f>
                 </tei:fs>
               </j:conditional>
-              <tei:pb n="585" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n609_medium.jpg"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/32/3"/>
               <j:endConditional target="#occurrence_40_festival_ki_shem"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai"/>
@@ -2105,7 +2099,6 @@
                   </tei:f>
                 </tei:fs>
               </j:conditional>
-              <tei:pb n="587" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n611_medium.jpg"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mashiv_haruach"/>
               <j:endConditional target="#occurrence_40_festival_rain"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mekhalkel_chayyim"/>
@@ -2132,12 +2125,10 @@
                   </tei:fs>
                 </j:all>
               </j:conditional>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/amidah/qedushah/shacharit">
                 <tei:head xml:lang="en">KEDUSHAH FOR SHAḤARITH</tei:head>
-                <tei:pb n="587" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n611_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shabbat_shacharit/neqaddesh"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/qadosh"/>
-                <tei:pb n="587" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n611_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/az_beqol_raash"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/barukh_kevod"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/mimeqomekha"/>
@@ -2166,15 +2157,13 @@
                   </tei:fs>
                 </j:all>
               </j:conditional>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/amidah/qedushah/minchah">
                 <tei:head xml:lang="en">KEDUSHAH FOR MINḤAH</tei:head>
-                <tei:pb n="589" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n613_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shabbat_shacharit/neqaddesh"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/qadosh"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/leummatam"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/barukh_kevod"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/uvedivrei"/>
-                <tei:pb n="589" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n613_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/yimlokh"/>
               </tei:div>
               <j:endConditional target="#occurrence_40_festival_qedushah_minchah"/>
@@ -2214,10 +2203,9 @@
               <tei:note type="description" xml:lang="en">In silent devotion:</tei:note>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/attah_qadosh"/>
               <j:endConditional target="#occurrence_40_festival_silent"/>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/amidah/qedushat_hayom">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">קדושת היום</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Sanctification of the festival</tei:head>
-                <tei:pb n="589" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n613_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/attah_vechartanu_mikol"/>
                 <j:conditional xml:id="occurrence_40_occurrence_39_festival_vattodienu">
                   <tei:note type="instruction" xml:lang="en">On Saturday night:</tei:note>
@@ -2278,7 +2266,6 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/shemini"/>
                 <j:endConditional target="#occurrence_40_occurrence_39_festival_amidah_shemini"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/miqra"/>
-                <tei:pb n="591" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n615_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yaaleh_veyavo/eloheinu_velohei"/>
                 <j:conditional xml:id="occurrence_40_occurrence_39_festival_yaaleh_pesach">
                   <tei:note type="instruction" xml:lang="en">Pesaḥ</tei:note>
@@ -2323,7 +2310,6 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/zokhrenu"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/vehassienu_hashem_eloheinu"/>
               </tei:div>
-              <tei:pb n="593" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n617_medium.jpg"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/retzeh"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/vetechezeinah"/>
               <j:conditional xml:id="occurrence_40_festival_modim">
@@ -2341,10 +2327,8 @@
                 </j:all>
               </j:conditional>
               <tei:note type="description" xml:lang="en">When the Reader repeats the Amidah, the Congregation responds here by saying:</tei:note>
-              <tei:pb n="593" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n617_medium.jpg"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim_derabbanan"/>
               <j:endConditional target="#occurrence_40_festival_modim"/>
-              <tei:pb n="593" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n617_medium.jpg"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/veal_kullam"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha"/>
@@ -2370,7 +2354,6 @@
                 </j:all>
               </j:conditional>
               <tei:note type="description" xml:lang="en">Priestly blessing recited by the Reader:</tei:note>
-              <tei:pb n="595" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n619_medium.jpg"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/birkat_kohanim"/>
               <j:endConditional target="#occurrence_40_festival_kohanim"/>
               <j:conditional xml:id="occurrence_40_festival_sim_shalom">
@@ -2419,7 +2402,6 @@
               <tei:note type="description" xml:lang="en">After the Amidah add the following meditation:</tei:note>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/elohai"/>
               <j:endConditional target="#occurrence_40_festival_meditation"/>
-              <tei:pb n="597" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n621_medium.jpg"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/>
               <j:endDeclare target="#occurrence_40_festival_amidah_context"/>
             </tei:div>
@@ -2471,10 +2453,10 @@
           <tei:div>
             <tei:head xml:lang="he">חזרת הש״ץ</tei:head>
             <tei:head xml:lang="en">Reader’s repetition</tei:head>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/amidah">
               <tei:head xml:lang="he">עֲמִידָה לְשָׁלֹשׁ רְגָלִים</tei:head>
               <tei:head xml:lang="en">AMIDAH FOR FESTIVALS</tei:head>
-              <tei:pb n="585" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n609_medium.jpg"/>
+              <tei:pb n="585" ed="1949 shalosh_regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n609_medium.jpg"/>
               <j:declare xml:id="occurrence_44_festival_amidah_context">
                 <tei:fs type="opensiddur:holiday-aggregate">
                   <tei:f name="yom-tov">
@@ -2490,7 +2472,6 @@
                   </tei:f>
                 </tei:fs>
               </j:conditional>
-              <tei:pb n="585" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n609_medium.jpg"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/32/3"/>
               <j:endConditional target="#occurrence_44_festival_ki_shem"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai"/>
@@ -2505,7 +2486,6 @@
                   </tei:f>
                 </tei:fs>
               </j:conditional>
-              <tei:pb n="587" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n611_medium.jpg"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mashiv_haruach"/>
               <j:endConditional target="#occurrence_44_festival_rain"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mekhalkel_chayyim"/>
@@ -2532,12 +2512,10 @@
                   </tei:fs>
                 </j:all>
               </j:conditional>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/amidah/qedushah/shacharit">
                 <tei:head xml:lang="en">KEDUSHAH FOR SHAḤARITH</tei:head>
-                <tei:pb n="587" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n611_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shabbat_shacharit/neqaddesh"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/qadosh"/>
-                <tei:pb n="587" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n611_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/az_beqol_raash"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/barukh_kevod"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/mimeqomekha"/>
@@ -2566,15 +2544,13 @@
                   </tei:fs>
                 </j:all>
               </j:conditional>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/amidah/qedushah/minchah">
                 <tei:head xml:lang="en">KEDUSHAH FOR MINḤAH</tei:head>
-                <tei:pb n="589" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n613_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shabbat_shacharit/neqaddesh"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/qadosh"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/leummatam"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/barukh_kevod"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/uvedivrei"/>
-                <tei:pb n="589" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n613_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/yimlokh"/>
               </tei:div>
               <j:endConditional target="#occurrence_44_festival_qedushah_minchah"/>
@@ -2614,10 +2590,9 @@
               <tei:note type="description" xml:lang="en">In silent devotion:</tei:note>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/attah_qadosh"/>
               <j:endConditional target="#occurrence_44_festival_silent"/>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/amidah/qedushat_hayom">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">קדושת היום</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Sanctification of the festival</tei:head>
-                <tei:pb n="589" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n613_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/attah_vechartanu_mikol"/>
                 <j:conditional xml:id="occurrence_44_occurrence_43_festival_vattodienu">
                   <tei:note type="instruction" xml:lang="en">On Saturday night:</tei:note>
@@ -2678,7 +2653,6 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/shemini"/>
                 <j:endConditional target="#occurrence_44_occurrence_43_festival_amidah_shemini"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/miqra"/>
-                <tei:pb n="591" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n615_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yaaleh_veyavo/eloheinu_velohei"/>
                 <j:conditional xml:id="occurrence_44_occurrence_43_festival_yaaleh_pesach">
                   <tei:note type="instruction" xml:lang="en">Pesaḥ</tei:note>
@@ -2723,7 +2697,6 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/zokhrenu"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/vehassienu_hashem_eloheinu"/>
               </tei:div>
-              <tei:pb n="593" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n617_medium.jpg"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/retzeh"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/vetechezeinah"/>
               <j:conditional xml:id="occurrence_44_festival_modim">
@@ -2741,10 +2714,8 @@
                 </j:all>
               </j:conditional>
               <tei:note type="description" xml:lang="en">When the Reader repeats the Amidah, the Congregation responds here by saying:</tei:note>
-              <tei:pb n="593" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n617_medium.jpg"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim_derabbanan"/>
               <j:endConditional target="#occurrence_44_festival_modim"/>
-              <tei:pb n="593" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n617_medium.jpg"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/veal_kullam"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha"/>
@@ -2770,7 +2741,6 @@
                 </j:all>
               </j:conditional>
               <tei:note type="description" xml:lang="en">Priestly blessing recited by the Reader:</tei:note>
-              <tei:pb n="595" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n619_medium.jpg"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/birkat_kohanim"/>
               <j:endConditional target="#occurrence_44_festival_kohanim"/>
               <j:conditional xml:id="occurrence_44_festival_sim_shalom">
@@ -2819,7 +2789,6 @@
               <tei:note type="description" xml:lang="en">After the Amidah add the following meditation:</tei:note>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/elohai"/>
               <j:endConditional target="#occurrence_44_festival_meditation"/>
-              <tei:pb n="597" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n621_medium.jpg"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/>
               <j:endDeclare target="#occurrence_44_festival_amidah_context"/>
             </tei:div>
@@ -2843,7 +2812,7 @@
               </j:any>
             </j:none>
           </j:conditional>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:chol/shacharit/avinu_malkenu">
             <j:declare xml:id="occurrence_45_unit_service">
               <tei:fs type="opensiddur:service-time">
                 <tei:f name="shaharit">
@@ -2900,7 +2869,7 @@
             <j:endConditional target="#occurrence_45_avinu_occasion"/>
             <j:endDeclare target="#occurrence_45_unit_service"/>
           </tei:div>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:chol/shacharit/tachanun">
             <j:declare xml:id="occurrence_46_unit_service">
               <tei:fs type="opensiddur:service-time">
                 <tei:f name="shaharit">
@@ -3075,7 +3044,6 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tachanun/rachum"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/tachanun/psalm6"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tachanun/shomer_yisrael"/>
-            <tei:pb n="105" ed="1949 chol/shacharit/tachanun" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n129_medium.jpg"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tachanun/shomer_goy_echad"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tachanun/shomer_goy_qadosh"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tachanun/mitratzeh"/>
@@ -3237,7 +3205,6 @@
             <tei:milestone unit="section"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tachanun/adonai_elohei"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tachanun/habbet_mishamayim"/>
-            <tei:pb n="115" ed="1949 chol/shacharit/tachanun" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n139_medium.jpg"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tachanun/uvekhol"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tachanun/zarim"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tachanun/anna_shuv"/>
@@ -3249,7 +3216,6 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tachanun/adonai_elohei"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tachanun/shomer_yisrael"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tachanun/shomer_goy_echad"/>
-            <tei:pb n="117" ed="1949 chol/shacharit/tachanun" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n141_medium.jpg"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tachanun/shomer_goy_qadosh"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tachanun/mitratzeh"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/tachanun/vaanachnu"/>
@@ -3286,7 +3252,6 @@
                 </tei:f>
               </tei:fs>
             </j:conditional>
-            <tei:pb n="677" ed="1949 sukkot rites" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n701_medium.jpg"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shehecheyanu"/>
             <j:endConditional target="#occurrence_47_festival_sukkot_first_use"/>
           </tei:div>
@@ -3298,7 +3263,7 @@
               </tei:f>
             </tei:fs>
           </j:conditional>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:hosafot/hallel">
             <j:conditional xml:id="occurrence_56_hallel_occasion">
               <tei:note type="instruction" xml:lang="en">On Hallel occasions, except in a house of mourning during shiv‘ah:</tei:note>
               <j:all>
@@ -3386,7 +3351,7 @@
               </tei:div>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hallel/yehallelukha"/>
             </tei:div>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:hosafot/hallel/kaddish">
               <j:conditional xml:id="occurrence_56_occurrence_55_hallel_minyan">
                 <tei:note type="instruction" xml:lang="en">When a minyan holds service:</tei:note>
                 <tei:fs type="opensiddur:quorum">
@@ -3513,7 +3478,7 @@
               </j:any>
             </j:none>
           </j:conditional>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:chol/shacharit/kaddish_after_tachanun">
             <tei:pb n="117" ed="1949 chol/shacharit/kaddish_after_tachanun" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n141_medium.jpg"/>
             <j:conditional xml:id="occurrence_58_kaddish_after_tachanun_minyan">
               <tei:note type="instruction" xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">When a minyan holds service:</tei:note>
@@ -3531,6 +3496,7 @@
               </tei:fs>
             </j:declare>
             <tei:div>
+              <tei:pb n="335" ed="1949 shabbat/shacharit/pesuqei_dezimrah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n359_medium.jpg"/>
               <tei:note type="instruction" xml:lang="en">Reader:</tei:note>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
@@ -3752,7 +3718,8 @@
               </j:none>
             </j:all>
           </j:conditional>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/torah/opening">
+            <tei:pb n="361" ed="1949 shabbat/shacharit/torah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n385_medium.jpg"/>
             <j:conditional xml:id="occurrence_70_shabbat_torah_public_opening">
               <tei:note type="instruction" xml:lang="en">When a minyan holds service:</tei:note>
               <tei:fs type="opensiddur:quorum">
@@ -3775,7 +3742,7 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ein_kamokha"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:av_harachamim/heitivah"/>
             <tei:note type="instruction" xml:lang="en">The ark is opened. Reader and Congregation:</tei:note>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/torah/opening/vayehi">
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/vayehi_binsoa"/>
             </tei:div>
             <j:conditional xml:id="occurrence_70_shabbat_torah_festival_opening">
@@ -3804,7 +3771,7 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:echad_eloheinu"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:gaddelu_ladonai_itti"/>
             <tei:note type="instruction" xml:lang="en">Congregation:</tei:note>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/torah/opening/lekha">
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/lekha_adonai"/>
             </tei:div>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hakol"/>
@@ -3887,7 +3854,7 @@
               </j:any>
             </j:none>
           </j:conditional>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:chol/shacharit/torah_intro">
             <j:declare xml:id="occurrence_71_unit_service">
               <tei:fs type="opensiddur:service-time">
                 <tei:f name="shaharit">
@@ -3999,7 +3966,7 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:av_harachamim/hu_yerachem"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/vetiggaleh"/>
           <j:endConditional target="#expanded_condition_2426"/>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/torah/reading">
             <j:conditional xml:id="occurrence_72_shabbat_torah_public_reading">
               <tei:note type="instruction" xml:lang="en">When a minyan holds service:</tei:note>
               <tei:fs type="opensiddur:quorum">
@@ -4019,12 +3986,12 @@
             <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Torah reading and blessings</tei:head>
             <tei:pb n="369" ed="1949 shabbat/shacharit/torah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n393_medium.jpg"/>
             <tei:note type="instruction" xml:lang="en">Congregation and Reader:</tei:note>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/torah/reading/veattem">
               <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/4/4"/>
             </tei:div>
             <tei:note type="instruction" xml:lang="en">The person called to the Torah recites:</tei:note>
             <tei:note type="instruction" xml:lang="en">He repeats the response and continues:</tei:note>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/torah/reading/blessings">
               <j:conditional xml:id="occurrence_72_expanded_condition_2418">
                 <tei:fs type="opensiddur:holiday">
                   <tei:f name="shavuot">
@@ -4032,7 +3999,7 @@
                   </tei:f>
                 </tei:fs>
               </j:conditional>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/aqdamut">
                 <j:conditional xml:id="occurrence_72_occurrence_68_festival_omer_aqdamut_shavuot">
                   <tei:note type="instruction" xml:lang="en">Chanted on the first day of Shavuoth before the reading of the Torah</tei:note>
                   <tei:fs type="opensiddur:holiday">
@@ -4078,7 +4045,7 @@
             <tei:div>
               <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">בִּרְכַת הַגּוֹמֵל</tei:head>
               <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">THANKSGIVING</tei:head>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/torah/reading/hagomel">
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hagomel"/>
               </tei:div>
             </tei:div>
@@ -4202,6 +4169,7 @@
             <j:endConditional target="#occurrence_72_shabbat_torah_mi_sick_woman"/>
             <tei:note type="instruction" xml:lang="en">After the reading of the Torah, the Reader recites:</tei:note>
             <tei:div>
+              <tei:pb n="335" ed="1949 shabbat/shacharit/pesuqei_dezimrah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n359_medium.jpg"/>
               <tei:note type="instruction" xml:lang="en">Reader:</tei:note>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
@@ -4228,7 +4196,7 @@
             <tei:note type="instruction" xml:lang="en">The maftir reading is not in this volume: read it from a humash.</tei:note>
             <j:endConditional target="#occurrence_72_expanded_readings_6"/>
             <tei:note type="instruction" xml:lang="en">The Torah is raised, and the Congregation recites:</tei:note>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/torah/reading/vezot">
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/vezot_hatorah"/>
             </tei:div>
             <j:endDeclare target="#occurrence_72_shabbat_torah_public_reading_public_context"/>
@@ -4255,7 +4223,7 @@
               </tei:fs>
             </j:any>
           </j:conditional>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/torah/haftarah">
             <j:conditional xml:id="occurrence_73_shabbat_torah_public_haftarah">
               <tei:note type="instruction" xml:lang="en">When a minyan holds service:</tei:note>
               <tei:fs type="opensiddur:quorum">
@@ -4376,7 +4344,7 @@
               </tei:fs>
             </j:any>
           </j:conditional>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/torah/yequm_purqan">
             <j:conditional xml:id="occurrence_74_shabbat_torah_yequm_shabbat">
               <tei:note type="instruction" xml:lang="en">The following three paragraphs are recited on Sabbaths only.</tei:note>
               <tei:fs type="opensiddur:holiday-aggregate">
@@ -4387,7 +4355,6 @@
             </j:conditional>
             <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">יקום פורקן</tei:head>
             <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Yekum Purkan</tei:head>
-            <tei:pb n="377" ed="1949 shabbat/shacharit/torah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n401_medium.jpg"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yequm_purqan/scholars"/>
             <j:conditional xml:id="occurrence_74_shabbat_torah_yequm_public">
               <tei:note type="instruction" xml:lang="en">When praying in private, omit the following two paragraphs:</tei:note>
@@ -4425,7 +4392,7 @@
               </tei:fs>
             </j:any>
           </j:conditional>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/torah/government">
             <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">תפילה בשלומה של מלכות</tei:head>
             <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Prayer for the Government</tei:head>
             <tei:pb n="379" ed="1949 shabbat/shacharit/torah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n403_medium.jpg"/>
@@ -4447,7 +4414,7 @@
               </tei:fs>
             </j:any>
           </j:conditional>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/torah/month">
             <j:conditional xml:id="occurrence_76_shabbat_torah_month">
               <tei:note type="instruction" xml:lang="en">Recited on the Sabbath preceding Rosh Ḥodesh:</tei:note>
               <j:all>
@@ -4465,7 +4432,6 @@
             </j:conditional>
             <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">ברכת החודש</tei:head>
             <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Blessing of the New Month</tei:head>
-            <tei:pb n="381" ed="1949 shabbat/shacharit/torah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n405_medium.jpg"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hachodesh/yehi_ratzon"/>
             <tei:note type="instruction" xml:lang="en">The Reader takes the Torah and recites:</tei:note>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hachodesh/mi_sheasah"/>
@@ -4490,7 +4456,7 @@
               </tei:fs>
             </j:any>
           </j:conditional>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/torah/memorial">
             <j:conditional xml:id="occurrence_77_shabbat_torah_memorial">
               <tei:note type="instruction" xml:lang="en">Omitted on festivals, on Sabbaths occurring on Rosh Ḥodesh, and on all distinguished Sabbaths such as Parashath Shekalim.</tei:note>
               <j:all>
@@ -4560,7 +4526,6 @@
             </j:conditional>
             <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">הזכרת נשמות הקדושים</tei:head>
             <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Commemoration of Martyrs</tei:head>
-            <tei:pb n="383" ed="1949 shabbat/shacharit/torah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n407_medium.jpg"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:av_harachamim/shokhen_meromim"/>
             <j:endConditional target="#occurrence_77_shabbat_torah_memorial"/>
           </tei:div>
@@ -4579,7 +4544,7 @@
               </tei:fs>
             </j:any>
           </j:conditional>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:hosafot/yizkor">
             <j:conditional xml:id="occurrence_81_festival_yizkor_occasion">
               <j:any>
                 <tei:fs type="opensiddur:holiday">
@@ -4636,7 +4601,7 @@
               <tei:head>הַזְכָּרַת נְשָׁמוֹת</tei:head>
               <tei:head>MEMORIAL SERVICE</tei:head>
               <tei:note type="instruction" xml:lang="en">Conducted on Yom Kippur and Shemini Atsereth, on the last day of Pesaḥ and the second day of Shavuoth</tei:note>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:hosafot/yizkor/opening">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">פסוקי פתיחה</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Opening verses</tei:head>
                 <tei:note type="instruction" xml:lang="en">Responsively</tei:note>
@@ -4649,7 +4614,7 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yizkor/opening/psalms_73_26"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yizkor/opening/ecclesiastes_12_7"/>
               </tei:div>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:hosafot/yizkor/psalm91">
                 <tei:head>תהלים צא</tei:head>
                 <tei:head>Psalm 91</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yizkor/psalms_91_1"/>
@@ -4736,10 +4701,9 @@
             </tei:div>
             <j:endConditional target="#occurrence_81_festival_yizkor_occasion"/>
           </tei:div>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/torah/ashrei">
             <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">אשרי</tei:head>
             <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Ashrei</tei:head>
-            <tei:pb n="383" ed="1949 shabbat/shacharit/torah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n407_medium.jpg"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ashrei"/>
           </tei:div>
           <j:endConditional target="#expanded_condition_2432"/>
@@ -4761,7 +4725,7 @@
           </j:conditional>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yehi_ratzon_milifnei_avinu"/>
           <j:endConditional target="#expanded_condition_2433"/>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/torah/return">
             <j:conditional xml:id="occurrence_83_shabbat_torah_public_return">
               <tei:note type="instruction" xml:lang="en">When a minyan holds service:</tei:note>
               <tei:fs type="opensiddur:quorum">
@@ -4809,12 +4773,12 @@
                 </j:none>
               </j:all>
             </j:conditional>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/torah/return/psalm24">
               <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/24"/>
             </tei:div>
             <j:endConditional target="#occurrence_83_shabbat_torah_psalm24"/>
             <tei:note type="instruction" xml:lang="en">While the Torah is being placed in the ark:</tei:note>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/torah/return/uvenuchoh">
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/uvenuchoh"/>
             </tei:div>
             <j:endDeclare target="#occurrence_83_shabbat_torah_public_return_public_context"/>
@@ -4828,7 +4792,7 @@
               </tei:f>
             </tei:fs>
           </j:conditional>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:purim">
             <tei:head>לְפוּרִים</tei:head>
             <tei:head>FOR PURIM</tei:head>
             <tei:note type="instruction" xml:lang="en">Before the reading of the Megillah:</tei:note>
@@ -4899,7 +4863,7 @@
               </j:any>
             </j:none>
           </j:conditional>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:chol/shacharit/conclusion">
             <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">סיום תפילת שחרית</tei:head>
             <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Conclusion of the morning service</tei:head>
             <j:declare xml:id="occurrence_87_unit_service">
@@ -4932,7 +4896,6 @@
                 </tei:f>
               </tei:fs>
             </j:declare>
-            <tei:pb n="127" ed="1949 chol/shacharit/conclusion" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n151_medium.jpg"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ashrei"/>
             <tei:pb n="131" ed="1949 chol/shacharit/conclusion" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n155_medium.jpg"/>
             <j:conditional xml:id="occurrence_87_psalm20">
@@ -5014,7 +4977,6 @@
             </j:declare>
             <tei:note type="description" xml:lang="en">Reader:</tei:note>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/>
-            <tei:pb n="135" ed="1949 chol/shacharit/conclusion" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n159_medium.jpg"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitbarakh"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/titqabbal"/>
@@ -5056,7 +5018,7 @@
               </tei:fs>
             </j:any>
           </j:conditional>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/kaddish_before_musaf">
             <j:conditional xml:id="occurrence_89_shabbat_torah_final_kaddish">
               <tei:fs type="opensiddur:quorum">
                 <tei:f name="minyan">
@@ -5076,6 +5038,7 @@
             <tei:pb n="389" ed="1949 shabbat/shacharit/torah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n413_medium.jpg"/>
             <tei:note type="description" xml:lang="en">Reader, when a minyan holds service:</tei:note>
             <tei:div>
+              <tei:pb n="335" ed="1949 shabbat/shacharit/pesuqei_dezimrah" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n359_medium.jpg"/>
               <tei:note type="instruction" xml:lang="en">Reader:</tei:note>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
@@ -5231,7 +5194,7 @@
             <tei:div>
               <tei:head xml:lang="he">תפילת לחש</tei:head>
               <tei:head xml:lang="en">Silent Amidah</tei:head>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/amidah">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">עמידה למוסף</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Musaf Amidah</tei:head>
                 <tei:pb n="391" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n415_medium.jpg"/>
@@ -5291,16 +5254,14 @@
                   </j:all>
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">When the Reader repeats the Amidah, the following Kedushah is said:</tei:note>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/amidah/qedushah">
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">קדושה</tei:head>
                   <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">KEDUSHAH</tei:head>
-                  <tei:pb n="393" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n417_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/naaritz"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/qadosh"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/kevodo"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/barukh_kevod"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/mimeqomo"/>
-                  <tei:pb n="393" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n417_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/shema_yisrael"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/hu"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/ani"/>
@@ -5361,10 +5322,9 @@
                     </tei:fs>
                   </j:none>
                 </j:conditional>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/amidah/ordinary">
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">תכנת שבת</tei:head>
                   <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Ordinary Sabbath blessing</tei:head>
-                  <tei:pb n="395" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n419_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/tiqqanta_shabbat"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/28/9"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/28/10"/>
@@ -5380,16 +5340,14 @@
                     </tei:f>
                   </tei:fs>
                 </j:conditional>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/amidah/rosh_chodesh">
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">אתה יצרת</tei:head>
                   <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Sabbath–Rosh Hodesh blessing</tei:head>
-                  <tei:pb n="397" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n421_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/attah_yatzarta"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/28/9"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/28/10"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/28/11"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
-                  <tei:pb n="399" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n423_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yismechu_vemalkhutekha"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/retzeh_vechaddesh"/>
                 </tei:div>
@@ -5471,7 +5429,7 @@
                   </j:none>
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">After the Amidah add the following meditation:</tei:note>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/amidah/meditation">
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/elohai_netzor/text"/>
                 </tei:div>
                 <j:endConditional target="#occurrence_95_shabbat_musaf_meditation"/>
@@ -5525,7 +5483,7 @@
             <tei:div>
               <tei:head xml:lang="he">חזרת הש״ץ</tei:head>
               <tei:head xml:lang="en">Reader’s repetition</tei:head>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/amidah">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">עמידה למוסף</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Musaf Amidah</tei:head>
                 <tei:pb n="391" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n415_medium.jpg"/>
@@ -5585,16 +5543,14 @@
                   </j:all>
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">When the Reader repeats the Amidah, the following Kedushah is said:</tei:note>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/amidah/qedushah">
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">קדושה</tei:head>
                   <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">KEDUSHAH</tei:head>
-                  <tei:pb n="393" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n417_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/naaritz"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/qadosh"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/kevodo"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/barukh_kevod"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/mimeqomo"/>
-                  <tei:pb n="393" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n417_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/shema_yisrael"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/hu"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/ani"/>
@@ -5655,10 +5611,9 @@
                     </tei:fs>
                   </j:none>
                 </j:conditional>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/amidah/ordinary">
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">תכנת שבת</tei:head>
                   <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Ordinary Sabbath blessing</tei:head>
-                  <tei:pb n="395" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n419_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/tiqqanta_shabbat"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/28/9"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/28/10"/>
@@ -5674,16 +5629,14 @@
                     </tei:f>
                   </tei:fs>
                 </j:conditional>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/amidah/rosh_chodesh">
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">אתה יצרת</tei:head>
                   <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Sabbath–Rosh Hodesh blessing</tei:head>
-                  <tei:pb n="397" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n421_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/attah_yatzarta"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/28/9"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/28/10"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/28/11"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
-                  <tei:pb n="399" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n423_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yismechu_vemalkhutekha"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/retzeh_vechaddesh"/>
                 </tei:div>
@@ -5765,7 +5718,7 @@
                   </j:none>
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">After the Amidah add the following meditation:</tei:note>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/amidah/meditation">
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/elohai_netzor/text"/>
                 </tei:div>
                 <j:endConditional target="#occurrence_101_shabbat_musaf_meditation"/>
@@ -5846,12 +5799,10 @@
             <tei:div>
               <tei:head xml:lang="he">תפילת לחש</tei:head>
               <tei:head xml:lang="en">Silent Amidah</tei:head>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/amidah">
                 <tei:head>מוּסָף לְשָׁלֹשׁ רְגָלִים</tei:head>
                 <tei:head>MUSAF FOR FESTIVALS</tei:head>
-                <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/32/3"/>
-                <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai"/>
                 <j:conditional xml:id="occurrence_111_festival_musaf_tal">
                   <tei:note type="instruction" xml:lang="en">On the first day of Pesaḥ, during the Reader’s repetition:</tei:note>
@@ -5880,15 +5831,11 @@
                   <tei:head>PRAYER FOR DEW</tei:head>
                   <tei:note type="instruction" xml:lang="en">Chanted on the first day of Pesaḥ during Musaf</tei:note>
                   <tei:note type="instruction" xml:lang="en">Reader:</tei:note>
-                  <tei:pb n="633" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n657_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_geshem/avot"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_tal/bereshuto"/>
-                  <tei:pb n="633" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n657_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_geshem/avot_close"/>
-                  <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_tal/tehomot"/>
-                  <tei:pb n="633" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n657_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_geshem/our_god"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_tal/1"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_tal/2"/>
@@ -5897,11 +5844,8 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_tal/5"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_tal/6"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_tal/close"/>
-                  <tei:pb n="635" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n659_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_geshem/blessing"/>
-                  <tei:pb n="635" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n659_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_geshem/life"/>
-                  <tei:pb n="635" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n659_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_geshem/plenty"/>
                 </tei:div>
                 <j:endConditional target="#occurrence_111_festival_musaf_tal"/>
@@ -5937,7 +5881,6 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_geshem/avot"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_geshem/af_beri"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_geshem/avot_close"/>
-                  <tei:pb n="697" ed="1949 sukkot rites" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n721_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_geshem/yatriach"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_geshem/our_god"/>
@@ -6014,11 +5957,8 @@
                     </j:any>
                   </j:none>
                 </j:conditional>
-                <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/barukh_attah"/>
-                <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/magen_avraham"/>
-                <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
                 <j:conditional xml:id="occurrence_111_festival_musaf_rain">
                   <tei:note type="instruction" xml:lang="en">On Shemini Atsereth and Simḥath Torah add:</tei:note>
@@ -6028,11 +5968,9 @@
                     </tei:f>
                   </tei:fs>
                 </j:conditional>
-                <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mashiv_haruach"/>
                 <j:endConditional target="#occurrence_111_festival_musaf_rain"/>
                 <j:endConditional target="#occurrence_111_festival_musaf_ordinary_opening"/>
-                <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mekhalkel_chayyim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mechayyeh_hametim"/>
                 <j:conditional xml:id="occurrence_111_festival_musaf_qedushah_major">
@@ -6088,30 +6026,20 @@
                     </j:any>
                   </j:all>
                 </j:conditional>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/amidah/qedushah/major">
                   <tei:head>קדושה לימים טובים</tei:head>
                   <tei:head>KEDUSHAH FOR MAJOR FESTIVALS</tei:head>
-                  <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/naaritz"/>
-                  <tei:pb n="611" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n635_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/qadosh"/>
-                  <tei:pb n="611" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n635_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/kevodo"/>
-                  <tei:pb n="611" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n635_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/barukh_kevod"/>
-                  <tei:pb n="611" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n635_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/mimeqomo"/>
-                  <tei:pb n="611" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n635_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/shema_yisrael"/>
-                  <tei:pb n="611" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n635_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/hu"/>
-                  <tei:pb n="611" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n635_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/ani"/>
                   <tei:note type="instruction" xml:lang="en">Reader:</tei:note>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/addir_adirenu"/>
-                  <tei:pb n="611" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n635_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/uvedivrei"/>
-                  <tei:pb n="611" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n635_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/yimlokh"/>
                 </tei:div>
                 <j:endConditional target="#occurrence_111_festival_musaf_qedushah_major"/>
@@ -6144,19 +6072,14 @@
                     </j:none>
                   </j:all>
                 </j:conditional>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/amidah/qedushah/chol_hamoed">
                   <tei:head>קדושה לחול המועד</tei:head>
                   <tei:head>KEDUSHAH FOR ḤOL HA-MO‘ED</tei:head>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shabbat_shacharit/neqaddesh"/>
-                  <tei:pb n="611" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n635_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/qadosh"/>
-                  <tei:pb n="611" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n635_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/leummatam"/>
-                  <tei:pb n="613" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n637_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/barukh_kevod"/>
-                  <tei:pb n="613" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n637_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/uvedivrei"/>
-                  <tei:pb n="613" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n637_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/yimlokh"/>
                 </tei:div>
                 <j:endConditional target="#occurrence_111_festival_musaf_qedushah_chol"/>
@@ -6196,12 +6119,10 @@
                 <tei:note type="description" xml:lang="en">In silent devotion:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/attah_qadosh"/>
                 <j:endConditional target="#occurrence_111_festival_musaf_attah_qadosh"/>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/amidah/qedushat_hayom">
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">קדושת היום</tei:head>
                   <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Sanctification of the festival</tei:head>
-                  <tei:pb n="613" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n637_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/attah_vechartanu_mikol"/>
-                  <tei:pb n="613" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n637_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/vattitten"/>
                   <j:conditional xml:id="occurrence_111_occurrence_107_festival_musaf_amidahpesach">
                     <tei:note type="instruction" xml:lang="en">Pesaḥ</tei:note>
@@ -6243,7 +6164,6 @@
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/shemini"/>
                   <j:endConditional target="#occurrence_111_occurrence_107_festival_musaf_amidahshemini"/>
-                  <tei:pb n="613" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n637_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/miqra"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/umippenei"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/avinu_malkenu"/>
@@ -6289,7 +6209,7 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/musaf_shemini"/>
                   <j:endConditional target="#occurrence_111_occurrence_107_festival_musaf_musafshemini"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/naaseh"/>
-                  <tei:div>
+                  <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/amidah/offerings">
                     <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">קרבנות המועדים</tei:head>
                     <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Festival offerings</tei:head>
                     <j:conditional xml:id="occurrence_111_occurrence_107_occurrence_106_festival_musaf_shabbat_offering">
@@ -6442,7 +6362,6 @@
                         </tei:f>
                       </tei:fs>
                     </j:conditional>
-                    <tei:pb n="619" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n643_medium.jpg"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
                     <j:endConditional target="#occurrence_111_occurrence_107_occurrence_106_festival_musaf_repeat_3"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/sukkot_day3"/>
@@ -6479,7 +6398,6 @@
                         </tei:fs>
                       </j:all>
                     </j:conditional>
-                    <tei:pb n="617" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n641_medium.jpg"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/sukkot_day3"/>
                     <j:conditional xml:id="occurrence_111_occurrence_107_occurrence_106_festival_musaf_repeat_4">
                       <tei:note type="instruction" xml:lang="en">Some recite this after each day’s offering:</tei:note>
@@ -6489,7 +6407,6 @@
                         </tei:f>
                       </tei:fs>
                     </j:conditional>
-                    <tei:pb n="619" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n643_medium.jpg"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
                     <j:endConditional target="#occurrence_111_occurrence_107_occurrence_106_festival_musaf_repeat_4"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/sukkot_day4"/>
@@ -6526,7 +6443,6 @@
                         </tei:fs>
                       </j:all>
                     </j:conditional>
-                    <tei:pb n="619" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n643_medium.jpg"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/sukkot_day4"/>
                     <j:conditional xml:id="occurrence_111_occurrence_107_occurrence_106_festival_musaf_repeat_5">
                       <tei:note type="instruction" xml:lang="en">Some recite this after each day’s offering:</tei:note>
@@ -6536,7 +6452,6 @@
                         </tei:f>
                       </tei:fs>
                     </j:conditional>
-                    <tei:pb n="619" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n643_medium.jpg"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
                     <j:endConditional target="#occurrence_111_occurrence_107_occurrence_106_festival_musaf_repeat_5"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/sukkot_day5"/>
@@ -6573,7 +6488,6 @@
                         </tei:fs>
                       </j:all>
                     </j:conditional>
-                    <tei:pb n="619" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n643_medium.jpg"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/sukkot_day5"/>
                     <j:conditional xml:id="occurrence_111_occurrence_107_occurrence_106_festival_musaf_repeat_6">
                       <tei:note type="instruction" xml:lang="en">Some recite this after each day’s offering:</tei:note>
@@ -6583,7 +6497,6 @@
                         </tei:f>
                       </tei:fs>
                     </j:conditional>
-                    <tei:pb n="619" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n643_medium.jpg"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
                     <j:endConditional target="#occurrence_111_occurrence_107_occurrence_106_festival_musaf_repeat_6"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/sukkot_day6"/>
@@ -6620,7 +6533,6 @@
                         </tei:fs>
                       </j:all>
                     </j:conditional>
-                    <tei:pb n="619" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n643_medium.jpg"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/sukkot_day6"/>
                     <j:conditional xml:id="occurrence_111_occurrence_107_occurrence_106_festival_musaf_repeat_7">
                       <tei:note type="instruction" xml:lang="en">Some recite this after each day’s offering:</tei:note>
@@ -6630,7 +6542,6 @@
                         </tei:f>
                       </tei:fs>
                     </j:conditional>
-                    <tei:pb n="619" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n643_medium.jpg"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
                     <j:endConditional target="#occurrence_111_occurrence_107_occurrence_106_festival_musaf_repeat_7"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/sukkot_day7"/>
@@ -6645,7 +6556,6 @@
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/text/shemini_offering"/>
                     <j:endConditional target="#occurrence_111_occurrence_107_occurrence_106_festival_musaf_shemini_offer"/>
-                    <tei:pb n="619" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n643_medium.jpg"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
                   </tei:div>
                   <j:conditional xml:id="occurrence_111_occurrence_107_festival_musaf_yismechu">
@@ -6656,15 +6566,12 @@
                       </tei:f>
                     </tei:fs>
                   </j:conditional>
-                  <tei:pb n="621" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n645_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yismechu_vemalkhutekha"/>
                   <j:endConditional target="#occurrence_111_occurrence_107_festival_musaf_yismechu"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/melekh_rachaman"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/text/shalosh_peamim"/>
-                  <tei:pb n="621" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n645_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/vehassienu_hashem_eloheinu"/>
                 </tei:div>
-                <tei:pb n="621" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n645_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/retzeh"/>
                 <j:conditional xml:id="occurrence_111_festival_musaf_duchen_retzeh">
                   <tei:note type="instruction" xml:lang="en">When the Kohanim bless the congregation:</tei:note>
@@ -6688,7 +6595,7 @@
                     </tei:fs>
                   </j:all>
                 </j:conditional>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/birkat_kohanim/avodah">
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">ותערב</tei:head>
                   <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">The priestly blessing: conclusion of Retzeh</tei:head>
                   <tei:note type="instruction" xml:lang="en">Congregation:</tei:note>
@@ -6723,7 +6630,7 @@
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/vetechezeinah"/>
                 <j:endConditional target="#occurrence_111_festival_musaf_ordinary_retzeh"/>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/amidah/hodaah">
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">הודאה</tei:head>
                   <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Thanksgiving</tei:head>
                   <j:conditional xml:id="occurrence_111_occurrence_109_festival_musaf_modim">
@@ -6741,10 +6648,8 @@
                     </j:all>
                   </j:conditional>
                   <tei:note type="description" xml:lang="en">When the Reader repeats the Amidah, the Congregation responds here by saying:</tei:note>
-                  <tei:pb n="623" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n647_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/rosh_hashanah/modim_derabbanan"/>
                   <j:endConditional target="#occurrence_111_occurrence_109_festival_musaf_modim"/>
-                  <tei:pb n="623" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n647_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/veal_kullam"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha"/>
@@ -6771,7 +6676,7 @@
                     </tei:fs>
                   </j:all>
                 </j:conditional>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/birkat_kohanim">
                   <tei:head>בִּרְכַּת כֹּהֲנִים</tei:head>
                   <tei:head>THE PRIESTLY BLESSING</tei:head>
                   <tei:note type="instruction" xml:lang="en">Congregation:</tei:note>
@@ -6828,10 +6733,8 @@
                   </j:all>
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">Priestly blessing recited by the Reader:</tei:note>
-                <tei:pb n="623" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n647_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/birkat_kohanim"/>
                 <j:endConditional target="#occurrence_111_festival_musaf_reader_blessing"/>
-                <tei:pb n="625" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n649_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/sim_shalom"/>
                 <j:conditional xml:id="occurrence_111_festival_musaf_meditation">
                   <j:none>
@@ -6852,7 +6755,6 @@
                 <tei:note type="description" xml:lang="en">After the Amidah add the following meditation:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/elohai_netzor"/>
                 <j:endConditional target="#occurrence_111_festival_musaf_meditation"/>
-                <tei:pb n="625" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n649_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/>
               </tei:div>
             </tei:div>
@@ -6903,12 +6805,10 @@
             <tei:div>
               <tei:head xml:lang="he">חזרת הש״ץ</tei:head>
               <tei:head xml:lang="en">Reader’s repetition</tei:head>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/amidah">
                 <tei:head>מוּסָף לְשָׁלֹשׁ רְגָלִים</tei:head>
                 <tei:head>MUSAF FOR FESTIVALS</tei:head>
-                <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/32/3"/>
-                <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai"/>
                 <j:conditional xml:id="occurrence_121_festival_musaf_tal">
                   <tei:note type="instruction" xml:lang="en">On the first day of Pesaḥ, during the Reader’s repetition:</tei:note>
@@ -6937,15 +6837,11 @@
                   <tei:head>PRAYER FOR DEW</tei:head>
                   <tei:note type="instruction" xml:lang="en">Chanted on the first day of Pesaḥ during Musaf</tei:note>
                   <tei:note type="instruction" xml:lang="en">Reader:</tei:note>
-                  <tei:pb n="633" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n657_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_geshem/avot"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_tal/bereshuto"/>
-                  <tei:pb n="633" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n657_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_geshem/avot_close"/>
-                  <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_tal/tehomot"/>
-                  <tei:pb n="633" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n657_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_geshem/our_god"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_tal/1"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_tal/2"/>
@@ -6954,11 +6850,8 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_tal/5"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_tal/6"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_tal/close"/>
-                  <tei:pb n="635" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n659_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_geshem/blessing"/>
-                  <tei:pb n="635" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n659_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_geshem/life"/>
-                  <tei:pb n="635" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n659_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_geshem/plenty"/>
                 </tei:div>
                 <j:endConditional target="#occurrence_121_festival_musaf_tal"/>
@@ -6994,7 +6887,6 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_geshem/avot"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_geshem/af_beri"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_geshem/avot_close"/>
-                  <tei:pb n="697" ed="1949 sukkot rites" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n721_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_geshem/yatriach"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tefillat_geshem/our_god"/>
@@ -7071,11 +6963,8 @@
                     </j:any>
                   </j:none>
                 </j:conditional>
-                <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/barukh_attah"/>
-                <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/magen_avraham"/>
-                <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
                 <j:conditional xml:id="occurrence_121_festival_musaf_rain">
                   <tei:note type="instruction" xml:lang="en">On Shemini Atsereth and Simḥath Torah add:</tei:note>
@@ -7085,11 +6974,9 @@
                     </tei:f>
                   </tei:fs>
                 </j:conditional>
-                <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mashiv_haruach"/>
                 <j:endConditional target="#occurrence_121_festival_musaf_rain"/>
                 <j:endConditional target="#occurrence_121_festival_musaf_ordinary_opening"/>
-                <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mekhalkel_chayyim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mechayyeh_hametim"/>
                 <j:conditional xml:id="occurrence_121_festival_musaf_qedushah_major">
@@ -7145,30 +7032,20 @@
                     </j:any>
                   </j:all>
                 </j:conditional>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/amidah/qedushah/major">
                   <tei:head>קדושה לימים טובים</tei:head>
                   <tei:head>KEDUSHAH FOR MAJOR FESTIVALS</tei:head>
-                  <tei:pb n="609" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n633_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/naaritz"/>
-                  <tei:pb n="611" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n635_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/qadosh"/>
-                  <tei:pb n="611" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n635_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/kevodo"/>
-                  <tei:pb n="611" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n635_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/barukh_kevod"/>
-                  <tei:pb n="611" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n635_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/mimeqomo"/>
-                  <tei:pb n="611" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n635_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/shema_yisrael"/>
-                  <tei:pb n="611" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n635_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/hu"/>
-                  <tei:pb n="611" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n635_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/ani"/>
                   <tei:note type="instruction" xml:lang="en">Reader:</tei:note>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/addir_adirenu"/>
-                  <tei:pb n="611" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n635_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/uvedivrei"/>
-                  <tei:pb n="611" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n635_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/yimlokh"/>
                 </tei:div>
                 <j:endConditional target="#occurrence_121_festival_musaf_qedushah_major"/>
@@ -7201,19 +7078,14 @@
                     </j:none>
                   </j:all>
                 </j:conditional>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/amidah/qedushah/chol_hamoed">
                   <tei:head>קדושה לחול המועד</tei:head>
                   <tei:head>KEDUSHAH FOR ḤOL HA-MO‘ED</tei:head>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shabbat_shacharit/neqaddesh"/>
-                  <tei:pb n="611" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n635_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/qadosh"/>
-                  <tei:pb n="611" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n635_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/leummatam"/>
-                  <tei:pb n="613" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n637_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/barukh_kevod"/>
-                  <tei:pb n="613" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n637_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/uvedivrei"/>
-                  <tei:pb n="613" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n637_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/yimlokh"/>
                 </tei:div>
                 <j:endConditional target="#occurrence_121_festival_musaf_qedushah_chol"/>
@@ -7253,12 +7125,10 @@
                 <tei:note type="description" xml:lang="en">In silent devotion:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/attah_qadosh"/>
                 <j:endConditional target="#occurrence_121_festival_musaf_attah_qadosh"/>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/amidah/qedushat_hayom">
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">קדושת היום</tei:head>
                   <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Sanctification of the festival</tei:head>
-                  <tei:pb n="613" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n637_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/attah_vechartanu_mikol"/>
-                  <tei:pb n="613" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n637_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/vattitten"/>
                   <j:conditional xml:id="occurrence_121_occurrence_117_festival_musaf_amidahpesach">
                     <tei:note type="instruction" xml:lang="en">Pesaḥ</tei:note>
@@ -7300,7 +7170,6 @@
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/shemini"/>
                   <j:endConditional target="#occurrence_121_occurrence_117_festival_musaf_amidahshemini"/>
-                  <tei:pb n="613" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n637_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/miqra"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/umippenei"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/avinu_malkenu"/>
@@ -7346,7 +7215,7 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/musaf_shemini"/>
                   <j:endConditional target="#occurrence_121_occurrence_117_festival_musaf_musafshemini"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/naaseh"/>
-                  <tei:div>
+                  <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/amidah/offerings">
                     <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">קרבנות המועדים</tei:head>
                     <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Festival offerings</tei:head>
                     <j:conditional xml:id="occurrence_121_occurrence_117_occurrence_116_festival_musaf_shabbat_offering">
@@ -7499,7 +7368,6 @@
                         </tei:f>
                       </tei:fs>
                     </j:conditional>
-                    <tei:pb n="619" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n643_medium.jpg"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
                     <j:endConditional target="#occurrence_121_occurrence_117_occurrence_116_festival_musaf_repeat_3"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/sukkot_day3"/>
@@ -7536,7 +7404,6 @@
                         </tei:fs>
                       </j:all>
                     </j:conditional>
-                    <tei:pb n="617" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n641_medium.jpg"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/sukkot_day3"/>
                     <j:conditional xml:id="occurrence_121_occurrence_117_occurrence_116_festival_musaf_repeat_4">
                       <tei:note type="instruction" xml:lang="en">Some recite this after each day’s offering:</tei:note>
@@ -7546,7 +7413,6 @@
                         </tei:f>
                       </tei:fs>
                     </j:conditional>
-                    <tei:pb n="619" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n643_medium.jpg"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
                     <j:endConditional target="#occurrence_121_occurrence_117_occurrence_116_festival_musaf_repeat_4"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/sukkot_day4"/>
@@ -7583,7 +7449,6 @@
                         </tei:fs>
                       </j:all>
                     </j:conditional>
-                    <tei:pb n="619" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n643_medium.jpg"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/sukkot_day4"/>
                     <j:conditional xml:id="occurrence_121_occurrence_117_occurrence_116_festival_musaf_repeat_5">
                       <tei:note type="instruction" xml:lang="en">Some recite this after each day’s offering:</tei:note>
@@ -7593,7 +7458,6 @@
                         </tei:f>
                       </tei:fs>
                     </j:conditional>
-                    <tei:pb n="619" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n643_medium.jpg"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
                     <j:endConditional target="#occurrence_121_occurrence_117_occurrence_116_festival_musaf_repeat_5"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/sukkot_day5"/>
@@ -7630,7 +7494,6 @@
                         </tei:fs>
                       </j:all>
                     </j:conditional>
-                    <tei:pb n="619" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n643_medium.jpg"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/sukkot_day5"/>
                     <j:conditional xml:id="occurrence_121_occurrence_117_occurrence_116_festival_musaf_repeat_6">
                       <tei:note type="instruction" xml:lang="en">Some recite this after each day’s offering:</tei:note>
@@ -7640,7 +7503,6 @@
                         </tei:f>
                       </tei:fs>
                     </j:conditional>
-                    <tei:pb n="619" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n643_medium.jpg"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
                     <j:endConditional target="#occurrence_121_occurrence_117_occurrence_116_festival_musaf_repeat_6"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/sukkot_day6"/>
@@ -7677,7 +7539,6 @@
                         </tei:fs>
                       </j:all>
                     </j:conditional>
-                    <tei:pb n="619" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n643_medium.jpg"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/sukkot_day6"/>
                     <j:conditional xml:id="occurrence_121_occurrence_117_occurrence_116_festival_musaf_repeat_7">
                       <tei:note type="instruction" xml:lang="en">Some recite this after each day’s offering:</tei:note>
@@ -7687,7 +7548,6 @@
                         </tei:f>
                       </tei:fs>
                     </j:conditional>
-                    <tei:pb n="619" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n643_medium.jpg"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
                     <j:endConditional target="#occurrence_121_occurrence_117_occurrence_116_festival_musaf_repeat_7"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/sukkot_day7"/>
@@ -7702,7 +7562,6 @@
                     </j:conditional>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/text/shemini_offering"/>
                     <j:endConditional target="#occurrence_121_occurrence_117_occurrence_116_festival_musaf_shemini_offer"/>
-                    <tei:pb n="619" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n643_medium.jpg"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
                   </tei:div>
                   <j:conditional xml:id="occurrence_121_occurrence_117_festival_musaf_yismechu">
@@ -7713,15 +7572,12 @@
                       </tei:f>
                     </tei:fs>
                   </j:conditional>
-                  <tei:pb n="621" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n645_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yismechu_vemalkhutekha"/>
                   <j:endConditional target="#occurrence_121_occurrence_117_festival_musaf_yismechu"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/melekh_rachaman"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/text/shalosh_peamim"/>
-                  <tei:pb n="621" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n645_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/vehassienu_hashem_eloheinu"/>
                 </tei:div>
-                <tei:pb n="621" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n645_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/retzeh"/>
                 <j:conditional xml:id="occurrence_121_festival_musaf_duchen_retzeh">
                   <tei:note type="instruction" xml:lang="en">When the Kohanim bless the congregation:</tei:note>
@@ -7745,7 +7601,7 @@
                     </tei:fs>
                   </j:all>
                 </j:conditional>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/birkat_kohanim/avodah">
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">ותערב</tei:head>
                   <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">The priestly blessing: conclusion of Retzeh</tei:head>
                   <tei:note type="instruction" xml:lang="en">Congregation:</tei:note>
@@ -7780,7 +7636,7 @@
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/vetechezeinah"/>
                 <j:endConditional target="#occurrence_121_festival_musaf_ordinary_retzeh"/>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/amidah/hodaah">
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">הודאה</tei:head>
                   <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Thanksgiving</tei:head>
                   <j:conditional xml:id="occurrence_121_occurrence_119_festival_musaf_modim">
@@ -7798,10 +7654,8 @@
                     </j:all>
                   </j:conditional>
                   <tei:note type="description" xml:lang="en">When the Reader repeats the Amidah, the Congregation responds here by saying:</tei:note>
-                  <tei:pb n="623" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n647_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/rosh_hashanah/modim_derabbanan"/>
                   <j:endConditional target="#occurrence_121_occurrence_119_festival_musaf_modim"/>
-                  <tei:pb n="623" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n647_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/veal_kullam"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha"/>
@@ -7828,7 +7682,7 @@
                     </tei:fs>
                   </j:all>
                 </j:conditional>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/birkat_kohanim">
                   <tei:head>בִּרְכַּת כֹּהֲנִים</tei:head>
                   <tei:head>THE PRIESTLY BLESSING</tei:head>
                   <tei:note type="instruction" xml:lang="en">Congregation:</tei:note>
@@ -7885,10 +7739,8 @@
                   </j:all>
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">Priestly blessing recited by the Reader:</tei:note>
-                <tei:pb n="623" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n647_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/birkat_kohanim"/>
                 <j:endConditional target="#occurrence_121_festival_musaf_reader_blessing"/>
-                <tei:pb n="625" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n649_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/sim_shalom"/>
                 <j:conditional xml:id="occurrence_121_festival_musaf_meditation">
                   <j:none>
@@ -7909,7 +7761,6 @@
                 <tei:note type="description" xml:lang="en">After the Amidah add the following meditation:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/elohai_netzor"/>
                 <j:endConditional target="#occurrence_121_festival_musaf_meditation"/>
-                <tei:pb n="625" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n649_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/>
               </tei:div>
             </tei:div>
@@ -7965,14 +7816,13 @@
             <tei:div>
               <tei:head xml:lang="he">תפילת לחש</tei:head>
               <tei:head xml:lang="en">Silent Amidah</tei:head>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah">
                 <tei:head xml:lang="he">מוּסָף לְרֹאשׁ חֹדֶשׁ</tei:head>
                 <tei:head xml:lang="en">MUSAF FOR ROSH ḤODESH</tei:head>
                 <tei:pb n="575" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n599_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/32/3"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/barukh_attah"/>
-                <tei:pb n="575" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n599_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/magen_avraham"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
                 <j:conditional xml:id="occurrence_124_rosh_chodesh_musaf_rain">
@@ -7983,7 +7833,6 @@
                     </tei:f>
                   </tei:fs>
                 </j:conditional>
-                <tei:pb n="575" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n599_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mashiv_haruach"/>
                 <j:endConditional target="#occurrence_124_rosh_chodesh_musaf_rain"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mekhalkel_chayyim"/>
@@ -8003,20 +7852,16 @@
                   </j:all>
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">When the Reader repeats the Amidah, the following Kedushah is said.</tei:note>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/qedushah">
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">קדושה</tei:head>
                   <tei:head xml:lang="en">KEDUSHAH</tei:head>
-                  <tei:pb n="575" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n599_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/neqaddesh"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/qadosh"/>
-                  <tei:pb n="577" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n601_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/leummatam"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/barukh_kevod"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/uvedivrei"/>
-                  <tei:pb n="577" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n601_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/yimlokh"/>
                   <tei:note type="instruction" xml:lang="en">Reader:</tei:note>
-                  <tei:pb n="577" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n601_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/ledor"/>
                 </tei:div>
                 <j:endConditional target="#occurrence_124_rosh_chodesh_musaf_qedushah"/>
@@ -8037,16 +7882,13 @@
                   </j:none>
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">In silent devotion:</tei:note>
-                <tei:pb n="577" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n601_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/attah_qadosh"/>
                 <j:endConditional target="#occurrence_124_rosh_chodesh_musaf_silent"/>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/qedushat_hayom">
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">ראשי חדשים</tei:head>
                   <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Sanctification of Rosh Hodesh</tei:head>
-                  <tei:pb n="577" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n601_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/rashei_chodashim"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_chodesh/offerings"/>
-                  <tei:pb n="579" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n603_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/chaddesh_aleinu"/>
                 </tei:div>
@@ -8078,11 +7920,9 @@
                     </tei:f>
                   </tei:fs>
                 </j:conditional>
-                <tei:pb n="581" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n605_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hanissim/chanukah/al_hanissim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_chodesh/bimei"/>
                 <j:endConditional target="#occurrence_124_rosh_chodesh_musaf_chanukah"/>
-                <tei:pb n="581" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n605_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/veal_kullam"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha"/>
                 <j:conditional xml:id="occurrence_124_rosh_chodesh_musaf_kohanim">
@@ -8100,10 +7940,8 @@
                   </j:all>
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">Priestly blessing recited by the Reader:</tei:note>
-                <tei:pb n="583" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n607_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/birkat_kohanim"/>
                 <j:endConditional target="#occurrence_124_rosh_chodesh_musaf_kohanim"/>
-                <tei:pb n="583" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n607_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/sim_shalom"/>
                 <j:conditional xml:id="occurrence_124_rosh_chodesh_musaf_meditation">
                   <j:none>
@@ -8122,7 +7960,6 @@
                   </j:none>
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">After the Amidah add the following meditation:</tei:note>
-                <tei:pb n="583" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n607_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/elohai_netzor/text"/>
                 <j:endConditional target="#occurrence_124_rosh_chodesh_musaf_meditation"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/>
@@ -8175,14 +8012,13 @@
             <tei:div>
               <tei:head xml:lang="he">חזרת הש״ץ</tei:head>
               <tei:head xml:lang="en">Reader’s repetition</tei:head>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah">
                 <tei:head xml:lang="he">מוּסָף לְרֹאשׁ חֹדֶשׁ</tei:head>
                 <tei:head xml:lang="en">MUSAF FOR ROSH ḤODESH</tei:head>
                 <tei:pb n="575" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n599_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/32/3"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/barukh_attah"/>
-                <tei:pb n="575" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n599_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/magen_avraham"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
                 <j:conditional xml:id="occurrence_127_rosh_chodesh_musaf_rain">
@@ -8193,7 +8029,6 @@
                     </tei:f>
                   </tei:fs>
                 </j:conditional>
-                <tei:pb n="575" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n599_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mashiv_haruach"/>
                 <j:endConditional target="#occurrence_127_rosh_chodesh_musaf_rain"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/mekhalkel_chayyim"/>
@@ -8213,20 +8048,16 @@
                   </j:all>
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">When the Reader repeats the Amidah, the following Kedushah is said.</tei:note>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/qedushah">
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">קדושה</tei:head>
                   <tei:head xml:lang="en">KEDUSHAH</tei:head>
-                  <tei:pb n="575" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n599_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/neqaddesh"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/qadosh"/>
-                  <tei:pb n="577" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n601_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/leummatam"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/barukh_kevod"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/uvedivrei"/>
-                  <tei:pb n="577" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n601_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushah/yimlokh"/>
                   <tei:note type="instruction" xml:lang="en">Reader:</tei:note>
-                  <tei:pb n="577" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n601_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/ledor"/>
                 </tei:div>
                 <j:endConditional target="#occurrence_127_rosh_chodesh_musaf_qedushah"/>
@@ -8247,16 +8078,13 @@
                   </j:none>
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">In silent devotion:</tei:note>
-                <tei:pb n="577" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n601_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/attah_qadosh"/>
                 <j:endConditional target="#occurrence_127_rosh_chodesh_musaf_silent"/>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:rosh_chodesh/musaf/amidah/qedushat_hayom">
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">ראשי חדשים</tei:head>
                   <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Sanctification of Rosh Hodesh</tei:head>
-                  <tei:pb n="577" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n601_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/rashei_chodashim"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_chodesh/offerings"/>
-                  <tei:pb n="579" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n603_medium.jpg"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uminchatam_veniskeihem"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/chaddesh_aleinu"/>
                 </tei:div>
@@ -8288,11 +8116,9 @@
                     </tei:f>
                   </tei:fs>
                 </j:conditional>
-                <tei:pb n="581" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n605_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hanissim/chanukah/al_hanissim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_chodesh/bimei"/>
                 <j:endConditional target="#occurrence_127_rosh_chodesh_musaf_chanukah"/>
-                <tei:pb n="581" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n605_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/veal_kullam"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha"/>
                 <j:conditional xml:id="occurrence_127_rosh_chodesh_musaf_kohanim">
@@ -8310,10 +8136,8 @@
                   </j:all>
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">Priestly blessing recited by the Reader:</tei:note>
-                <tei:pb n="583" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n607_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/birkat_kohanim"/>
                 <j:endConditional target="#occurrence_127_rosh_chodesh_musaf_kohanim"/>
-                <tei:pb n="583" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n607_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shalosh_regalim/sim_shalom"/>
                 <j:conditional xml:id="occurrence_127_rosh_chodesh_musaf_meditation">
                   <j:none>
@@ -8332,7 +8156,6 @@
                   </j:none>
                 </j:conditional>
                 <tei:note type="description" xml:lang="en">After the Amidah add the following meditation:</tei:note>
-                <tei:pb n="583" ed="1949 rosh_chodesh/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n607_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/elohai_netzor/text"/>
                 <j:endConditional target="#occurrence_127_rosh_chodesh_musaf_meditation"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/>
@@ -9009,7 +8832,7 @@
                 </tei:fs>
               </j:any>
             </j:conditional>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf">
               <j:conditional xml:id="occurrence_156_shabbat_musaf_heading">
                 <j:all>
                   <tei:fs type="opensiddur:holiday-aggregate">
@@ -9078,7 +8901,7 @@
                 </j:all>
               </j:conditional>
               <j:endConditional target="#occurrence_156_shabbat_musaf_sabbath_amidah"/>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/kaddish">
                 <j:conditional xml:id="occurrence_156_occurrence_138_shabbat_musaf_full_kaddish">
                   <tei:note type="instruction" xml:lang="en">When a minyan holds service:</tei:note>
                   <tei:fs type="opensiddur:quorum">
@@ -9107,15 +8930,14 @@
                 <j:endDeclare target="#occurrence_156_occurrence_138_shabbat_musaf_full_kaddish_public_context"/>
                 <j:endConditional target="#occurrence_156_occurrence_138_shabbat_musaf_full_kaddish"/>
               </tei:div>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/ein_keloheinu">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">אין כ<j:divineName>אלהינו</j:divineName>
                 </tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">EN KELOHENU</tei:head>
-                <tei:pb n="405" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n429_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/qavveh"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:poem:ein_keloheinu"/>
               </tei:div>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/study">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">פיטום הקטורת ולימוד</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Incense and study readings</tei:head>
                 <tei:pb n="407" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n431_medium.jpg"/>
@@ -9124,7 +8946,7 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:pittum_haqetoret_hatzori/rashbag"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:mishnah:tamid/7/4"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:talmud:megillah/28b/tana_devei_eliyahu"/>
-                <tei:div>
+                <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/study/elazar">
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">אמר רבי אלעזר</tei:head>
                   <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Rabbi Elazar</tei:head>
                   <tei:pb n="409" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n433_medium.jpg"/>
@@ -9142,7 +8964,7 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:talmud:berakhot/64a/amar_rabbi_elazar/psalms_29_11"/>
                 </tei:div>
               </tei:div>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/study_kaddish">
                 <j:conditional xml:id="occurrence_156_occurrence_143_shabbat_musaf_study_kaddish">
                   <tei:note type="instruction" xml:lang="en">When a minyan holds service:</tei:note>
                   <tei:fs type="opensiddur:quorum">
@@ -9171,12 +8993,11 @@
                 <j:endDeclare target="#occurrence_156_occurrence_143_shabbat_musaf_study_kaddish_public_context"/>
                 <j:endConditional target="#occurrence_156_occurrence_143_shabbat_musaf_study_kaddish"/>
               </tei:div>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/aleinu">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">עלינו</tei:head>
-                <tei:pb n="413" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n437_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/conclusion/aleinu"/>
               </tei:div>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/aleinu_kaddish">
                 <j:conditional xml:id="occurrence_156_occurrence_146_shabbat_musaf_aleinu_kaddish">
                   <tei:note type="instruction" xml:lang="en">When a minyan holds service:</tei:note>
                   <tei:fs type="opensiddur:quorum">
@@ -9194,7 +9015,6 @@
                 </j:declare>
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">קדיש יתום</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Mourners’ Kaddish</tei:head>
-                <tei:pb n="413" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n437_medium.jpg"/>
                 <tei:div>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
@@ -9206,7 +9026,7 @@
                 <j:endConditional target="#occurrence_156_occurrence_146_shabbat_musaf_aleinu_kaddish"/>
               </tei:div>
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/conclusion/al_tira"/>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/anim_zemirot">
                 <tei:head xml:lang="he">שִׁיר הַכָּבוֹד</tei:head>
                 <tei:head xml:lang="en">HYMN OF GLORY</tei:head>
                 <tei:pb n="415" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n439_medium.jpg"/>
@@ -9215,7 +9035,7 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:poem:anim_zemirot"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/anim_end"/>
               </tei:div>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/anim_kaddish">
                 <j:conditional xml:id="occurrence_156_occurrence_149_shabbat_musaf_anim_kaddish">
                   <tei:note type="instruction" xml:lang="en">When a minyan holds service:</tei:note>
                   <tei:fs type="opensiddur:quorum">
@@ -9233,7 +9053,6 @@
                 </j:declare>
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">קדיש יתום</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Mourners’ Kaddish</tei:head>
-                <tei:pb n="419" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n443_medium.jpg"/>
                 <tei:div>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
@@ -9253,7 +9072,7 @@
                 </tei:fs>
               </j:conditional>
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shir_shel_yom"/>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/psalm92_kaddish">
                 <j:conditional xml:id="occurrence_156_occurrence_151_shabbat_musaf_psalm92_kaddish">
                   <tei:note type="instruction" xml:lang="en">When a minyan holds service:</tei:note>
                   <tei:fs type="opensiddur:quorum">
@@ -9271,7 +9090,6 @@
                 </j:declare>
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">קדיש יתום</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Mourners’ Kaddish</tei:head>
-                <tei:pb n="421" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n445_medium.jpg"/>
                 <tei:div>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
@@ -9327,13 +9145,12 @@
                   </j:all>
                 </j:any>
               </j:conditional>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/psalm27">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">לדוד <j:divineName>יי</j:divineName> אורי</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Seasonal Psalm 27</tei:head>
-                <tei:pb n="421" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n445_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/27"/>
               </tei:div>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/psalm27_kaddish">
                 <j:conditional xml:id="occurrence_156_occurrence_154_shabbat_musaf_psalm27_kaddish">
                   <tei:note type="instruction" xml:lang="en">When a minyan holds service:</tei:note>
                   <tei:fs type="opensiddur:quorum">
@@ -9351,7 +9168,6 @@
                 </j:declare>
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">קדיש יתום</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Mourners’ Kaddish</tei:head>
-                <tei:pb n="421" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n445_medium.jpg"/>
                 <tei:div>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
@@ -9363,10 +9179,9 @@
                 <j:endConditional target="#occurrence_156_occurrence_154_shabbat_musaf_psalm27_kaddish"/>
               </tei:div>
               <j:endConditional target="#occurrence_156_shabbat_musaf_elul"/>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/adon_olam">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">אדון עולם</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">ADON OLAM</tei:head>
-                <tei:pb n="423" ed="1949 shabbat/musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n447_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:poem:adon_olam"/>
               </tei:div>
               <j:endDeclare target="#occurrence_156_shabbat_musaf_service"/>
@@ -9395,7 +9210,7 @@
                 </tei:f>
               </tei:fs>
             </j:conditional>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/musaf/kaddish">
               <j:conditional xml:id="occurrence_162_shabbat_musaf_full_kaddish">
                 <tei:note type="instruction" xml:lang="en">When a minyan holds service:</tei:note>
                 <tei:fs type="opensiddur:quorum">
@@ -9442,7 +9257,7 @@
             </tei:div>
             <j:endConditional target="#expanded_condition_2452"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/conclusion/al_tira"/>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:chol/shacharit/psalms">
               <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">מזמורים לימים ולמועדים</tei:head>
               <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Psalms for days and occasions</tei:head>
               <j:declare xml:id="occurrence_161_unit_service">
@@ -9475,7 +9290,7 @@
                   </tei:f>
                 </tei:fs>
               </j:declare>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:chol/shacharit/shir_shel_yom">
                 <tei:pb n="139" ed="1949 chol/shacharit/psalms" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n163_medium.jpg"/>
                 <tei:head xml:lang="he">שִׁיר שֶׁל יוֹם</tei:head>
                 <tei:head xml:lang="en">PSALM OF THE DAY</tei:head>
@@ -9737,7 +9552,7 @@
                 </j:any>
               </j:all>
             </j:conditional>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/morning_meal">
               <j:conditional xml:id="occurrence_164_festival_musaf_morning_occasion">
                 <tei:note type="instruction" xml:lang="en">On festivals:</tei:note>
                 <j:all>
@@ -9770,7 +9585,7 @@
                   </j:any>
                 </j:all>
               </j:conditional>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/kiddush_morning">
                 <tei:head>קִדּוּשָׁא רַבָּה לְשָׁלֹשׁ רְגָלִים</tei:head>
                 <tei:head>MORNING KIDDUSH FOR FESTIVALS</tei:head>
                 <j:conditional xml:id="occurrence_164_occurrence_163_festival_musaf_morning_shabbat">
@@ -9785,7 +9600,6 @@
                 <j:endConditional target="#occurrence_164_occurrence_163_festival_musaf_morning_shabbat"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kiddush_rabbah/shalosh_regalim/leviticus_23_4"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kiddush_rabbah/shalosh_regalim/leviticus_23_44"/>
-                <tei:pb n="631" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n655_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kiddush/savri"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:borei_peri_hagafen"/>
                 <j:conditional xml:id="occurrence_164_occurrence_163_festival_musaf_morning_sukkah">
@@ -9803,7 +9617,6 @@
                     </tei:fs>
                   </j:all>
                 </j:conditional>
-                <tei:pb n="631" ed="1949 festival musaf" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n655_medium.jpg"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:leshev_basukkah"/>
                 <j:endConditional target="#occurrence_164_occurrence_163_festival_musaf_morning_sukkah"/>
               </tei:div>
@@ -9852,7 +9665,7 @@
             </j:conditional>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/day_meal/kiddush"/>
             <j:endConditional target="#expanded_condition_2457"/>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:berakhot/meals/before">
               <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">ברכות לפני הסעודה</tei:head>
               <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Before meals</tei:head>
               <tei:note type="instruction" xml:lang="en">Upon washing the hands before meals:</tei:note>
@@ -9867,7 +9680,7 @@
                 </tei:f>
               </tei:fs>
             </j:conditional>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/day_meal/zemirot">
               <tei:head xml:lang="he">זְמִירוֹת לְשַׁבָּת</tei:head>
               <tei:head xml:lang="en">SABBATH HYMNS</tei:head>
               <tei:pb n="425" ed="1949 shabbat/day_meal" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n449_medium.jpg"/>
@@ -9879,7 +9692,7 @@
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/day_meal/tzur_mishello"/>
             </tei:div>
             <j:endConditional target="#expanded_condition_2458"/>
-            <tei:div>
+            <tei:div corresp="urn:x-opensiddur:text:siddur:berakhot/meals/before_grace">
               <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">לפני ברכת המזון</tei:head>
               <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Before grace</tei:head>
               <j:conditional xml:id="occurrence_167_festival_concluding_psalm137">
@@ -10155,7 +9968,6 @@
                     <j:endConditional target="#occurrence_174_occurrence_173_occurrence_172_occurrence_171_festival_concluding_har_sukkot"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yezakkenu"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/migdol"/>
-                    <tei:pb n="769" ed="1949 concluding_prayers" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n793_medium.jpg"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/grace_verses"/>
                   </tei:div>
@@ -10180,7 +9992,7 @@
               </j:any>
             </j:none>
           </j:conditional>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:chol/shacharit/final_readings">
             <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">קריאות לסיום שחרית</tei:head>
             <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Final readings</tei:head>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/final_readings/decalogue"/>
@@ -10212,7 +10024,7 @@
               </tei:f>
             </tei:fs>
           </j:conditional>
-          <tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:hosafot/yizkor">
             <j:conditional xml:id="occurrence_179_festival_yizkor_occasion">
               <j:any>
                 <tei:fs type="opensiddur:holiday">
@@ -10269,7 +10081,7 @@
               <tei:head>הַזְכָּרַת נְשָׁמוֹת</tei:head>
               <tei:head>MEMORIAL SERVICE</tei:head>
               <tei:note type="instruction" xml:lang="en">Conducted on Yom Kippur and Shemini Atsereth, on the last day of Pesaḥ and the second day of Shavuoth</tei:note>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:hosafot/yizkor/opening">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">פסוקי פתיחה</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Opening verses</tei:head>
                 <tei:note type="instruction" xml:lang="en">Responsively</tei:note>
@@ -10282,7 +10094,7 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yizkor/opening/psalms_73_26"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yizkor/opening/ecclesiastes_12_7"/>
               </tei:div>
-              <tei:div>
+              <tei:div corresp="urn:x-opensiddur:text:siddur:hosafot/yizkor/psalm91">
                 <tei:head>תהלים צא</tei:head>
                 <tei:head>Psalm 91</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yizkor/psalms_91_1"/>
