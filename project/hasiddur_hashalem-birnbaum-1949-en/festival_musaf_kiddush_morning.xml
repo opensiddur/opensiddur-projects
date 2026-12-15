@@ -16,7 +16,7 @@
         <tei:distributor>
           <tei:ref target="http://opensiddur.org">Open Siddur Project</tei:ref>
         </tei:distributor>
-        <tei:idno type="urn">urn:x-opensiddur:text:siddur:regalim/kiddush_morning@hasiddur_hashalem-birnbaum-1949-en</tei:idno>
+        <tei:idno type="urn">urn:x-opensiddur:text:siddur:shalosh_regalim/kiddush_morning@hasiddur_hashalem-birnbaum-1949-en</tei:idno>
         <tei:availability status="free">
           <tei:licence target="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International</tei:licence>
         </tei:availability>
@@ -31,14 +31,14 @@
   </tei:teiHeader>
   <tei:text>
     <tei:body>
-<tei:div corresp="urn:x-opensiddur:text:siddur:regalim/kiddush_morning"><tei:head>MORNING KIDDUSH FOR FESTIVALS</tei:head><j:conditional xml:id="festival_musaf_morning_shabbat">
+<tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/kiddush_morning"><tei:head>MORNING KIDDUSH FOR FESTIVALS</tei:head><j:conditional xml:id="festival_musaf_morning_shabbat">
           <tei:note type="instruction" xml:lang="en">On Sabbath:</tei:note>
           <tei:fs type="opensiddur:holiday-aggregate">
             <tei:f name="shabbat">
               <tei:binary value="true"/>
             </tei:f>
           </tei:fs>
-        </j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/kiddush_shabbat"/><j:endConditional target="#festival_musaf_morning_shabbat"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/elleh_moadei"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/vayedaber"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/savri"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:borei_peri_hagafen"/><j:conditional xml:id="festival_musaf_morning_sukkah">
+        </j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/text/kiddush_shabbat"/><j:endConditional target="#festival_musaf_morning_shabbat"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/text/elleh_moadei"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/text/vayedaber"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/text/savri"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:borei_peri_hagafen"/><j:conditional xml:id="festival_musaf_morning_sukkah">
           <tei:note type="instruction" xml:lang="en">In the Sukkah:</tei:note>
 <j:all>          <tei:fs type="opensiddur:holiday">
             <tei:f name="sukkot">
@@ -49,7 +49,7 @@
               <tei:binary value="true"/>
             </tei:f>
           </tei:fs></j:all>
-        </j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/musaf/text/sukkah"/><j:endConditional target="#festival_musaf_morning_sukkah"/></tei:div>
+        </j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/text/sukkah"/><j:endConditional target="#festival_musaf_morning_sukkah"/></tei:div>
     </tei:body>
   </tei:text>
 </tei:TEI>

@@ -16,7 +16,7 @@
         <tei:distributor>
           <tei:ref target="http://opensiddur.org">Open Siddur Project</tei:ref>
         </tei:distributor>
-        <tei:idno type="urn">urn:x-opensiddur:text:siddur:burial@hasiddur_hashalem-birnbaum-1949-en</tei:idno>
+        <tei:idno type="urn">urn:x-opensiddur:text:siddur:lifecycle/burial@hasiddur_hashalem-birnbaum-1949-en</tei:idno>
         <tei:availability status="free">
           <tei:licence target="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International</tei:licence>
         </tei:availability>
@@ -31,7 +31,7 @@
   </tei:teiHeader>
   <tei:text>
     <tei:body>
-<tei:div corresp="urn:x-opensiddur:text:siddur:burial"><tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Burial service</tei:head><j:conditional xml:id="festival_tzidduq_calendar">
+<tei:div corresp="urn:x-opensiddur:text:siddur:lifecycle/burial"><tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Burial service</tei:head><j:conditional xml:id="festival_tzidduq_calendar">
           <tei:note type="instruction" xml:lang="en"><tei:seg type="optional-page-reference">Burial service held on days when Taḥanan (page <tei:ref type="page" target="urn:x-opensiddur:text:siddur:chol/shacharit/tachanun@hasiddur_hashalem-birnbaum-1949-en"/>) is recited</tei:seg></tei:note>
 <j:none>          <tei:fs type="opensiddur:holiday">
             <tei:f name="rosh-hodesh">
@@ -119,7 +119,7 @@
               <tei:numeric value="7"/>
             </tei:f>
           </tei:fs></j:none></j:none>
-        </j:conditional><tei:note type="description" xml:lang="en">With a minyan, when Tzidduk Hadin is omitted, recite regular Mourner’s Kaddish:</tei:note><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom"/><j:endConditional target="#festival_burial_regular"/><tei:note type="instruction" xml:lang="en">On leaving the burial ground all wash their hands and say:</tei:note><j:transclude type="external" target="urn:x-opensiddur:text:bible:isaiah/25/8"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:burial/chapel"/></tei:div>
+        </j:conditional><tei:note type="description" xml:lang="en">With a minyan, when Tzidduk Hadin is omitted, recite regular Mourner’s Kaddish:</tei:note><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom"/><j:endConditional target="#festival_burial_regular"/><tei:note type="instruction" xml:lang="en">On leaving the burial ground all wash their hands and say:</tei:note><j:transclude type="external" target="urn:x-opensiddur:text:bible:isaiah/25/8"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/burial/chapel"/></tei:div>
     </tei:body>
   </tei:text>
 </tei:TEI>
