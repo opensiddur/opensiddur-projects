@@ -16,7 +16,7 @@
         <tei:distributor>
           <tei:ref target="http://opensiddur.org">Open Siddur Project</tei:ref>
         </tei:distributor>
-        <tei:idno type="urn">urn:x-opensiddur:text:siddur:regalim@hasiddur_hashalem-birnbaum-1949-en</tei:idno>
+        <tei:idno type="urn">urn:x-opensiddur:text:siddur:shalosh_regalim@hasiddur_hashalem-birnbaum-1949-en</tei:idno>
         <tei:availability status="free">
           <tei:licence target="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International</tei:licence>
         </tei:availability>
@@ -31,13 +31,13 @@
   </tei:teiHeader>
   <tei:text>
     <tei:body>
-<tei:div corresp="urn:x-opensiddur:text:siddur:regalim"><tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Three Pilgrimage Festivals</tei:head><tei:pb n="586" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n610_medium.jpg"/><j:conditional xml:id="festival_eruv_occasion">
+<tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim"><tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Three Pilgrimage Festivals</tei:head><tei:pb n="586" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n610_medium.jpg"/><j:conditional xml:id="festival_eruv_occasion">
           <tei:fs type="opensiddur:holiday-aggregate">
             <tei:f name="eruv-tavshilin">
               <tei:binary value="true"/>
             </tei:f>
           </tei:fs>
-        </j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/eruv_tavshilin"/><j:endConditional target="#festival_eruv_occasion"/><j:conditional xml:id="festival_festival_occasion">
+        </j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/eruv_tavshilin"/><j:endConditional target="#festival_eruv_occasion"/><j:conditional xml:id="festival_festival_occasion">
           <tei:note type="instruction" xml:lang="en">On festivals:</tei:note>
 <j:all>          <tei:fs type="opensiddur:holiday-aggregate">
             <tei:f name="yom-tov">
@@ -70,13 +70,13 @@
               <tei:binary value="true"/>
             </tei:f>
           </tei:fs></j:any>
-        </j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/candles"/>        <j:endConditional target="#festival_evening_candles"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/amidah"/>        <j:conditional xml:id="festival_evening_kiddush">
+        </j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/candles"/>        <j:endConditional target="#festival_evening_candles"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/amidah"/>        <j:conditional xml:id="festival_evening_kiddush">
           <tei:fs type="opensiddur:service-time">
             <tei:f name="maariv">
               <tei:binary value="true"/>
             </tei:f>
           </tei:fs>
-        </j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:siddur:regalim/kiddush"/>        <j:endConditional target="#festival_evening_kiddush"/><j:endConditional target="#festival_festival_occasion"/></tei:div>
+        </j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/kiddush"/>        <j:endConditional target="#festival_evening_kiddush"/><j:endConditional target="#festival_festival_occasion"/></tei:div>
     </tei:body>
   </tei:text>
 </tei:TEI>
