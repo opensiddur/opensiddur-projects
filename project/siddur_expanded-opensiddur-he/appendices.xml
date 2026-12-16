@@ -55,7 +55,7 @@
           <tei:div>
             <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">לפני ברכת המזון</tei:head>
             <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Before grace</tei:head>
-            <j:conditional xml:id="occurrence_413_occurrence_404_festival_concluding_psalm137">
+            <j:conditional xml:id="occurrence_475_occurrence_466_festival_concluding_psalm137">
               <tei:note type="instruction" xml:lang="en">Before grace on weekdays:</tei:note>
               <j:none>
                 <tei:fs type="opensiddur:day-of-week">
@@ -93,8 +93,8 @@
               </j:none>
             </j:conditional>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/137"/>
-            <j:endConditional target="#occurrence_413_occurrence_404_festival_concluding_psalm137"/>
-            <j:conditional xml:id="occurrence_413_occurrence_404_festival_concluding_psalm126">
+            <j:endConditional target="#occurrence_475_occurrence_466_festival_concluding_psalm137"/>
+            <j:conditional xml:id="occurrence_475_occurrence_466_festival_concluding_psalm126">
               <tei:note type="instruction" xml:lang="en">Before grace on Sabbaths and festivals:</tei:note>
               <j:any>
                 <tei:fs type="opensiddur:day-of-week">
@@ -132,12 +132,12 @@
               </j:any>
             </j:conditional>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/psalm126"/>
-            <j:endConditional target="#occurrence_413_occurrence_404_festival_concluding_psalm126"/>
+            <j:endConditional target="#occurrence_475_occurrence_466_festival_concluding_psalm126"/>
           </tei:div>
           <tei:div>
             <tei:head>בִּרְכַּת הַמָּזוֹן</tei:head>
             <tei:head>GRACE AFTER MEALS</tei:head>
-            <j:conditional xml:id="occurrence_413_occurrence_411_festival_concluding_zimmun">
+            <j:conditional xml:id="occurrence_475_occurrence_473_festival_concluding_zimmun">
               <tei:fs type="opensiddur:meal-context">
                 <tei:f name="zimmun">
                   <tei:binary value="true"/>
@@ -149,22 +149,22 @@
               <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">זימון</tei:head>
               <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Zimmun</tei:head>
               <tei:note type="instruction" xml:lang="en">Leader:</tei:note>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/milah_grace_invitation"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/zimmun/berit_milah/invitation"/>
               <tei:note type="instruction" xml:lang="en">Company, then Leader:</tei:note>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/milah_grace_response"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/zimmun/berit_milah/response"/>
               <tei:note type="instruction" xml:lang="en">Leader:</tei:note>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/zimmun/nevarekh"/>
               <tei:note type="instruction" xml:lang="en">Company, then Leader:</tei:note>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/zimmun/barukh_sheakhalnu"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/zimmun/barukh_hu"/>
             </tei:div>
-            <j:endConditional target="#occurrence_413_occurrence_411_festival_concluding_zimmun"/>
+            <j:endConditional target="#occurrence_475_occurrence_473_festival_concluding_zimmun"/>
             <tei:note type="instruction" xml:lang="en">All:</tei:note>
             <tei:div>
               <tei:div>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/hazan"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/nodeh"/>
-                <j:conditional xml:id="occurrence_413_occurrence_411_occurrence_410_occurrence_406_festival_concluding_grace_chanukah">
+                <j:conditional xml:id="occurrence_475_occurrence_473_occurrence_472_occurrence_468_festival_concluding_grace_chanukah">
                   <tei:note type="instruction" xml:lang="en">On Ḥanukkah add:</tei:note>
                   <tei:fs type="opensiddur:holiday">
                     <tei:f name="hanukkah">
@@ -172,9 +172,9 @@
                     </tei:f>
                   </tei:fs>
                 </j:conditional>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/grace_chanukah"/>
-                <j:endConditional target="#occurrence_413_occurrence_411_occurrence_410_occurrence_406_festival_concluding_grace_chanukah"/>
-                <j:conditional xml:id="occurrence_413_occurrence_411_occurrence_410_occurrence_406_festival_concluding_grace_purim">
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/chanukah"/>
+                <j:endConditional target="#occurrence_475_occurrence_473_occurrence_472_occurrence_468_festival_concluding_grace_chanukah"/>
+                <j:conditional xml:id="occurrence_475_occurrence_473_occurrence_472_occurrence_468_festival_concluding_grace_purim">
                   <tei:note type="instruction" xml:lang="en">On Purim add:</tei:note>
                   <tei:fs type="opensiddur:holiday">
                     <tei:f name="purim-observed">
@@ -182,11 +182,11 @@
                     </tei:f>
                   </tei:fs>
                 </j:conditional>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/grace_purim"/>
-                <j:endConditional target="#occurrence_413_occurrence_411_occurrence_410_occurrence_406_festival_concluding_grace_purim"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/purim"/>
+                <j:endConditional target="#occurrence_475_occurrence_473_occurrence_472_occurrence_468_festival_concluding_grace_purim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/veal_hakol"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/rachem"/>
-                <j:conditional xml:id="occurrence_413_occurrence_411_occurrence_410_occurrence_406_festival_concluding_retzeh">
+                <j:conditional xml:id="occurrence_475_occurrence_473_occurrence_472_occurrence_468_festival_concluding_retzeh">
                   <tei:note type="instruction" xml:lang="en">On Sabbath add:</tei:note>
                   <tei:fs type="opensiddur:day-of-week">
                     <tei:f name="hebrew-day">
@@ -195,8 +195,8 @@
                   </tei:fs>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/retzeh_vehachalitzenu"/>
-                <j:endConditional target="#occurrence_413_occurrence_411_occurrence_410_occurrence_406_festival_concluding_retzeh"/>
-                <j:conditional xml:id="occurrence_413_occurrence_411_occurrence_410_occurrence_406_festival_concluding_yaaleh">
+                <j:endConditional target="#occurrence_475_occurrence_473_occurrence_472_occurrence_468_festival_concluding_retzeh"/>
+                <j:conditional xml:id="occurrence_475_occurrence_473_occurrence_472_occurrence_468_festival_concluding_yaaleh">
                   <tei:note type="instruction" xml:lang="en">On Rosh Ḥodesh and festivals add:</tei:note>
                   <j:any>
                     <tei:fs type="opensiddur:holiday">
@@ -234,7 +234,7 @@
                   </j:any>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/yaaleh_veyavo"/>
-                <j:endConditional target="#occurrence_413_occurrence_411_occurrence_410_occurrence_406_festival_concluding_yaaleh"/>
+                <j:endConditional target="#occurrence_475_occurrence_473_occurrence_472_occurrence_468_festival_concluding_yaaleh"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/uveneh_yerushalayim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/hatov_vehametiv"/>
               </tei:div>
@@ -250,7 +250,7 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yishlach_berakhah"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yishlach_lanu"/>
                   <tei:note type="instruction" xml:lang="en">Variations suitable to different occasions:</tei:note>
-                  <j:conditional xml:id="occurrence_413_occurrence_411_occurrence_410_occurrence_409_occurrence_407_festival_concluding_self">
+                  <j:conditional xml:id="occurrence_475_occurrence_473_occurrence_472_occurrence_471_occurrence_469_festival_concluding_self">
                     <tei:note type="instruction" xml:lang="en">At one’s own table:</tei:note>
                     <j:none>
                       <tei:fs type="opensiddur:meal-context">
@@ -261,8 +261,8 @@
                     </j:none>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/self"/>
-                  <j:endConditional target="#occurrence_413_occurrence_411_occurrence_410_occurrence_409_occurrence_407_festival_concluding_self"/>
-                  <j:conditional xml:id="occurrence_413_occurrence_411_occurrence_410_occurrence_409_occurrence_407_festival_concluding_hosts">
+                  <j:endConditional target="#occurrence_475_occurrence_473_occurrence_472_occurrence_471_occurrence_469_festival_concluding_self"/>
+                  <j:conditional xml:id="occurrence_475_occurrence_473_occurrence_472_occurrence_471_occurrence_469_festival_concluding_hosts">
                     <tei:note type="instruction" xml:lang="en">When a guest:</tei:note>
                     <tei:fs type="opensiddur:meal-context">
                       <tei:f name="guest">
@@ -271,12 +271,12 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/hosts"/>
-                  <j:endConditional target="#occurrence_413_occurrence_411_occurrence_410_occurrence_409_occurrence_407_festival_concluding_hosts"/>
+                  <j:endConditional target="#occurrence_475_occurrence_473_occurrence_472_occurrence_471_occurrence_469_festival_concluding_hosts"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/all"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/bamarom"/>
                 </tei:div>
                 <tei:div>
-                  <j:conditional xml:id="occurrence_413_occurrence_411_occurrence_410_occurrence_409_occurrence_408_festival_concluding_har_shabbat">
+                  <j:conditional xml:id="occurrence_475_occurrence_473_occurrence_472_occurrence_471_occurrence_470_festival_concluding_har_shabbat">
                     <tei:note type="instruction" xml:lang="en">On Sabbath:</tei:note>
                     <tei:fs type="opensiddur:day-of-week">
                       <tei:f name="hebrew-day">
@@ -285,8 +285,8 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yanchilenu_shabbat"/>
-                  <j:endConditional target="#occurrence_413_occurrence_411_occurrence_410_occurrence_409_occurrence_408_festival_concluding_har_shabbat"/>
-                  <j:conditional xml:id="occurrence_413_occurrence_411_occurrence_410_occurrence_409_occurrence_408_festival_concluding_har_rc">
+                  <j:endConditional target="#occurrence_475_occurrence_473_occurrence_472_occurrence_471_occurrence_470_festival_concluding_har_shabbat"/>
+                  <j:conditional xml:id="occurrence_475_occurrence_473_occurrence_472_occurrence_471_occurrence_470_festival_concluding_har_rc">
                     <tei:note type="instruction" xml:lang="en">On Rosh Ḥodesh:</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="rosh-hodesh">
@@ -295,8 +295,8 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/rc"/>
-                  <j:endConditional target="#occurrence_413_occurrence_411_occurrence_410_occurrence_409_occurrence_408_festival_concluding_har_rc"/>
-                  <j:conditional xml:id="occurrence_413_occurrence_411_occurrence_410_occurrence_409_occurrence_408_festival_concluding_har_festival">
+                  <j:endConditional target="#occurrence_475_occurrence_473_occurrence_472_occurrence_471_occurrence_470_festival_concluding_har_rc"/>
+                  <j:conditional xml:id="occurrence_475_occurrence_473_occurrence_472_occurrence_471_occurrence_470_festival_concluding_har_festival">
                     <tei:note type="instruction" xml:lang="en">On festivals:</tei:note>
                     <tei:fs type="opensiddur:holiday-aggregate">
                       <tei:f name="yom-tov">
@@ -305,8 +305,8 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yanchilenu_tov"/>
-                  <j:endConditional target="#occurrence_413_occurrence_411_occurrence_410_occurrence_409_occurrence_408_festival_concluding_har_festival"/>
-                  <j:conditional xml:id="occurrence_413_occurrence_411_occurrence_410_occurrence_409_occurrence_408_festival_concluding_har_rh">
+                  <j:endConditional target="#occurrence_475_occurrence_473_occurrence_472_occurrence_471_occurrence_470_festival_concluding_har_festival"/>
+                  <j:conditional xml:id="occurrence_475_occurrence_473_occurrence_472_occurrence_471_occurrence_470_festival_concluding_har_rh">
                     <tei:note type="instruction" xml:lang="en">On Rosh Hashanah:</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="rosh-hashana">
@@ -315,8 +315,8 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/rh"/>
-                  <j:endConditional target="#occurrence_413_occurrence_411_occurrence_410_occurrence_409_occurrence_408_festival_concluding_har_rh"/>
-                  <j:conditional xml:id="occurrence_413_occurrence_411_occurrence_410_occurrence_409_occurrence_408_festival_concluding_har_sukkot">
+                  <j:endConditional target="#occurrence_475_occurrence_473_occurrence_472_occurrence_471_occurrence_470_festival_concluding_har_rh"/>
+                  <j:conditional xml:id="occurrence_475_occurrence_473_occurrence_472_occurrence_471_occurrence_470_festival_concluding_har_sukkot">
                     <tei:note type="instruction" xml:lang="en">On Sukkoth:</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="sukkot">
@@ -325,10 +325,11 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/sukkot"/>
-                  <j:endConditional target="#occurrence_413_occurrence_411_occurrence_410_occurrence_409_occurrence_408_festival_concluding_har_sukkot"/>
+                  <j:endConditional target="#occurrence_475_occurrence_473_occurrence_472_occurrence_471_occurrence_470_festival_concluding_har_sukkot"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yezakkenu"/>
-                  <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/magdil"/>
-                  <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/grace_oseh"/>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/migdol"/>
+                  <tei:pb n="769" ed="1949 concluding_prayers" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n793_medium.jpg"/>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/grace_verses"/>
                 </tei:div>
               </tei:div>
@@ -351,14 +352,14 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_erusin"/>
           <tei:note type="instruction" xml:lang="en">The groom, placing the ring on the forefinger of the bride’s right hand:</tei:note>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:harei_at_mequddeshet"/>
-          <j:conditional xml:id="occurrence_422_festival_concluding_seven">
+          <j:conditional xml:id="occurrence_484_festival_concluding_seven">
             <tei:fs type="opensiddur:quorum">
               <tei:f name="minyan">
                 <tei:binary value="true"/>
               </tei:f>
             </tei:fs>
           </j:conditional>
-          <j:declare xml:id="occurrence_422_festival_concluding_seven_public_context">
+          <j:declare xml:id="occurrence_484_festival_concluding_seven_public_context">
             <tei:fs type="opensiddur:quorum">
               <tei:f name="minyan">
                 <tei:binary value="true"/>
@@ -377,21 +378,21 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sheva_berakhot/sammeach_tesammach"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sheva_berakhot/asher_bara"/>
           </tei:div>
-          <j:endDeclare target="#occurrence_422_festival_concluding_seven_public_context"/>
-          <j:endConditional target="#occurrence_422_festival_concluding_seven"/>
+          <j:endDeclare target="#occurrence_484_festival_concluding_seven_public_context"/>
+          <j:endConditional target="#occurrence_484_festival_concluding_seven"/>
           <tei:div>
             <tei:head>ברכת המזון לנשואין</tei:head>
             <tei:head>GRACE AFTER THE WEDDING MEAL</tei:head>
             <tei:note type="instruction" xml:lang="en">Leader:</tei:note>
             <j:transclude type="external" target="urn:x-opensiddur:text:poem:devai_haser"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/wedding_zimmun"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/wedding_zimmun"/>
             <tei:note type="instruction" xml:lang="en">Company, then Leader:</tei:note>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/wedding_response"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/wedding_response"/>
             <tei:div>
               <tei:div>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/hazan"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/nodeh"/>
-                <j:conditional xml:id="occurrence_422_occurrence_421_occurrence_419_occurrence_415_festival_concluding_grace_chanukah">
+                <j:conditional xml:id="occurrence_484_occurrence_483_occurrence_481_occurrence_477_festival_concluding_grace_chanukah">
                   <tei:note type="instruction" xml:lang="en">On Ḥanukkah add:</tei:note>
                   <tei:fs type="opensiddur:holiday">
                     <tei:f name="hanukkah">
@@ -399,9 +400,9 @@
                     </tei:f>
                   </tei:fs>
                 </j:conditional>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/grace_chanukah"/>
-                <j:endConditional target="#occurrence_422_occurrence_421_occurrence_419_occurrence_415_festival_concluding_grace_chanukah"/>
-                <j:conditional xml:id="occurrence_422_occurrence_421_occurrence_419_occurrence_415_festival_concluding_grace_purim">
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/chanukah"/>
+                <j:endConditional target="#occurrence_484_occurrence_483_occurrence_481_occurrence_477_festival_concluding_grace_chanukah"/>
+                <j:conditional xml:id="occurrence_484_occurrence_483_occurrence_481_occurrence_477_festival_concluding_grace_purim">
                   <tei:note type="instruction" xml:lang="en">On Purim add:</tei:note>
                   <tei:fs type="opensiddur:holiday">
                     <tei:f name="purim-observed">
@@ -409,11 +410,11 @@
                     </tei:f>
                   </tei:fs>
                 </j:conditional>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/grace_purim"/>
-                <j:endConditional target="#occurrence_422_occurrence_421_occurrence_419_occurrence_415_festival_concluding_grace_purim"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/purim"/>
+                <j:endConditional target="#occurrence_484_occurrence_483_occurrence_481_occurrence_477_festival_concluding_grace_purim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/veal_hakol"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/rachem"/>
-                <j:conditional xml:id="occurrence_422_occurrence_421_occurrence_419_occurrence_415_festival_concluding_retzeh">
+                <j:conditional xml:id="occurrence_484_occurrence_483_occurrence_481_occurrence_477_festival_concluding_retzeh">
                   <tei:note type="instruction" xml:lang="en">On Sabbath add:</tei:note>
                   <tei:fs type="opensiddur:day-of-week">
                     <tei:f name="hebrew-day">
@@ -422,8 +423,8 @@
                   </tei:fs>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/retzeh_vehachalitzenu"/>
-                <j:endConditional target="#occurrence_422_occurrence_421_occurrence_419_occurrence_415_festival_concluding_retzeh"/>
-                <j:conditional xml:id="occurrence_422_occurrence_421_occurrence_419_occurrence_415_festival_concluding_yaaleh">
+                <j:endConditional target="#occurrence_484_occurrence_483_occurrence_481_occurrence_477_festival_concluding_retzeh"/>
+                <j:conditional xml:id="occurrence_484_occurrence_483_occurrence_481_occurrence_477_festival_concluding_yaaleh">
                   <tei:note type="instruction" xml:lang="en">On Rosh Ḥodesh and festivals add:</tei:note>
                   <j:any>
                     <tei:fs type="opensiddur:holiday">
@@ -461,7 +462,7 @@
                   </j:any>
                 </j:conditional>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/yaaleh_veyavo"/>
-                <j:endConditional target="#occurrence_422_occurrence_421_occurrence_419_occurrence_415_festival_concluding_yaaleh"/>
+                <j:endConditional target="#occurrence_484_occurrence_483_occurrence_481_occurrence_477_festival_concluding_yaaleh"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/uveneh_yerushalayim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/hatov_vehametiv"/>
               </tei:div>
@@ -477,7 +478,7 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yishlach_berakhah"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yishlach_lanu"/>
                   <tei:note type="instruction" xml:lang="en">Variations suitable to different occasions:</tei:note>
-                  <j:conditional xml:id="occurrence_422_occurrence_421_occurrence_419_occurrence_418_occurrence_416_festival_concluding_self">
+                  <j:conditional xml:id="occurrence_484_occurrence_483_occurrence_481_occurrence_480_occurrence_478_festival_concluding_self">
                     <tei:note type="instruction" xml:lang="en">At one’s own table:</tei:note>
                     <j:none>
                       <tei:fs type="opensiddur:meal-context">
@@ -488,8 +489,8 @@
                     </j:none>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/self"/>
-                  <j:endConditional target="#occurrence_422_occurrence_421_occurrence_419_occurrence_418_occurrence_416_festival_concluding_self"/>
-                  <j:conditional xml:id="occurrence_422_occurrence_421_occurrence_419_occurrence_418_occurrence_416_festival_concluding_hosts">
+                  <j:endConditional target="#occurrence_484_occurrence_483_occurrence_481_occurrence_480_occurrence_478_festival_concluding_self"/>
+                  <j:conditional xml:id="occurrence_484_occurrence_483_occurrence_481_occurrence_480_occurrence_478_festival_concluding_hosts">
                     <tei:note type="instruction" xml:lang="en">When a guest:</tei:note>
                     <tei:fs type="opensiddur:meal-context">
                       <tei:f name="guest">
@@ -498,12 +499,12 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/hosts"/>
-                  <j:endConditional target="#occurrence_422_occurrence_421_occurrence_419_occurrence_418_occurrence_416_festival_concluding_hosts"/>
+                  <j:endConditional target="#occurrence_484_occurrence_483_occurrence_481_occurrence_480_occurrence_478_festival_concluding_hosts"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/all"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/bamarom"/>
                 </tei:div>
                 <tei:div>
-                  <j:conditional xml:id="occurrence_422_occurrence_421_occurrence_419_occurrence_418_occurrence_417_festival_concluding_har_shabbat">
+                  <j:conditional xml:id="occurrence_484_occurrence_483_occurrence_481_occurrence_480_occurrence_479_festival_concluding_har_shabbat">
                     <tei:note type="instruction" xml:lang="en">On Sabbath:</tei:note>
                     <tei:fs type="opensiddur:day-of-week">
                       <tei:f name="hebrew-day">
@@ -512,8 +513,8 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yanchilenu_shabbat"/>
-                  <j:endConditional target="#occurrence_422_occurrence_421_occurrence_419_occurrence_418_occurrence_417_festival_concluding_har_shabbat"/>
-                  <j:conditional xml:id="occurrence_422_occurrence_421_occurrence_419_occurrence_418_occurrence_417_festival_concluding_har_rc">
+                  <j:endConditional target="#occurrence_484_occurrence_483_occurrence_481_occurrence_480_occurrence_479_festival_concluding_har_shabbat"/>
+                  <j:conditional xml:id="occurrence_484_occurrence_483_occurrence_481_occurrence_480_occurrence_479_festival_concluding_har_rc">
                     <tei:note type="instruction" xml:lang="en">On Rosh Ḥodesh:</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="rosh-hodesh">
@@ -522,8 +523,8 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/rc"/>
-                  <j:endConditional target="#occurrence_422_occurrence_421_occurrence_419_occurrence_418_occurrence_417_festival_concluding_har_rc"/>
-                  <j:conditional xml:id="occurrence_422_occurrence_421_occurrence_419_occurrence_418_occurrence_417_festival_concluding_har_festival">
+                  <j:endConditional target="#occurrence_484_occurrence_483_occurrence_481_occurrence_480_occurrence_479_festival_concluding_har_rc"/>
+                  <j:conditional xml:id="occurrence_484_occurrence_483_occurrence_481_occurrence_480_occurrence_479_festival_concluding_har_festival">
                     <tei:note type="instruction" xml:lang="en">On festivals:</tei:note>
                     <tei:fs type="opensiddur:holiday-aggregate">
                       <tei:f name="yom-tov">
@@ -532,8 +533,8 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yanchilenu_tov"/>
-                  <j:endConditional target="#occurrence_422_occurrence_421_occurrence_419_occurrence_418_occurrence_417_festival_concluding_har_festival"/>
-                  <j:conditional xml:id="occurrence_422_occurrence_421_occurrence_419_occurrence_418_occurrence_417_festival_concluding_har_rh">
+                  <j:endConditional target="#occurrence_484_occurrence_483_occurrence_481_occurrence_480_occurrence_479_festival_concluding_har_festival"/>
+                  <j:conditional xml:id="occurrence_484_occurrence_483_occurrence_481_occurrence_480_occurrence_479_festival_concluding_har_rh">
                     <tei:note type="instruction" xml:lang="en">On Rosh Hashanah:</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="rosh-hashana">
@@ -542,8 +543,8 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/rh"/>
-                  <j:endConditional target="#occurrence_422_occurrence_421_occurrence_419_occurrence_418_occurrence_417_festival_concluding_har_rh"/>
-                  <j:conditional xml:id="occurrence_422_occurrence_421_occurrence_419_occurrence_418_occurrence_417_festival_concluding_har_sukkot">
+                  <j:endConditional target="#occurrence_484_occurrence_483_occurrence_481_occurrence_480_occurrence_479_festival_concluding_har_rh"/>
+                  <j:conditional xml:id="occurrence_484_occurrence_483_occurrence_481_occurrence_480_occurrence_479_festival_concluding_har_sukkot">
                     <tei:note type="instruction" xml:lang="en">On Sukkoth:</tei:note>
                     <tei:fs type="opensiddur:holiday">
                       <tei:f name="sukkot">
@@ -552,15 +553,16 @@
                     </tei:fs>
                   </j:conditional>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/sukkot"/>
-                  <j:endConditional target="#occurrence_422_occurrence_421_occurrence_419_occurrence_418_occurrence_417_festival_concluding_har_sukkot"/>
+                  <j:endConditional target="#occurrence_484_occurrence_483_occurrence_481_occurrence_480_occurrence_479_festival_concluding_har_sukkot"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yezakkenu"/>
-                  <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/magdil"/>
-                  <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/grace_oseh"/>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/migdol"/>
+                  <tei:pb n="769" ed="1949 concluding_prayers" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n793_medium.jpg"/>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/grace_verses"/>
                 </tei:div>
               </tei:div>
             </tei:div>
-            <j:conditional xml:id="occurrence_422_occurrence_421_festival_concluding_seven_meal">
+            <j:conditional xml:id="occurrence_484_occurrence_483_festival_concluding_seven_meal">
               <tei:note type="instruction" xml:lang="en">With a minyan:</tei:note>
               <tei:fs type="opensiddur:quorum">
                 <tei:f name="minyan">
@@ -568,7 +570,7 @@
                 </tei:f>
               </tei:fs>
             </j:conditional>
-            <j:declare xml:id="occurrence_422_occurrence_421_festival_concluding_seven_meal_public_context">
+            <j:declare xml:id="occurrence_484_occurrence_483_festival_concluding_seven_meal_public_context">
               <tei:fs type="opensiddur:quorum">
                 <tei:f name="minyan">
                   <tei:binary value="true"/>
@@ -586,39 +588,39 @@
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sheva_berakhot/asher_bara"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:borei_peri_hagafen"/>
             </tei:div>
-            <j:endDeclare target="#occurrence_422_occurrence_421_festival_concluding_seven_meal_public_context"/>
-            <j:endConditional target="#occurrence_422_occurrence_421_festival_concluding_seven_meal"/>
+            <j:endDeclare target="#occurrence_484_occurrence_483_festival_concluding_seven_meal_public_context"/>
+            <j:endConditional target="#occurrence_484_occurrence_483_festival_concluding_seven_meal"/>
           </tei:div>
         </tei:div>
         <tei:div>
           <tei:head>בְּרִית מִילָה</tei:head>
           <tei:head>BRITH MILAH</tei:head>
           <tei:note type="instruction" xml:lang="en">When the child is brought for circumcision, the guests rise and say:</tei:note>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/milah_welcome"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:berit_milah/welcome"/>
           <tei:note type="instruction" xml:lang="en">The father of the child:</tei:note>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/milah_ready"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:berit_milah/ready"/>
           <tei:note type="instruction" xml:lang="en">The Mohel, placing the child upon the sandek’s knees:</tei:note>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/milah_elijah"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/milah_verses"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:berit_milah/elijah"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:berit_milah/verses"/>
           <tei:note type="instruction" xml:lang="en">All:</tei:note>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/milah_all"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:berit_milah/all"/>
           <tei:note type="instruction" xml:lang="en">The Mohel, before operating:</tei:note>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hamilah"/>
           <tei:note type="instruction" xml:lang="en">The father, after the circumcision:</tei:note>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:lehakhniso_bivrito"/>
           <tei:note type="instruction" xml:lang="en">All:</tei:note>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/milah_response"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:berit_milah/response"/>
           <tei:note type="instruction" xml:lang="en">The Mohel:</tei:note>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:borei_peri_hagafen"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:asher_qiddesh_yedid"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/milah_name"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:berit_milah/name"/>
           <tei:div>
             <tei:head>בִּרְכַּת הַמָּזוֹן לִבְרִית מִילָה</tei:head>
             <tei:head>GRACE AFTER THE BRITH MILAH</tei:head>
             <tei:note type="instruction" xml:lang="en">Leader:</tei:note>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/milah_grace_invitation"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/zimmun/berit_milah/invitation"/>
             <tei:note type="instruction" xml:lang="en">Company, then Leader:</tei:note>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/milah_grace_response"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/zimmun/berit_milah/response"/>
             <tei:div>
               <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">ברשות אל איום</tei:head>
               <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Birshut El Ayom</tei:head>
@@ -647,7 +649,7 @@
             <tei:div>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/hazan"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/nodeh"/>
-              <j:conditional xml:id="occurrence_429_occurrence_428_occurrence_424_festival_concluding_grace_chanukah">
+              <j:conditional xml:id="occurrence_491_occurrence_490_occurrence_486_festival_concluding_grace_chanukah">
                 <tei:note type="instruction" xml:lang="en">On Ḥanukkah add:</tei:note>
                 <tei:fs type="opensiddur:holiday">
                   <tei:f name="hanukkah">
@@ -655,9 +657,9 @@
                   </tei:f>
                 </tei:fs>
               </j:conditional>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/grace_chanukah"/>
-              <j:endConditional target="#occurrence_429_occurrence_428_occurrence_424_festival_concluding_grace_chanukah"/>
-              <j:conditional xml:id="occurrence_429_occurrence_428_occurrence_424_festival_concluding_grace_purim">
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/chanukah"/>
+              <j:endConditional target="#occurrence_491_occurrence_490_occurrence_486_festival_concluding_grace_chanukah"/>
+              <j:conditional xml:id="occurrence_491_occurrence_490_occurrence_486_festival_concluding_grace_purim">
                 <tei:note type="instruction" xml:lang="en">On Purim add:</tei:note>
                 <tei:fs type="opensiddur:holiday">
                   <tei:f name="purim-observed">
@@ -665,11 +667,11 @@
                   </tei:f>
                 </tei:fs>
               </j:conditional>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/grace_purim"/>
-              <j:endConditional target="#occurrence_429_occurrence_428_occurrence_424_festival_concluding_grace_purim"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/purim"/>
+              <j:endConditional target="#occurrence_491_occurrence_490_occurrence_486_festival_concluding_grace_purim"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/veal_hakol"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/rachem"/>
-              <j:conditional xml:id="occurrence_429_occurrence_428_occurrence_424_festival_concluding_retzeh">
+              <j:conditional xml:id="occurrence_491_occurrence_490_occurrence_486_festival_concluding_retzeh">
                 <tei:note type="instruction" xml:lang="en">On Sabbath add:</tei:note>
                 <tei:fs type="opensiddur:day-of-week">
                   <tei:f name="hebrew-day">
@@ -678,8 +680,8 @@
                 </tei:fs>
               </j:conditional>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/retzeh_vehachalitzenu"/>
-              <j:endConditional target="#occurrence_429_occurrence_428_occurrence_424_festival_concluding_retzeh"/>
-              <j:conditional xml:id="occurrence_429_occurrence_428_occurrence_424_festival_concluding_yaaleh">
+              <j:endConditional target="#occurrence_491_occurrence_490_occurrence_486_festival_concluding_retzeh"/>
+              <j:conditional xml:id="occurrence_491_occurrence_490_occurrence_486_festival_concluding_yaaleh">
                 <tei:note type="instruction" xml:lang="en">On Rosh Ḥodesh and festivals add:</tei:note>
                 <j:any>
                   <tei:fs type="opensiddur:holiday">
@@ -717,7 +719,7 @@
                 </j:any>
               </j:conditional>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/yaaleh_veyavo"/>
-              <j:endConditional target="#occurrence_429_occurrence_428_occurrence_424_festival_concluding_yaaleh"/>
+              <j:endConditional target="#occurrence_491_occurrence_490_occurrence_486_festival_concluding_yaaleh"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/uveneh_yerushalayim"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/hatov_vehametiv"/>
             </tei:div>
@@ -730,7 +732,7 @@
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yishlach_berakhah"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yishlach_lanu"/>
               <tei:note type="instruction" xml:lang="en">Variations suitable to different occasions:</tei:note>
-              <j:conditional xml:id="occurrence_429_occurrence_428_occurrence_425_festival_concluding_self">
+              <j:conditional xml:id="occurrence_491_occurrence_490_occurrence_487_festival_concluding_self">
                 <tei:note type="instruction" xml:lang="en">At one’s own table:</tei:note>
                 <j:none>
                   <tei:fs type="opensiddur:meal-context">
@@ -741,8 +743,8 @@
                 </j:none>
               </j:conditional>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/self"/>
-              <j:endConditional target="#occurrence_429_occurrence_428_occurrence_425_festival_concluding_self"/>
-              <j:conditional xml:id="occurrence_429_occurrence_428_occurrence_425_festival_concluding_hosts">
+              <j:endConditional target="#occurrence_491_occurrence_490_occurrence_487_festival_concluding_self"/>
+              <j:conditional xml:id="occurrence_491_occurrence_490_occurrence_487_festival_concluding_hosts">
                 <tei:note type="instruction" xml:lang="en">When a guest:</tei:note>
                 <tei:fs type="opensiddur:meal-context">
                   <tei:f name="guest">
@@ -751,7 +753,7 @@
                 </tei:fs>
               </j:conditional>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/hosts"/>
-              <j:endConditional target="#occurrence_429_occurrence_428_occurrence_425_festival_concluding_hosts"/>
+              <j:endConditional target="#occurrence_491_occurrence_490_occurrence_487_festival_concluding_hosts"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/all"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/bamarom"/>
             </tei:div>
@@ -766,7 +768,7 @@
               <j:transclude type="external" target="urn:x-opensiddur:text:poem:harachaman_berit_milah/6"/>
             </tei:div>
             <tei:div>
-              <j:conditional xml:id="occurrence_429_occurrence_428_occurrence_427_festival_concluding_har_shabbat">
+              <j:conditional xml:id="occurrence_491_occurrence_490_occurrence_489_festival_concluding_har_shabbat">
                 <tei:note type="instruction" xml:lang="en">On Sabbath:</tei:note>
                 <tei:fs type="opensiddur:day-of-week">
                   <tei:f name="hebrew-day">
@@ -775,8 +777,8 @@
                 </tei:fs>
               </j:conditional>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yanchilenu_shabbat"/>
-              <j:endConditional target="#occurrence_429_occurrence_428_occurrence_427_festival_concluding_har_shabbat"/>
-              <j:conditional xml:id="occurrence_429_occurrence_428_occurrence_427_festival_concluding_har_rc">
+              <j:endConditional target="#occurrence_491_occurrence_490_occurrence_489_festival_concluding_har_shabbat"/>
+              <j:conditional xml:id="occurrence_491_occurrence_490_occurrence_489_festival_concluding_har_rc">
                 <tei:note type="instruction" xml:lang="en">On Rosh Ḥodesh:</tei:note>
                 <tei:fs type="opensiddur:holiday">
                   <tei:f name="rosh-hodesh">
@@ -785,8 +787,8 @@
                 </tei:fs>
               </j:conditional>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/rc"/>
-              <j:endConditional target="#occurrence_429_occurrence_428_occurrence_427_festival_concluding_har_rc"/>
-              <j:conditional xml:id="occurrence_429_occurrence_428_occurrence_427_festival_concluding_har_festival">
+              <j:endConditional target="#occurrence_491_occurrence_490_occurrence_489_festival_concluding_har_rc"/>
+              <j:conditional xml:id="occurrence_491_occurrence_490_occurrence_489_festival_concluding_har_festival">
                 <tei:note type="instruction" xml:lang="en">On festivals:</tei:note>
                 <tei:fs type="opensiddur:holiday-aggregate">
                   <tei:f name="yom-tov">
@@ -795,8 +797,8 @@
                 </tei:fs>
               </j:conditional>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yanchilenu_tov"/>
-              <j:endConditional target="#occurrence_429_occurrence_428_occurrence_427_festival_concluding_har_festival"/>
-              <j:conditional xml:id="occurrence_429_occurrence_428_occurrence_427_festival_concluding_har_rh">
+              <j:endConditional target="#occurrence_491_occurrence_490_occurrence_489_festival_concluding_har_festival"/>
+              <j:conditional xml:id="occurrence_491_occurrence_490_occurrence_489_festival_concluding_har_rh">
                 <tei:note type="instruction" xml:lang="en">On Rosh Hashanah:</tei:note>
                 <tei:fs type="opensiddur:holiday">
                   <tei:f name="rosh-hashana">
@@ -805,8 +807,8 @@
                 </tei:fs>
               </j:conditional>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/rh"/>
-              <j:endConditional target="#occurrence_429_occurrence_428_occurrence_427_festival_concluding_har_rh"/>
-              <j:conditional xml:id="occurrence_429_occurrence_428_occurrence_427_festival_concluding_har_sukkot">
+              <j:endConditional target="#occurrence_491_occurrence_490_occurrence_489_festival_concluding_har_rh"/>
+              <j:conditional xml:id="occurrence_491_occurrence_490_occurrence_489_festival_concluding_har_sukkot">
                 <tei:note type="instruction" xml:lang="en">On Sukkoth:</tei:note>
                 <tei:fs type="opensiddur:holiday">
                   <tei:f name="sukkot">
@@ -815,10 +817,11 @@
                 </tei:fs>
               </j:conditional>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/sukkot"/>
-              <j:endConditional target="#occurrence_429_occurrence_428_occurrence_427_festival_concluding_har_sukkot"/>
+              <j:endConditional target="#occurrence_491_occurrence_490_occurrence_489_festival_concluding_har_sukkot"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yezakkenu"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/magdil"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/grace_oseh"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/migdol"/>
+              <tei:pb n="769" ed="1949 concluding_prayers" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n793_medium.jpg"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/grace_verses"/>
             </tei:div>
           </tei:div>
@@ -828,18 +831,18 @@
           <tei:head>REDEMPTION OF THE FIRST-BORN SON</tei:head>
           <tei:note type="instruction" xml:lang="en">Performed on the thirty-first day after birth. Should the child’s father be a kohen or a Levite, or the mother the daughter of a kohen or Levite, they are exempt from this duty. If the thirty-first day falls on a Sabbath or a major festival, the Pidyon ha-Ben is postponed until the following day.</tei:note>
           <tei:note type="instruction" xml:lang="en">Presenting the child to the kohen, the father says:</tei:note>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/pidyon_present"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:pidyon_haben/present"/>
           <tei:note type="instruction" xml:lang="en">Kohen:</tei:note>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/pidyon_question"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:pidyon_haben/question"/>
           <tei:note type="instruction" xml:lang="en">Father:</tei:note>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/pidyon_answer"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:pidyon_haben/answer"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_pidyon_haben"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shehecheyanu"/>
           <tei:note type="instruction" xml:lang="en">Holding the redemption-money over the child’s head, the kohen says:</tei:note>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/pidyon_exchange"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:pidyon_haben/exchange"/>
           <tei:note type="instruction" xml:lang="en">Placing his hand on the child’s head:</tei:note>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/pidyon_child_blessing"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/pidyon_closing"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:pidyon_haben/child_blessing"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:pidyon_haben/closing"/>
         </tei:div>
         <tei:div>
           <tei:head>תְּפִלַּת הַדֶּרֶךְ</tei:head>
@@ -868,7 +871,7 @@
         <tei:div>
           <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">סדר קבורה</tei:head>
           <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Burial service</tei:head>
-          <j:conditional xml:id="occurrence_438_festival_tzidduq_calendar">
+          <j:conditional xml:id="occurrence_501_festival_tzidduq_calendar">
             <j:none>
               <tei:fs type="opensiddur:holiday">
                 <tei:f name="rosh-hodesh">
@@ -994,12 +997,12 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tzidduq_hadin/9"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tzidduq_hadin/10"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:jeremiah/32/19"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/tzidduq_psalm92"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/tzidduq_job"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/tzidduq_psalm78"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tzidduq_hadin/psalms_92_16"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tzidduq_hadin/job_1_21"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tzidduq_hadin/psalms_78_38"/>
           </tei:div>
-          <j:endConditional target="#occurrence_438_festival_tzidduq_calendar"/>
-          <j:conditional xml:id="occurrence_438_festival_burial_expanded">
+          <j:endConditional target="#occurrence_501_festival_tzidduq_calendar"/>
+          <j:conditional xml:id="occurrence_501_festival_burial_expanded">
             <tei:note type="instruction" xml:lang="en">With a minyan, when Tzidduk Hadin is recited:</tei:note>
             <j:none>
               <j:none>
@@ -1127,13 +1130,16 @@
             <tei:head xml:lang="en">MOURNERS’ KADDISH</tei:head>
             <tei:note type="instruction" xml:lang="en">Recited after the burial</tei:note>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/deitchadata/opening"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/burial_kaddish_response"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/burial_kaddish_praise"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/burial_kaddish_peace"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/burial_kaddish_oseh"/>
+            <tei:pb n="739" ed="1949 lifecycle" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n763_medium.jpg"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/deitchadata/praise"/>
+            <tei:pb n="739" ed="1949 lifecycle" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n763_medium.jpg"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/yehe_shelama"/>
+            <tei:pb n="739" ed="1949 lifecycle" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n763_medium.jpg"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom"/>
           </tei:div>
-          <j:endConditional target="#occurrence_438_festival_burial_expanded"/>
-          <j:conditional xml:id="occurrence_438_festival_burial_regular">
+          <j:endConditional target="#occurrence_501_festival_burial_expanded"/>
+          <j:conditional xml:id="occurrence_501_festival_burial_regular">
             <j:none>
               <j:none>
                 <tei:fs type="opensiddur:quorum">
@@ -1255,20 +1261,26 @@
             </j:none>
           </j:conditional>
           <tei:note type="description" xml:lang="en">With a minyan, when Tzidduk Hadin is omitted, recite regular Mourner’s Kaddish:</tei:note>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom"/>
-          <j:endConditional target="#occurrence_438_festival_burial_regular"/>
+          <tei:div>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitbarakh"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/yehe_shelama"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom"/>
+          </tei:div>
+          <j:endConditional target="#occurrence_501_festival_burial_regular"/>
           <tei:note type="instruction" xml:lang="en">On leaving the burial ground all wash their hands and say:</tei:note>
           <j:transclude type="external" target="urn:x-opensiddur:text:bible:isaiah/25/8"/>
           <tei:div>
             <tei:head xml:lang="en">FUNERAL SERVICE AT THE CHAPEL</tei:head>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:hosafot/yizkor/text/opening_144_3"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:hosafot/yizkor/text/opening_144_4"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:hosafot/yizkor/text/opening_90_6"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:hosafot/yizkor/text/opening_90_12"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:hosafot/yizkor/text/opening_37_37"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:hosafot/yizkor/text/opening_49_16"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:hosafot/yizkor/text/opening_73_26"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:hosafot/yizkor/text/opening_ecclesiastes_12_7"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yizkor/opening/psalms_144_3"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yizkor/opening/psalms_144_4"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yizkor/opening/psalms_90_6"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yizkor/opening/psalms_90_12"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yizkor/opening/psalms_37_37"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yizkor/opening/psalms_49_16"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yizkor/opening/psalms_73_26"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yizkor/opening/ecclesiastes_12_7"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/23"/>
           </tei:div>
         </tei:div>
@@ -1333,30 +1345,30 @@
             </tei:p>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/6/5" targetEnd="urn:x-opensiddur:text:bible:deuteronomy/6/9"/>
           </tei:div>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/bed_vihi_noam"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_shema_al_hamittah/psalms_90_17"/>
           <tei:div>
             <tei:head>תהלים צא</tei:head>
             <tei:head>PSALM 91</tei:head>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:lifecycle/text/haderekh_psalm91"/>
           </tei:div>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/bed_psalm91_repeat"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_shema_al_hamittah/psalms_91_16_repeat"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/qeriat_shema_al_hamittah/psalm3"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/bed_hashkivenu"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_shema_al_hamittah/hashkivenu"/>
           <tei:div>
             <tei:p>
               <tei:pb n="781" ed="1949 concluding_prayers" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n805_medium.jpg"/>
             </tei:p>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/arvit/barukh_adonai/by_day" targetEnd="urn:x-opensiddur:text:siddur:chol/arvit/barukh_adonai/eloheinu"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barukh_adonai_leolam/by_day" targetEnd="urn:x-opensiddur:text:prayer:barukh_adonai_leolam/eloheinu"/>
           </tei:div>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/bed_yiru"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_shema_al_hamittah/yiru"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:bible:genesis/48/16"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:bible:exodus/15/26"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:bible:zechariah/3/2"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/bed_solomon"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/bed_kohanim"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/bed_guardian"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/bed_salvation"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/bed_angels"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_shema_al_hamittah/psalms_121_4"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_shema_al_hamittah/salvation"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_shema_al_hamittah/angels"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/bed_psalm128"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/4/5"/>
           <tei:div>
@@ -1368,8 +1380,8 @@
         <tei:div>
           <tei:head>קריאת שמע לילדים</tei:head>
           <tei:head>BEDTIME PRAYERS FOR CHILDREN</tei:head>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/child_hamappil"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/child_yehi"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_shema_al_hamittah/yeladim/hamappil"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_shema_al_hamittah/yeladim/yehi"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/6/4"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/barukh_shem"/>
           <tei:div>
@@ -1378,8 +1390,8 @@
             </tei:p>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/6/5" targetEnd="urn:x-opensiddur:text:bible:deuteronomy/6/9"/>
           </tei:div>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/child_barukh"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/child_guardian"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_shema_al_hamittah/yeladim/barukh"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_shema_al_hamittah/yeladim/psalms_121_4"/>
           <tei:div>
             <tei:p>
               <tei:pb n="787" ed="1949 concluding_prayers" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n811_medium.jpg"/>

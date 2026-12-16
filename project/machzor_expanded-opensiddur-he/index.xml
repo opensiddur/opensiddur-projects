@@ -1105,10 +1105,10 @@
                     </tei:f>
                   </tei:fs>
                 </j:declare>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/text/adonai_sefatai"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah_maariv/amidah/avot"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah_maariv/amidah/gevurot"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/text/attah_qadosh"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushat_hashem/attah_qadosh"/>
                 <j:declare xml:id="canonical_caller_wording_3">
                   <tei:fs type="opensiddur:variant">
                     <tei:f name="urn:x-opensiddur:condition:prayer:amidah/uvekhen_ten_pachdekha/kol_without_maqaf_shaltan">
@@ -1174,8 +1174,8 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah_maariv/amidah/avodah"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah_maariv/amidah/hodaah"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah_maariv/amidah/shalom"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/text/elohai_netzor"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/text/yehi_ratzon_temple"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/elohai_netzor/text"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/>
                 <j:endDeclare target="#section_first_night_amidah_settings"/>
               </tei:div>
             </tei:div>
@@ -2541,7 +2541,7 @@
                   </tei:div>
                   <j:endConditional target="#section_torah_berikh_shema_expanded_condition"/>
                 </tei:div>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/gaddelu"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:gaddelu_ladonai_itti"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/lekha_adonai"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hakol"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:av_harachamim/hu_yerachem"/>
@@ -2569,20 +2569,20 @@
                         <tei:div xml:id="section_weekday_aliyah_1_role_0">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu"/>
                           </tei:div>
                         </tei:div>
                         <tei:div xml:id="section_weekday_aliyah_1_role_1">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" xml:lang="he">קהל</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <tei:note type="instruction" xml:lang="en">He then repeats this and continues:</tei:note>
                         <tei:div xml:id="section_weekday_aliyah_1_role_3">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing"/>
@@ -2598,20 +2598,20 @@
                         <tei:div xml:id="section_weekday_aliyah_2_role_0">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu"/>
                           </tei:div>
                         </tei:div>
                         <tei:div xml:id="section_weekday_aliyah_2_role_1">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" xml:lang="he">קהל</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <tei:note type="instruction" xml:lang="en">He then repeats this and continues:</tei:note>
                         <tei:div xml:id="section_weekday_aliyah_2_role_3">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing"/>
@@ -2628,20 +2628,20 @@
                         <tei:div xml:id="section_weekday_aliyah_3_role_0">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu"/>
                           </tei:div>
                         </tei:div>
                         <tei:div xml:id="section_weekday_aliyah_3_role_1">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" xml:lang="he">קהל</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <tei:note type="instruction" xml:lang="en">He then repeats this and continues:</tei:note>
                         <tei:div xml:id="section_weekday_aliyah_3_role_3">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing"/>
@@ -2658,20 +2658,20 @@
                         <tei:div xml:id="section_weekday_aliyah_4_role_0">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu"/>
                           </tei:div>
                         </tei:div>
                         <tei:div xml:id="section_weekday_aliyah_4_role_1">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" xml:lang="he">קהל</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <tei:note type="instruction" xml:lang="en">He then repeats this and continues:</tei:note>
                         <tei:div xml:id="section_weekday_aliyah_4_role_3">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing"/>
@@ -2687,20 +2687,20 @@
                         <tei:div xml:id="section_weekday_aliyah_5_role_0">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu"/>
                           </tei:div>
                         </tei:div>
                         <tei:div xml:id="section_weekday_aliyah_5_role_1">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" xml:lang="he">קהל</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <tei:note type="instruction" xml:lang="en">He then repeats this and continues:</tei:note>
                         <tei:div xml:id="section_weekday_aliyah_5_role_3">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing"/>
@@ -2732,20 +2732,20 @@
                         <tei:div xml:id="section_shabbat_aliyah_1_role_0">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu"/>
                           </tei:div>
                         </tei:div>
                         <tei:div xml:id="section_shabbat_aliyah_1_role_1">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" xml:lang="he">קהל</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <tei:note type="instruction" xml:lang="en">He then repeats this and continues:</tei:note>
                         <tei:div xml:id="section_shabbat_aliyah_1_role_3">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing"/>
@@ -2761,20 +2761,20 @@
                         <tei:div xml:id="section_shabbat_aliyah_2_role_0">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu"/>
                           </tei:div>
                         </tei:div>
                         <tei:div xml:id="section_shabbat_aliyah_2_role_1">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" xml:lang="he">קהל</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <tei:note type="instruction" xml:lang="en">He then repeats this and continues:</tei:note>
                         <tei:div xml:id="section_shabbat_aliyah_2_role_3">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing"/>
@@ -2790,20 +2790,20 @@
                         <tei:div xml:id="section_shabbat_aliyah_3_role_0">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu"/>
                           </tei:div>
                         </tei:div>
                         <tei:div xml:id="section_shabbat_aliyah_3_role_1">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" xml:lang="he">קהל</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <tei:note type="instruction" xml:lang="en">He then repeats this and continues:</tei:note>
                         <tei:div xml:id="section_shabbat_aliyah_3_role_3">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing"/>
@@ -2819,20 +2819,20 @@
                         <tei:div xml:id="section_shabbat_aliyah_4_role_0">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu"/>
                           </tei:div>
                         </tei:div>
                         <tei:div xml:id="section_shabbat_aliyah_4_role_1">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" xml:lang="he">קהל</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <tei:note type="instruction" xml:lang="en">He then repeats this and continues:</tei:note>
                         <tei:div xml:id="section_shabbat_aliyah_4_role_3">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing"/>
@@ -2848,20 +2848,20 @@
                         <tei:div xml:id="section_shabbat_aliyah_5_role_0">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu"/>
                           </tei:div>
                         </tei:div>
                         <tei:div xml:id="section_shabbat_aliyah_5_role_1">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" xml:lang="he">קהל</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <tei:note type="instruction" xml:lang="en">He then repeats this and continues:</tei:note>
                         <tei:div xml:id="section_shabbat_aliyah_5_role_3">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing"/>
@@ -2877,20 +2877,20 @@
                         <tei:div xml:id="section_shabbat_aliyah_6_role_0">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu"/>
                           </tei:div>
                         </tei:div>
                         <tei:div xml:id="section_shabbat_aliyah_6_role_1">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" xml:lang="he">קהל</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <tei:note type="instruction" xml:lang="en">He then repeats this and continues:</tei:note>
                         <tei:div xml:id="section_shabbat_aliyah_6_role_3">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing"/>
@@ -2906,20 +2906,20 @@
                         <tei:div xml:id="section_shabbat_aliyah_7_role_0">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu"/>
                           </tei:div>
                         </tei:div>
                         <tei:div xml:id="section_shabbat_aliyah_7_role_1">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" xml:lang="he">קהל</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <tei:note type="instruction" xml:lang="en">He then repeats this and continues:</tei:note>
                         <tei:div xml:id="section_shabbat_aliyah_7_role_3">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                           </tei:div>
                         </tei:div>
                         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing"/>
@@ -2942,20 +2942,20 @@
                     <tei:div xml:id="section_maftir_aliyah_role_0">
                       <tei:div>
                         <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/call"/>
+                        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu"/>
                       </tei:div>
                     </tei:div>
                     <tei:div xml:id="section_maftir_aliyah_role_1">
                       <tei:div>
                         <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" xml:lang="he">קהל</tei:note>
-                        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                       </tei:div>
                     </tei:div>
                     <tei:note type="instruction" xml:lang="en">He then repeats this and continues:</tei:note>
                     <tei:div xml:id="section_maftir_aliyah_role_3">
                       <tei:div>
                         <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/oleh" xml:lang="he">העולה לתורה</tei:note>
-                        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/barekhu/response"/>
+                        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh"/>
                       </tei:div>
                     </tei:div>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing"/>
@@ -3802,7 +3802,7 @@
                       </tei:div>
                     </tei:div>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/repetition/vattitten_lanu"/>
-                    <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/text/umippenei"/>
+                    <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/umippenei"/>
                     <tei:div xml:id="section_musaf_tikkun_at_umippenei">
                       <tei:div>
                         <tei:note type="description" xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/codex">כשהחזן אומר ומפני חטאינו אומרים תפלה זו.</tei:note>
@@ -5101,7 +5101,7 @@
                         </tei:f>
                       </tei:fs>
                     </j:declare>
-                    <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/text/vekhol_hachayyim"/>
+                    <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha"/>
                     <j:endDeclare target="#canonical_caller_wording_12"/>
                     <tei:div xml:id="section_musaf_repetition_kohanim_intro">
                       <tei:div>
