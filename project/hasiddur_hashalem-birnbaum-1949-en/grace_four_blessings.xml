@@ -38,14 +38,14 @@
               <tei:numeric value="1" max="8"/>
             </tei:f>
           </tei:fs>
-        </j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:siddur:concluding_prayers/text/grace_chanukah"/><j:endConditional target="#festival_concluding_grace_chanukah"/><j:conditional xml:id="festival_concluding_grace_purim">
+        </j:conditional><tei:pb n="762" ed="1949 berakhot/meals" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n786_medium.jpg"/><j:declare xml:id="printing_grace_chanukah_1"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:prayer:al_hanissim/chanukah/al_hanissim/bizman"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:al_hanissim/chanukah/al_hanissim/bazzeman"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:al_hanissim/chanukah/bimei/chashmonay"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:al_hanissim/chanukah/bimei/chashmonai"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:al_hanissim/chanukah/bimei/tehorim_comma"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:al_hanissim/chanukah/bimei/tehorim_period"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:al_hanissim/chanukah/bimei/hanukkah_plain_h"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:al_hanissim/chanukah/bimei/hanukkah_dotted_h"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hanissim/chanukah/al_hanissim"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hanissim/chanukah/bimei"/><j:endDeclare target="#printing_grace_chanukah_1"/><j:endConditional target="#festival_concluding_grace_chanukah"/><j:conditional xml:id="festival_concluding_grace_purim">
           <tei:note type="instruction" xml:lang="en">On Purim add:</tei:note>
           <tei:fs type="opensiddur:holiday">
             <tei:f name="purim-observed">
               <tei:numeric value="1" max="1"/>
             </tei:f>
           </tei:fs>
-        </j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:siddur:concluding_prayers/text/grace_purim"/><j:endConditional target="#festival_concluding_grace_purim"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/veal_hakol"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/rachem"/><j:conditional xml:id="festival_concluding_retzeh">
+        </j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/purim"/><j:endConditional target="#festival_concluding_grace_purim"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/veal_hakol"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/rachem"/><j:conditional xml:id="festival_concluding_retzeh">
           <tei:note type="instruction" xml:lang="en">On Sabbath add:</tei:note>
           <tei:fs type="opensiddur:day-of-week">
             <tei:f name="hebrew-day">

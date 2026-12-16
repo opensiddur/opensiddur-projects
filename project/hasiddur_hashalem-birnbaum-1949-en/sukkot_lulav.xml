@@ -31,14 +31,14 @@
   </tei:teiHeader>
   <tei:text>
     <tei:body>
-<tei:div corresp="urn:x-opensiddur:text:prayer:netilat_lulav"><tei:head>WAVING THE LULAV</tei:head><j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/lulav_lulav_intent"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/lulav_lulav_blessing"/><j:conditional xml:id="festival_sukkot_first_use">
+<tei:div corresp="urn:x-opensiddur:text:prayer:netilat_lulav"><tei:head>WAVING THE LULAV</tei:head><j:transclude type="external" target="urn:x-opensiddur:text:prayer:netilat_lulav/lulav_intent"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:netilat_lulav/lulav_blessing"/><j:conditional xml:id="festival_sukkot_first_use">
           <tei:note type="instruction" xml:lang="en">On the first day of waving the lulav add:</tei:note>
           <tei:fs type="opensiddur:practice">
             <tei:f name="lulav-first-use">
               <tei:binary value="true"/>
             </tei:f>
           </tei:fs>
-        </j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:siddur:sukkot/text/lulav_shehecheyanu"/><j:endConditional target="#festival_sukkot_first_use"/></tei:div>
+        </j:conditional><tei:pb n="678" ed="1949 sukkot/rites" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n702_medium.jpg"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:shehecheyanu"/><j:endConditional target="#festival_sukkot_first_use"/></tei:div>
     </tei:body>
   </tei:text>
 </tei:TEI>
