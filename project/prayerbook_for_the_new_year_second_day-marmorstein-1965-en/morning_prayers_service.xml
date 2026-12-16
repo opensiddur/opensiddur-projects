@@ -131,6 +131,9 @@
                 <tei:f name="urn:x-opensiddur:condition:prayer:shema/shema_yisrael/second_day_night_printing">
                   <tei:binary value="false"/>
                 </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:shema/shema_yisrael/second_day_shacharit_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
               </tei:fs>
             </j:declare>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/6/4@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
@@ -178,8 +181,30 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yotzer_or/lael_barukh@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yotzer_or/or_chadash@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ahavah_rabbah@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/shema_yisrael@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/barukh_shem@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
+          <j:declare xml:id="shacharit_shema_yisrael_wording">
+            <tei:fs type="opensiddur:variant">
+              <tei:f name="urn:x-opensiddur:condition:prayer:shema/shema_yisrael/second_day_shacharit_printing">
+                <tei:binary value="true"/>
+              </tei:f>
+              <tei:f name="urn:x-opensiddur:condition:prayer:shema/shema_yisrael/second_day_morning_printing">
+                <tei:binary value="false"/>
+              </tei:f>
+              <tei:f name="urn:x-opensiddur:condition:prayer:shema/shema_yisrael/second_day_night_printing">
+                <tei:binary value="false"/>
+              </tei:f>
+            </tei:fs>
+          </j:declare>
+          <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/6/4@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
+          <j:endDeclare target="#shacharit_shema_yisrael_wording"/>
+          <j:declare xml:id="shacharit_barukh_shem_wording">
+            <tei:fs type="opensiddur:variant">
+              <tei:f name="urn:x-opensiddur:condition:prayer:shema/barukh_shem/second_day_printed_translation">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:declare>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/barukh_shem@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
+          <j:endDeclare target="#shacharit_barukh_shem_wording"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/shema/deuteronomy_6@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/shema/deuteronomy_11@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/shema/numbers_15@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
