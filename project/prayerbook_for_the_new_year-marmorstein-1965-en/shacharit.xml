@@ -137,8 +137,19 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yotzer_or/lael_barukh@prayerbook_for_the_new_year-marmorstein-1965-en"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yotzer_or/or_chadash@prayerbook_for_the_new_year-marmorstein-1965-en"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ahavah_rabbah@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/shema_yisrael@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/barukh_shem@prayerbook_for_the_new_year-marmorstein-1965-en"/>
+        <j:declare xml:id="canonical_caller_wording_0">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:shema/shema_yisrael/first_day_night_printing">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:shema/shema_yisrael/first_day_shacharit_printing">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/shema_yisrael@prayerbook_for_the_new_year-marmorstein-1965-en"/>
+        <j:endDeclare target="#canonical_caller_wording_0"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/barukh_shem@prayerbook_for_the_new_year-marmorstein-1965-en"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/shema/deuteronomy_6@prayerbook_for_the_new_year-marmorstein-1965-en"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/shema/deuteronomy_11@prayerbook_for_the_new_year-marmorstein-1965-en"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/shema/numbers_15@prayerbook_for_the_new_year-marmorstein-1965-en"/>
