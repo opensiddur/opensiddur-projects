@@ -1902,6 +1902,15 @@ passages in small print are omitted:</tei:note>
           </tei:div>
         </tei:div>
         <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/musaf/continuation/sections/musaf_tainu_meacharekha">
+          <j:conditional xml:id="daytime_continuation_334">
+            <j:all>
+              <tei:fs type="opensiddur:rite">
+                <tei:f name="metz">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+            </j:all>
+          </j:conditional>
           <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/musaf/continuation/service_occurrences/musaf_tainu_meacharekha_service_rows/1">
             <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/musaf/continuation/occurrences/musaf_tainu_meacharekha/alignment/row_1"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/musaf/continuation/rows/musaf_tainu_meacharekha/row_1@prayerbook_for_the_day_of_atonement-marmorstein-1965-en"/>
@@ -1912,15 +1921,6 @@ passages in small print are omitted:</tei:note>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/musaf/continuation/rows/musaf_tainu_meacharekha/row_2@prayerbook_for_the_day_of_atonement-marmorstein-1965-en"/>
             <tei:milestone unit="stanza"/>
           </tei:div>
-          <j:conditional xml:id="daytime_continuation_336">
-            <j:all>
-              <tei:fs type="opensiddur:rite">
-                <tei:f name="metz">
-                  <tei:binary value="false"/>
-                </tei:f>
-              </tei:fs>
-            </j:all>
-          </j:conditional>
           <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/musaf/continuation/service_occurrences/musaf_tainu_meacharekha_service_rows/3">
             <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/musaf/continuation/occurrences/musaf_tainu_meacharekha/alignment/row_3"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/musaf/continuation/rows/musaf_tainu_meacharekha/row_3@prayerbook_for_the_day_of_atonement-marmorstein-1965-en"/>
@@ -1936,7 +1936,7 @@ passages in small print are omitted:</tei:note>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/musaf/continuation/rows/musaf_tainu_meacharekha/row_5@prayerbook_for_the_day_of_atonement-marmorstein-1965-en"/>
             <tei:milestone unit="stanza"/>
           </tei:div>
-          <j:endConditional target="#daytime_continuation_336"/>
+          <j:endConditional target="#daytime_continuation_334"/>
           <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/musaf/continuation/service_occurrences/musaf_tainu_meacharekha_service_rows/6">
             <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/musaf/continuation/occurrences/musaf_tainu_meacharekha/alignment/row_6"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/musaf/continuation/rows/musaf_tainu_meacharekha/row_6@prayerbook_for_the_day_of_atonement-marmorstein-1965-en"/>
