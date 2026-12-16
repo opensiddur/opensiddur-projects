@@ -45,10 +45,10 @@
             </tei:f>
           </tei:fs>
         </j:conditional>
-        <tei:div>
+        <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/eruv_tavshilin">
           <tei:head xml:lang="he">עֵרוּב תַּבְשִׁילִין</tei:head>
           <tei:head xml:lang="en">ERUV TAVSHILIN</tei:head>
-          <tei:pb n="585" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n609_medium.jpg"/>
+          <tei:pb n="585" ed="1949 shalosh_regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n609_medium.jpg"/>
           <tei:note type="instruction" xml:lang="en">Recited over food on the eve of a festival that is followed by a Sabbath</tei:note>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eruv/blessing"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:eruv_tavshilin/declaration"/>
@@ -92,12 +92,11 @@
             </tei:fs>
           </j:all>
         </j:conditional>
-        <tei:div>
+        <tei:div corresp="urn:x-opensiddur:text:siddur:shalosh_regalim/candles">
           <tei:head xml:lang="he">הַדְלָקַת נֵר שֶׁל יוֹם טוֹב</tei:head>
           <tei:head xml:lang="en">LIGHTING THE FESTIVAL LIGHTS</tei:head>
-          <tei:pb n="585" ed="1949 regalim" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n609_medium.jpg"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hadlaqat_ner_yom_tov"/>
-          <j:conditional xml:id="occurrence_470_festival_candles_shehecheyanu">
+          <j:conditional xml:id="occurrence_457_festival_candles_shehecheyanu">
             <tei:note type="instruction" xml:lang="en">On the first night add:</tei:note>
             <j:any>
               <j:all>
@@ -161,12 +160,12 @@
             </j:any>
           </j:conditional>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shehecheyanu"/>
-          <j:endConditional target="#occurrence_470_festival_candles_shehecheyanu"/>
+          <j:endConditional target="#occurrence_457_festival_candles_shehecheyanu"/>
         </tei:div>
         <j:endConditional target="#expanded_condition_2609"/>
-        <tei:div>
-          <tei:pb n="669" ed="1949 rosh hashana and erev yom kippur" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n693_medium.jpg"/>
-          <j:conditional xml:id="occurrence_474_festival_rh_tashlikh_day">
+        <tei:div corresp="urn:x-opensiddur:text:siddur:rosh_hashanah/tashlikh">
+          <tei:pb n="669" ed="1949 rosh_hashanah/minchah_maariv_and_rites" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n693_medium.jpg"/>
+          <j:conditional xml:id="occurrence_461_festival_rh_tashlikh_day">
             <j:any>
               <j:all>
                 <tei:fs type="opensiddur:hebrew-date">
@@ -206,28 +205,25 @@
           <tei:div>
             <tei:head>תַּשְׁלִיךְ</tei:head>
             <tei:head>TASHLIKH</tei:head>
-            <tei:pb n="669" ed="1949 rosh hashana and erev yom kippur" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n693_medium.jpg"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/text/micah"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/text/min_hametzar"/>
             <tei:div>
               <tei:head>תהלים לג</tei:head>
               <tei:head>Psalm 33</tei:head>
-              <tei:pb n="669" ed="1949 rosh hashana and erev yom kippur" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n693_medium.jpg"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/text/psalm33"/>
             </tei:div>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tashlikh/isaiah_11_9"/>
             <tei:div>
               <tei:head>תהלים קל</tei:head>
               <tei:head>Psalm 130</tei:head>
-              <tei:pb n="671" ed="1949 rosh hashana and erev yom kippur" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n695_medium.jpg"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/text/psalm130"/>
             </tei:div>
           </tei:div>
-          <j:endConditional target="#occurrence_474_festival_rh_tashlikh_day"/>
+          <j:endConditional target="#occurrence_461_festival_rh_tashlikh_day"/>
         </tei:div>
-        <tei:div>
-          <tei:pb n="673" ed="1949 rosh hashana and erev yom kippur" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n697_medium.jpg"/>
-          <j:conditional xml:id="occurrence_476_festival_rh_kapparot_day">
+        <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/kapparot">
+          <tei:pb n="673" ed="1949 rosh_hashanah/minchah_maariv_and_rites" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n697_medium.jpg"/>
+          <j:conditional xml:id="occurrence_463_festival_rh_kapparot_day">
             <tei:fs type="opensiddur:hebrew-date">
               <tei:f name="month">
                 <tei:numeric value="7"/>
@@ -241,9 +237,8 @@
           <tei:div>
             <tei:head>כַּפָּרוֹת</tei:head>
             <tei:head>KAPPAROTH</tei:head>
-            <tei:pb n="673" ed="1949 rosh hashana and erev yom kippur" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n697_medium.jpg"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kapparot/verses"/>
-            <j:conditional xml:id="occurrence_476_occurrence_475_festival_rh_fowl">
+            <j:conditional xml:id="occurrence_463_occurrence_462_festival_rh_fowl">
               <j:any>
                 <tei:fs type="opensiddur:practice">
                   <tei:f name="kapparot-object">
@@ -259,8 +254,8 @@
             </j:conditional>
             <tei:note type="description" xml:lang="en">Waving a fowl over the heads:</tei:note>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kapparot/fowl"/>
-            <j:endConditional target="#occurrence_476_occurrence_475_festival_rh_fowl"/>
-            <j:conditional xml:id="occurrence_476_occurrence_475_festival_rh_money">
+            <j:endConditional target="#occurrence_463_occurrence_462_festival_rh_fowl"/>
+            <j:conditional xml:id="occurrence_463_occurrence_462_festival_rh_money">
               <tei:note type="instruction" xml:lang="en">When money is used in the Kapparoth ceremony:</tei:note>
               <tei:fs type="opensiddur:practice">
                 <tei:f name="kapparot-object">
@@ -269,9 +264,9 @@
               </tei:fs>
             </j:conditional>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kapparot/money"/>
-            <j:endConditional target="#occurrence_476_occurrence_475_festival_rh_money"/>
+            <j:endConditional target="#occurrence_463_occurrence_462_festival_rh_money"/>
           </tei:div>
-          <j:endConditional target="#occurrence_476_festival_rh_kapparot_day"/>
+          <j:endConditional target="#occurrence_463_festival_rh_kapparot_day"/>
         </tei:div>
         <j:conditional xml:id="expanded_condition_2610">
           <j:all>
@@ -304,9 +299,7 @@
         <tei:div>
           <tei:head>הַדְלָקַת נֵר שֶׁל יוֹם הַכִּפּוּרִים</tei:head>
           <tei:head>BLESSING OVER THE YOM KIPPUR LIGHTS</tei:head>
-          <tei:pb n="673" ed="1949 rosh hashana and erev yom kippur" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n697_medium.jpg"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hadlaqat_ner_yom_kippur/blessing"/>
-          <tei:pb n="673" ed="1949 rosh hashana and erev yom kippur" facs="https://archive.org/download/PhilipBirnbaumHaSiddurHaShalemTheDailyPrayerBook1949/page/n697_medium.jpg"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shehecheyanu"/>
         </tei:div>
         <j:endConditional target="#expanded_condition_2610"/>
