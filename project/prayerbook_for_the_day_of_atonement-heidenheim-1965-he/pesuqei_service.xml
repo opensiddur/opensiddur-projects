@@ -31,7 +31,17 @@
       </tei:sourceDesc>
     </tei:fileDesc>
   </tei:teiHeader>
-  <tei:text>
+  <tei:standOff type="notes"><tei:note type="citation" target="#primary_printing_citation_psalms_148">
+      <tei:p>
+        <tei:ref target="urn:x-opensiddur:text:bible:psalms/148">קמח</tei:ref>
+      </tei:p>
+    </tei:note>
+  <tei:note type="citation" target="#primary_printing_citation_psalms_150">
+      <tei:p>
+        <tei:ref target="urn:x-opensiddur:text:bible:psalms/150">קנ</tei:ref>
+      </tei:p>
+    </tei:note>
+  </tei:standOff><tei:text>
     <tei:body>
       <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/shacharit/pesuqei_dezimrah">
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:pesuqei_dezimrah/barukh_sheamar@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
@@ -80,13 +90,13 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/147@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
         </tei:p>
         <tei:p>
-          <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/148@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+          <j:declare xml:id="primary_printing_psalms_148"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:bible:psalms/148/yom_kippur_daytime_1965_printing/morning"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/148/yom_kippur_daytime_1965_printing/moon_blessing"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/148@prayerbook_for_the_day_of_atonement-heidenheim-1965-he" xml:id="primary_printing_citation_psalms_148"/><j:endDeclare target="#primary_printing_psalms_148"/>
         </tei:p>
         <tei:p>
           <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/149@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
         </tei:p>
         <tei:p>
-          <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/150@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+          <j:declare xml:id="primary_printing_psalms_150"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:bible:psalms/150/yom_kippur_daytime_1965_printing/morning"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/150/yom_kippur_daytime_1965_printing/moon_blessing"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/150@prayerbook_for_the_day_of_atonement-heidenheim-1965-he" xml:id="primary_printing_citation_psalms_150"/><j:endDeclare target="#primary_printing_psalms_150"/>
         </tei:p>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/psalm_150_repeat@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/barukh_adonai@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
