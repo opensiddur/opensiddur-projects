@@ -34,14 +34,25 @@
   <tei:text>
     <tei:body>
       <tei:div corresp="urn:x-opensiddur:text:siddur:rosh_hashanah/morning_preliminaries">
-        <tei:pb ed="1965" n="2" facs="https://archive.org/download/mahzor-lyom-rishon-shel-rosh-hashanah-day-one-jenny-marmorstein-1965/page/n39.jpg"/>
+        <tei:pb ed="1965" facs="https://archive.org/download/mahzor-lyom-rishon-shel-rosh-hashanah-day-one-jenny-marmorstein-1965/page/n39.jpg" n="2"/>
         <tei:head xml:lang="he">תְּפִלּוֹת.</tei:head>
         <tei:note type="description" facs="https://archive.org/download/mahzor-lyom-rishon-shel-rosh-hashanah-day-one-jenny-marmorstein-1965/page/n39.jpg" xml:lang="en">On entering the Synagogue:</tei:note>
-        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/morning_preliminaries/entrance@prayerbook_for_the_new_year-heidenheim-1965-he"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:entering_synagogue@prayerbook_for_the_new_year-heidenheim-1965-he"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/morning_preliminaries/mah_tovu@prayerbook_for_the_new_year-heidenheim-1965-he"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:shachar_avaqeshkha_gabirol@prayerbook_for_the_new_year-heidenheim-1965-he"/>
         <tei:note type="description" facs="https://archive.org/download/mahzor-lyom-rishon-shel-rosh-hashanah-day-one-jenny-marmorstein-1965/page/n39.jpg" xml:lang="en">Before the morning prayer:</tei:note>
-        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/morning_preliminaries/before_prayer@prayerbook_for_the_new_year-heidenheim-1965-he"/>
+        <j:declare xml:id="morning_before_prayer_wording">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:bible:psalms/17/6/first_day_morning_printing">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:bible:psalms/17/6/first_day_night_printing">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:verses_before_prayer@prayerbook_for_the_new_year-heidenheim-1965-he"/>
+        <j:endDeclare target="#morning_before_prayer_wording"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:yigdal@prayerbook_for_the_new_year-heidenheim-1965-he"/>
       </tei:div>
     </tei:body>

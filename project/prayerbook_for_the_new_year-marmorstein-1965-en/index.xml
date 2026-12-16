@@ -144,7 +144,18 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barekhu@prayerbook_for_the_new_year-marmorstein-1965-en"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:maariv_aravim@prayerbook_for_the_new_year-marmorstein-1965-en"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ahavat_olam_arvit@prayerbook_for_the_new_year-marmorstein-1965-en"/>
+          <j:declare xml:id="shema_yisrael_printed_wording_0">
+            <tei:fs type="opensiddur:variant">
+              <tei:f name="urn:x-opensiddur:condition:prayer:shema/shema_yisrael/first_day_night_printing">
+                <tei:binary value="true"/>
+              </tei:f>
+              <tei:f name="urn:x-opensiddur:condition:prayer:shema/shema_yisrael/first_day_shacharit_printing">
+                <tei:binary value="false"/>
+              </tei:f>
+            </tei:fs>
+          </j:declare>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/shema_yisrael@prayerbook_for_the_new_year-marmorstein-1965-en"/>
+          <j:endDeclare target="#shema_yisrael_printed_wording_0"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/barukh_shem@prayerbook_for_the_new_year-marmorstein-1965-en"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/6/5-/6/9@prayerbook_for_the_new_year-marmorstein-1965-en"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/11/13-/11/21@prayerbook_for_the_new_year-marmorstein-1965-en"/>
@@ -165,7 +176,7 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:exodus/31/16-/31/17@prayerbook_for_the_new_year-marmorstein-1965-en"/>
             <j:endConditional target="#documentary_maariv_veshamru_en"/>
           </tei:div>
-          <j:declare xml:id="psalm_81_4_to_5_printed_wording_0">
+          <j:declare xml:id="psalm_81_4_to_5_printed_wording_1">
             <tei:fs type="opensiddur:variant">
               <tei:f name="urn:x-opensiddur:condition:bible:psalms/81/4/heidenheim_1965_earlier">
                 <tei:binary value="true"/>
@@ -182,11 +193,11 @@
             </tei:fs>
           </j:declare>
           <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/81/4-/81/5@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-          <j:endDeclare target="#psalm_81_4_to_5_printed_wording_0"/>
+          <j:endDeclare target="#psalm_81_4_to_5_printed_wording_1"/>
           <tei:div>
             <tei:note type="description" facs="https://archive.org/download/mahzor-lyom-rishon-shel-rosh-hashanah-day-one-jenny-marmorstein-1965/page/n24.jpg" xml:lang="en">The Reader says half Kaddish.</tei:note>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/14/17@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-            <j:declare xml:id="psalm_25_6_printed_wording_1">
+            <j:declare xml:id="psalm_25_6_printed_wording_2">
               <tei:fs type="opensiddur:variant">
                 <tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/heidenheim_1965_printing/earlier">
                   <tei:binary value="true"/>
@@ -203,7 +214,7 @@
               </tei:fs>
             </j:declare>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/25/6@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-            <j:endDeclare target="#psalm_25_6_printed_wording_1"/>
+            <j:endDeclare target="#psalm_25_6_printed_wording_2"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/chatzi@prayerbook_for_the_new_year-marmorstein-1965-en"/>
           </tei:div>
           <tei:div corresp="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah_maariv/amidah">
@@ -250,7 +261,7 @@
             <tei:p><j:transclude type="inline" target="urn:x-opensiddur:text:prayer:amidah/vetimlokh_attah_hashem/vetimlokh@prayerbook_for_the_new_year-marmorstein-1965-en"/> <j:transclude type="inline" target="urn:x-opensiddur:text:bible:psalms/146/10@prayerbook_for_the_new_year-marmorstein-1965-en"/> </tei:p>
             <j:endDeclare target="#rh_vetimlokh_wording"/>
             <tei:p><j:transclude type="inline" target="urn:x-opensiddur:text:prayer:amidah/qadosh_attah_venora/qadosh_attah@prayerbook_for_the_new_year-marmorstein-1965-en"/> <j:transclude type="inline" target="urn:x-opensiddur:text:bible:isaiah/5/16@prayerbook_for_the_new_year-marmorstein-1965-en"/> <j:transclude type="inline" target="urn:x-opensiddur:text:prayer:amidah/qedushat_hashem/hamelekh_haqadosh@prayerbook_for_the_new_year-marmorstein-1965-en"/> </tei:p>
-            <j:declare xml:id="rh_qedushat_hayom_printed_wording_4">
+            <j:declare xml:id="rh_qedushat_hayom_printed_wording_5">
               <tei:fs type="opensiddur:variant">
                 <tei:f name="urn:x-opensiddur:condition:prayer:amidah/attah_vechartanu_mikol/he/prior_printing">
                   <tei:binary value="true"/>
@@ -261,7 +272,7 @@
               </tei:fs>
             </j:declare>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah_maariv/amidah/qedushat_hayom@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-            <j:endDeclare target="#rh_qedushat_hayom_printed_wording_4"/>
+            <j:endDeclare target="#rh_qedushat_hayom_printed_wording_5"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah_maariv/amidah/avodah@prayerbook_for_the_new_year-marmorstein-1965-en"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah_maariv/amidah/hodaah@prayerbook_for_the_new_year-marmorstein-1965-en"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah_maariv/amidah/shalom@prayerbook_for_the_new_year-marmorstein-1965-en"/>
@@ -339,7 +350,7 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:bible:genesis/21@prayerbook_for_the_new_year-marmorstein-1965-en"/>
         </tei:div>
         <tei:note type="instruction" facs="https://archive.org/download/mahzor-lyom-rishon-shel-rosh-hashanah-day-one-jenny-marmorstein-1965/page/n172.jpg" xml:lang="en">The second scroll of the Torah is then placed next to the first on the reading desk and the Reader says half-kaddish. The first scroll is then raised and rolled together. After that, the second scroll is unrolled and someone is called to the reading for Maphtir which is taken from Pinhas.</tei:note>
-        <j:declare xml:id="torah_maftir_numbers_29_printed_wording_5">
+        <j:declare xml:id="torah_maftir_numbers_29_printed_wording_6">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:bible:numbers/29/1/he/prior_printing">
               <tei:binary value="true"/>
@@ -362,7 +373,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/29/1-/29/6@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-        <j:endDeclare target="#torah_maftir_numbers_29_printed_wording_5"/>
+        <j:endDeclare target="#torah_maftir_numbers_29_printed_wording_6"/>
         <tei:note type="instruction" facs="https://archive.org/download/mahzor-lyom-rishon-shel-rosh-hashanah-day-one-jenny-marmorstein-1965/page/n174.jpg" xml:lang="en">After the reading, the Torah scroll is lifted up and rolled together again. When the Torah scroll is being lifted up, one says:</tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/vezot_hatorah@prayerbook_for_the_new_year-marmorstein-1965-en"/>
         <tei:note type="description" facs="https://archive.org/download/mahzor-lyom-rishon-shel-rosh-hashanah-day-one-jenny-marmorstein-1965/page/n174.jpg" xml:lang="en">Blessing before the Haphtorah:</tei:note>
@@ -1461,7 +1472,7 @@
               <tei:pb ed="1965" facs="https://archive.org/download/mahzor-lyom-rishon-shel-rosh-hashanah-day-one-jenny-marmorstein-1965/page/n312.jpg" n="146"/>
               <tei:head xml:lang="en">Priestly Blessing</tei:head>
               <tei:note type="instruction" facs="https://archive.org/download/mahzor-lyom-rishon-shel-rosh-hashanah-day-one-jenny-marmorstein-1965/page/n312.jpg" xml:lang="en">The Priests:</tei:note>
-              <j:declare xml:id="musaf_kohanim_berakhah_printed_wording_31">
+              <j:declare xml:id="musaf_kohanim_berakhah_printed_wording_32">
                 <tei:fs type="opensiddur:variant">
                   <tei:f name="urn:x-opensiddur:condition:prayer:asher_qiddeshanu_biqdushato/heidenheim_1965_printing_1/earlier">
                     <tei:binary value="true"/>
@@ -1472,11 +1483,11 @@
                 </tei:fs>
               </j:declare>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nesiat_kappayim/berakhah@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-              <j:endDeclare target="#musaf_kohanim_berakhah_printed_wording_31"/>
+              <j:endDeclare target="#musaf_kohanim_berakhah_printed_wording_32"/>
               <tei:note type="description" facs="https://archive.org/download/mahzor-lyom-rishon-shel-rosh-hashanah-day-one-jenny-marmorstein-1965/page/n312.jpg" xml:lang="en">Priests:</tei:note>
               <tei:note type="description" facs="https://archive.org/download/mahzor-lyom-rishon-shel-rosh-hashanah-day-one-jenny-marmorstein-1965/page/n312.jpg" xml:lang="en">Congregation:</tei:note>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nesiat_kappayim/response_1_1@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-              <j:declare xml:id="musaf_kohanim_response_1_2_printed_wording_32">
+              <j:declare xml:id="musaf_kohanim_response_1_2_printed_wording_33">
                 <tei:fs type="opensiddur:variant">
                   <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_1_2/response/heidenheim_1965_printing/earlier">
                     <tei:binary value="true"/>
@@ -1487,8 +1498,8 @@
                 </tei:fs>
               </j:declare>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nesiat_kappayim/response_1_2@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-              <j:endDeclare target="#musaf_kohanim_response_1_2_printed_wording_32"/>
-              <j:declare xml:id="musaf_kohanim_response_1_3_printed_wording_33">
+              <j:endDeclare target="#musaf_kohanim_response_1_2_printed_wording_33"/>
+              <j:declare xml:id="musaf_kohanim_response_1_3_printed_wording_34">
                 <tei:fs type="opensiddur:variant">
                   <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_1_3/priest/heidenheim_1965_printing/earlier">
                     <tei:binary value="true"/>
@@ -1499,9 +1510,9 @@
                 </tei:fs>
               </j:declare>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nesiat_kappayim/response_1_3@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-              <j:endDeclare target="#musaf_kohanim_response_1_3_printed_wording_33"/>
+              <j:endDeclare target="#musaf_kohanim_response_1_3_printed_wording_34"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nesiat_kappayim/response_2_1@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-              <j:declare xml:id="musaf_kohanim_response_2_2_printed_wording_34">
+              <j:declare xml:id="musaf_kohanim_response_2_2_printed_wording_35">
                 <tei:fs type="opensiddur:variant">
                   <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_2_2/response/heidenheim_1965_printing/earlier">
                     <tei:binary value="true"/>
@@ -1512,8 +1523,8 @@
                 </tei:fs>
               </j:declare>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nesiat_kappayim/response_2_2@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-              <j:endDeclare target="#musaf_kohanim_response_2_2_printed_wording_34"/>
-              <j:declare xml:id="musaf_kohanim_response_2_3_printed_wording_35">
+              <j:endDeclare target="#musaf_kohanim_response_2_2_printed_wording_35"/>
+              <j:declare xml:id="musaf_kohanim_response_2_3_printed_wording_36">
                 <tei:fs type="opensiddur:variant">
                   <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_2_3/response/heidenheim_1965_printing/earlier">
                     <tei:binary value="true"/>
@@ -1524,11 +1535,11 @@
                 </tei:fs>
               </j:declare>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nesiat_kappayim/response_2_3@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-              <j:endDeclare target="#musaf_kohanim_response_2_3_printed_wording_35"/>
+              <j:endDeclare target="#musaf_kohanim_response_2_3_printed_wording_36"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nesiat_kappayim/response_2_4@prayerbook_for_the_new_year-marmorstein-1965-en"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nesiat_kappayim/response_2_5@prayerbook_for_the_new_year-marmorstein-1965-en"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nesiat_kappayim/response_3_1@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-              <j:declare xml:id="musaf_kohanim_response_3_2_printed_wording_36">
+              <j:declare xml:id="musaf_kohanim_response_3_2_printed_wording_37">
                 <tei:fs type="opensiddur:variant">
                   <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_3_2/response/heidenheim_1965_printing/earlier">
                     <tei:binary value="true"/>
@@ -1539,8 +1550,8 @@
                 </tei:fs>
               </j:declare>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nesiat_kappayim/response_3_2@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-              <j:endDeclare target="#musaf_kohanim_response_3_2_printed_wording_36"/>
-              <j:declare xml:id="musaf_kohanim_response_3_3_printed_wording_37">
+              <j:endDeclare target="#musaf_kohanim_response_3_2_printed_wording_37"/>
+              <j:declare xml:id="musaf_kohanim_response_3_3_printed_wording_38">
                 <tei:fs type="opensiddur:variant">
                   <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_3_3/response/heidenheim_1965_printing/earlier">
                     <tei:binary value="true"/>
@@ -1551,8 +1562,8 @@
                 </tei:fs>
               </j:declare>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nesiat_kappayim/response_3_3@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-              <j:endDeclare target="#musaf_kohanim_response_3_3_printed_wording_37"/>
-              <j:declare xml:id="musaf_kohanim_response_3_4_printed_wording_38">
+              <j:endDeclare target="#musaf_kohanim_response_3_3_printed_wording_38"/>
+              <j:declare xml:id="musaf_kohanim_response_3_4_printed_wording_39">
                 <tei:fs type="opensiddur:variant">
                   <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_3_4/response/heidenheim_1965_printing/earlier">
                     <tei:binary value="true"/>
@@ -1563,10 +1574,10 @@
                 </tei:fs>
               </j:declare>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nesiat_kappayim/response_3_4@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-              <j:endDeclare target="#musaf_kohanim_response_3_4_printed_wording_38"/>
+              <j:endDeclare target="#musaf_kohanim_response_3_4_printed_wording_39"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nesiat_kappayim/response_3_5@prayerbook_for_the_new_year-marmorstein-1965-en"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nesiat_kappayim/response_3_6@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-              <j:declare xml:id="musaf_kohanim_response_3_7_printed_wording_39">
+              <j:declare xml:id="musaf_kohanim_response_3_7_printed_wording_40">
                 <tei:fs type="opensiddur:variant">
                   <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_3_7/priest/heidenheim_1965_printing/earlier">
                     <tei:binary value="true"/>
@@ -1577,9 +1588,9 @@
                 </tei:fs>
               </j:declare>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nesiat_kappayim/response_3_7@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-              <j:endDeclare target="#musaf_kohanim_response_3_7_printed_wording_39"/>
+              <j:endDeclare target="#musaf_kohanim_response_3_7_printed_wording_40"/>
               <tei:note type="instruction" facs="https://archive.org/download/mahzor-lyom-rishon-shel-rosh-hashanah-day-one-jenny-marmorstein-1965/page/n314.jpg" xml:lang="en">After the priests have finished the benediction the congregation says:</tei:note>
-              <j:declare xml:id="musaf_kohanim_addir_bamarom_printed_wording_40">
+              <j:declare xml:id="musaf_kohanim_addir_bamarom_printed_wording_41">
                 <tei:fs type="opensiddur:variant">
                   <tei:f name="urn:x-opensiddur:condition:prayer:addir_bamarom_shokhen/heidenheim_1965_printing_1/earlier">
                     <tei:binary value="true"/>
@@ -1590,8 +1601,8 @@
                 </tei:fs>
               </j:declare>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nesiat_kappayim/addir_bamarom@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-              <j:endDeclare target="#musaf_kohanim_addir_bamarom_printed_wording_40"/>
-              <j:declare xml:id="musaf_repetition_sim_shalom_printed_wording_41">
+              <j:endDeclare target="#musaf_kohanim_addir_bamarom_printed_wording_41"/>
+              <j:declare xml:id="musaf_repetition_sim_shalom_printed_wording_42">
                 <tei:fs type="opensiddur:variant">
                   <tei:f name="urn:x-opensiddur:condition:siddur:rosh_hashanah/musaf/repetition/shalom/besefer/heidenheim_1965_printing_1/earlier">
                     <tei:binary value="true"/>
@@ -1602,7 +1613,7 @@
                 </tei:fs>
               </j:declare>
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/repetition/shalom@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-              <j:endDeclare target="#musaf_repetition_sim_shalom_printed_wording_41"/>
+              <j:endDeclare target="#musaf_repetition_sim_shalom_printed_wording_42"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/repetition/hayom_teamtseinu@prayerbook_for_the_new_year-marmorstein-1965-en"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/repetition/kehayom_hazeh@prayerbook_for_the_new_year-marmorstein-1965-en"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/repetition/shalom/chatimah@prayerbook_for_the_new_year-marmorstein-1965-en"/>
