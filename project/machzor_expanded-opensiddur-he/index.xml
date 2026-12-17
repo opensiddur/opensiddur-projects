@@ -329,6 +329,9 @@
                             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim_derabbanan/heidenheim_1965_printing_2/kohanim_appendix">
                               <tei:binary value="false"/>
                             </tei:f>
+                            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim_derabbanan/heidenheim_1965_printing_2/musaf_repetition">
+                              <tei:binary value="false"/>
+                            </tei:f>
                           </tei:fs>
                         </j:declare>
                         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim_derabbanan"/>
@@ -1109,7 +1112,7 @@
               <j:endConditional target="#section_maariv_kaddish_condition"/>
             </tei:div>
             <tei:div xml:id="section_first_night_amidah">
-              <tei:div><j:declare xml:id="section_first_night_amidah_settings"><tei:fs type="opensiddur:recitation"><tei:f name="silent"><tei:binary value="true"/></tei:f><tei:f name="repetition"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah_maariv/amidah/avot"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah_maariv/amidah/gevurot"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushat_hashem/attah_qadosh"/><j:declare xml:id="rh_uvekhen_ten_pachdekha_wording"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:prayer:amidah/uvekhen_ten_pachdekha/kol_without_maqaf_shaltan"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:amidah/uvekhen_ten_pachdekha/kol_with_maqaf_shiltan"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uvekhen_ten_pachdekha"/><j:endDeclare target="#rh_uvekhen_ten_pachdekha_wording"/><j:declare xml:id="canonical_caller_wording_4"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:prayer:amidah/uvekhen_ten_kavod/land_with_comma"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:amidah/uvekhen_ten_kavod/land_without_comma"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uvekhen_ten_kavod"/><j:endDeclare target="#canonical_caller_wording_4"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uvekhen_tzaddiqim"/><j:declare xml:id="rh_vetimlokh_wording"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:bible:psalms/146/10/name_plene_hallaluyah_chataf"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/146/10/name_abbreviated_halleluyah_sheva"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/146/10/name_plene_halleluyah_sheva"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/146/10/the_lord_shall_reign"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/146/10/the_lord_will_reign"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/146/10/the_lord_will_reign_in_eternity"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/vetimlokh_attah_hashem/vetimlokh"/> <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/146/10"/> <j:endDeclare target="#rh_vetimlokh_wording"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qadosh_attah_venora/qadosh_attah"/> <j:transclude type="external" target="urn:x-opensiddur:text:bible:isaiah/5/16"/> <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushat_hashem/hamelekh_haqadosh"/> <j:declare xml:id="rh_qedushat_hayom_printed_wording_20"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:prayer:amidah/attah_vechartanu_mikol/he/prior_printing"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:amidah/attah_vechartanu_mikol/he/repetition_printing"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah_maariv/amidah/qedushat_hayom"/><j:endDeclare target="#rh_qedushat_hayom_printed_wording_20"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah_maariv/amidah/avodah"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah_maariv/amidah/hodaah"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah_maariv/amidah/shalom"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/elohai_netzor/text"/><j:declare xml:id="rh_yehi_ratzon_temple_wording"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:prayer:amidah/yehi_ratzon/qadmoniyyot_plene"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:amidah/yehi_ratzon/qadmoniyyot_defective"><tei:binary value="true"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/><j:endDeclare target="#rh_yehi_ratzon_temple_wording"/><j:endDeclare target="#section_first_night_amidah_settings"/></tei:div>
+              <tei:div><j:declare xml:id="section_first_night_amidah_settings"><tei:fs type="opensiddur:recitation"><tei:f name="silent"><tei:binary value="true"/></tei:f><tei:f name="repetition"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah_maariv/amidah/avot"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah_maariv/amidah/gevurot"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushat_hashem/attah_qadosh"/><j:declare xml:id="rh_uvekhen_ten_pachdekha_wording"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:prayer:amidah/uvekhen_ten_pachdekha/kol_without_maqaf_shaltan"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:amidah/uvekhen_ten_pachdekha/kol_with_maqaf_shiltan"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uvekhen_ten_pachdekha"/><j:endDeclare target="#rh_uvekhen_ten_pachdekha_wording"/><j:declare xml:id="canonical_caller_wording_4"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:prayer:amidah/uvekhen_ten_kavod/land_with_comma"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:amidah/uvekhen_ten_kavod/land_without_comma"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uvekhen_ten_kavod"/><j:endDeclare target="#canonical_caller_wording_4"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uvekhen_tzaddiqim"/><j:declare xml:id="rh_vetimlokh_wording"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:bible:psalms/146/10/name_plene_hallaluyah_chataf"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/146/10/name_abbreviated_halleluyah_sheva"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/146/10/name_plene_halleluyah_sheva"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/146/10/the_lord_shall_reign"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/146/10/the_lord_will_reign"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/146/10/the_lord_will_reign_in_eternity"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/vetimlokh_attah_hashem/vetimlokh"/> <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/146/10"/> <j:endDeclare target="#rh_vetimlokh_wording"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qadosh_attah_venora/qadosh_attah"/> <j:transclude type="external" target="urn:x-opensiddur:text:bible:isaiah/5/16"/> <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushat_hashem/hamelekh_haqadosh"/> <j:declare xml:id="rh_qedushat_hayom_printed_wording_20"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:prayer:amidah/attah_vechartanu_mikol/he/prior_printing"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:amidah/attah_vechartanu_mikol/he/repetition_printing"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah_maariv/amidah/qedushat_hayom"/><j:endDeclare target="#rh_qedushat_hayom_printed_wording_20"/><j:declare xml:id="rh_avodah_wording"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:prayer:amidah/avodah/retzeh/heidenheim_1965_printing_1/earlier"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:amidah/avodah/retzeh/heidenheim_1965_printing_1/kohanim_appendix"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/retzeh"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/vetechezeinah"/><j:endDeclare target="#rh_avodah_wording"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah_maariv/amidah/hodaah"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah_maariv/amidah/shalom"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/elohai_netzor/text"/><j:declare xml:id="rh_yehi_ratzon_temple_wording"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:prayer:amidah/yehi_ratzon/qadmoniyyot_plene"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:amidah/yehi_ratzon/qadmoniyyot_defective"><tei:binary value="true"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yehi_ratzon"/><j:endDeclare target="#rh_yehi_ratzon_temple_wording"/><j:endDeclare target="#section_first_night_amidah_settings"/></tei:div>
             </tei:div>
             <tei:div xml:id="section_maariv_shabbat_vayekhulu">
               <j:conditional xml:id="section_maariv_shabbat_vayekhulu_condition">
@@ -1229,7 +1232,7 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shehecheyanu"/>
               </tei:div>
             </tei:div>
-            <j:declare xml:id="aleinu_printed_wording_25">
+            <j:declare xml:id="aleinu_printed_wording_26">
               <tei:fs type="opensiddur:variant">
                 <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/first_day_evening_printing">
                   <tei:binary value="true"/>
@@ -1308,7 +1311,7 @@
             </j:declare>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aleinu"/>
             <j:endDeclare target="#canonical_caller_wording_5"/>
-            <j:endDeclare target="#aleinu_printed_wording_25"/>
+            <j:endDeclare target="#aleinu_printed_wording_26"/>
             <tei:div xml:id="section_maariv_mourner_kaddish">
               <j:conditional xml:id="section_maariv_mourner_kaddish_condition">
                 <j:all>
@@ -1746,7 +1749,7 @@
                         </tei:f>
                       </tei:fs>
                     </j:declare>
-                    <j:declare xml:id="qorbanot_musaf_shabbat_printed_wording_33">
+                    <j:declare xml:id="qorbanot_musaf_shabbat_printed_wording_34">
                       <tei:fs type="opensiddur:variant">
                         <tei:f name="urn:x-opensiddur:condition:bible:numbers/28/9/he/prior_printing">
                           <tei:binary value="true"/>
@@ -1763,7 +1766,7 @@
                       </tei:fs>
                     </j:declare>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qorbanot/musaf/shabbat"/>
-                    <j:endDeclare target="#qorbanot_musaf_shabbat_printed_wording_33"/>
+                    <j:endDeclare target="#qorbanot_musaf_shabbat_printed_wording_34"/>
                     <j:endDeclare target="#section_morning_qorbanot_shabbat_settings"/>
                   </tei:div>
                   <j:endConditional target="#section_morning_qorbanot_shabbat_condition"/>
@@ -1776,7 +1779,7 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:pesuqei_dezimrah/barukh_sheamar"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:chronicles_1/16/8" targetEnd="urn:x-opensiddur:text:bible:chronicles_1/16/36"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/romemu"/>
-            <j:declare xml:id="vehu_rachum_printed_wording_34">
+            <j:declare xml:id="vehu_rachum_printed_wording_35">
               <tei:fs type="opensiddur:variant">
                 <tei:f name="urn:x-opensiddur:condition:bible:psalms/94/1/heidenheim_1965_earlier">
                   <tei:binary value="true"/>
@@ -1793,8 +1796,8 @@
               </tei:fs>
             </j:declare>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/vehu_rachum"/>
-            <j:endDeclare target="#vehu_rachum_printed_wording_34"/>
-            <j:declare xml:id="hoshiah_et_ammekha_printed_wording_35">
+            <j:endDeclare target="#vehu_rachum_printed_wording_35"/>
+            <j:declare xml:id="hoshiah_et_ammekha_printed_wording_36">
               <tei:fs type="opensiddur:variant">
                 <tei:f name="urn:x-opensiddur:condition:bible:psalms/81/11/heidenheim_1965_earlier">
                   <tei:binary value="true"/>
@@ -1805,18 +1808,18 @@
               </tei:fs>
             </j:declare>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/hoshiah_et_ammekha"/>
-            <j:endDeclare target="#hoshiah_et_ammekha_printed_wording_35"/>
+            <j:endDeclare target="#hoshiah_et_ammekha_printed_wording_36"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/19"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/34"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/90"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/91"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/psalm_91_repeat"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/91/16"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/135"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/136/1" targetEnd="urn:x-opensiddur:text:bible:psalms/136/24"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/136/25"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/136/26"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/33"/>
-            <j:declare xml:id="psalm_92_printed_wording_36">
+            <j:declare xml:id="psalm_92_printed_wording_37">
               <tei:fs type="opensiddur:variant">
                 <tei:f name="urn:x-opensiddur:condition:bible:psalms/92/2/heidenheim_1965_opening">
                   <tei:binary value="true"/>
@@ -1911,8 +1914,8 @@
               </tei:fs>
             </j:declare>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/92"/>
-            <j:endDeclare target="#psalm_92_printed_wording_36"/>
-            <j:declare xml:id="psalm_93_printed_wording_37">
+            <j:endDeclare target="#psalm_92_printed_wording_37"/>
+            <j:declare xml:id="psalm_93_printed_wording_38">
               <tei:fs type="opensiddur:variant">
                 <tei:f name="urn:x-opensiddur:condition:bible:psalms/93/1/heidenheim_1965_opening">
                   <tei:binary value="true"/>
@@ -1947,8 +1950,8 @@
               </tei:fs>
             </j:declare>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/93"/>
-            <j:endDeclare target="#psalm_93_printed_wording_37"/>
-            <j:declare xml:id="yehi_khevod_printed_wording_38">
+            <j:endDeclare target="#psalm_93_printed_wording_38"/>
+            <j:declare xml:id="yehi_khevod_printed_wording_39">
               <tei:fs type="opensiddur:variant">
                 <tei:f name="urn:x-opensiddur:condition:bible:psalms/94/14/heidenheim_1965_earlier">
                   <tei:binary value="true"/>
@@ -1959,7 +1962,7 @@
               </tei:fs>
             </j:declare>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/yehi_khevod"/>
-            <j:endDeclare target="#yehi_khevod_printed_wording_38"/>
+            <j:endDeclare target="#yehi_khevod_printed_wording_39"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ashrei"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/146"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/147"/>
@@ -2135,7 +2138,7 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/qedushat_hayom"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/avodah"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/hodaah"/>
-                <j:declare xml:id="shacharit_amidah_sim_shalom_printed_wording_43">
+                <j:declare xml:id="shacharit_amidah_sim_shalom_printed_wording_44">
                   <tei:fs type="opensiddur:variant">
                     <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shalom/sim_shalom/heidenheim_1965_printing_1/earlier">
                       <tei:binary value="true"/>
@@ -2146,7 +2149,7 @@
                   </tei:fs>
                 </j:declare>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/shalom"/>
-                <j:endDeclare target="#shacharit_amidah_sim_shalom_printed_wording_43"/>
+                <j:endDeclare target="#shacharit_amidah_sim_shalom_printed_wording_44"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/elohai_netzor"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/yehi_ratzon_temple"/>
                 <j:endDeclare target="#section_morning_silent_amidah_settings"/>
@@ -2204,7 +2207,18 @@
                 <tei:note type="instruction" xml:lang="he">סוגרים הארון.</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:poem:even_chug"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/repetition/yimlokh"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/repetition/veattah_qadosh"/>
+                <j:declare xml:id="repetition_veattah_qadosh_wording">
+                  <tei:fs type="opensiddur:variant">
+                    <tei:f name="urn:x-opensiddur:condition:bible:psalms/22/4/holy_one_dwellest">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:bible:psalms/22/4/holy_one_art_enthroned">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:declare>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:veattah_qadosh_el_na/text"/>
+                <j:endDeclare target="#repetition_veattah_qadosh_wording"/>
                 <tei:div xml:id="section_repetition_attah_hu_custom">
                   <j:conditional xml:id="section_repetition_attah_hu_custom_condition">
                     <tei:note type="instruction"><tei:foreign xml:lang="he">חוץ מפרנקפורט אם מיין</tei:foreign> <tei:foreign xml:lang="en">Outside Frankfurt am Main</tei:foreign> </tei:note>
@@ -2368,7 +2382,7 @@
                 <tei:note type="instruction" xml:lang="he">פותחים הארון.</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:poem:lael_orekh_din"/>
                 <tei:note type="instruction" xml:lang="he">סוגרים הארון.</tei:note>
-                <j:declare xml:id="uvekhen_lekha_taaleh_qedushah_printed_wording_47">
+                <j:declare xml:id="uvekhen_lekha_taaleh_qedushah_printed_wording_49">
                   <tei:fs type="opensiddur:variant">
                     <tei:f name="urn:x-opensiddur:condition:prayer:uvekhen_lekha_taaleh_qedushah/text/let_sanctification_arise">
                       <tei:binary value="true"/>
@@ -2379,7 +2393,7 @@
                   </tei:fs>
                 </j:declare>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:uvekhen_lekha_taaleh_qedushah"/>
-                <j:endDeclare target="#uvekhen_lekha_taaleh_qedushah_printed_wording_47"/>
+                <j:endDeclare target="#uvekhen_lekha_taaleh_qedushah_printed_wording_49"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:poem:melekh_bemishpat_yaamid_aretz"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/repetition/qedushah"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/repetition/qedushat_hashem"/>
@@ -5107,6 +5121,9 @@
                             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim_derabbanan/heidenheim_1965_printing_2/kohanim_appendix">
                               <tei:binary value="false"/>
                             </tei:f>
+                            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim_derabbanan/heidenheim_1965_printing_2/musaf_repetition">
+                              <tei:binary value="false"/>
+                            </tei:f>
                           </tei:fs>
                         </j:declare>
                         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim_derabbanan"/>
@@ -6394,7 +6411,7 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/qedushat_hayom"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/avodah"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/hodaah"/>
-                <j:declare xml:id="shacharit_amidah_sim_shalom_printed_wording_88">
+                <j:declare xml:id="shacharit_amidah_sim_shalom_printed_wording_90">
                   <tei:fs type="opensiddur:variant">
                     <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shalom/sim_shalom/heidenheim_1965_printing_1/earlier">
                       <tei:binary value="true"/>
@@ -6405,7 +6422,7 @@
                   </tei:fs>
                 </j:declare>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/shalom"/>
-                <j:endDeclare target="#shacharit_amidah_sim_shalom_printed_wording_88"/>
+                <j:endDeclare target="#shacharit_amidah_sim_shalom_printed_wording_90"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/elohai_netzor"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/yehi_ratzon_temple"/>
                 <j:endDeclare target="#section_rh_minchah_silent_amidah_settings"/>
@@ -6490,6 +6507,9 @@
                         <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim_derabbanan/heidenheim_1965_printing_2/kohanim_appendix">
                           <tei:binary value="false"/>
                         </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim_derabbanan/heidenheim_1965_printing_2/musaf_repetition">
+                          <tei:binary value="false"/>
+                        </tei:f>
                       </tei:fs>
                     </j:declare>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim_derabbanan"/>
@@ -6497,7 +6517,7 @@
                   </tei:div>
                 </tei:div>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/hodaah/veal_kullam" targetEnd="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/hodaah/vekhol_hachayyim"/>
-                <j:declare xml:id="shacharit_amidah_sim_shalom_printed_wording_91">
+                <j:declare xml:id="shacharit_amidah_sim_shalom_printed_wording_93">
                   <tei:fs type="opensiddur:variant">
                     <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shalom/sim_shalom/heidenheim_1965_printing_1/earlier">
                       <tei:binary value="true"/>
@@ -6508,7 +6528,7 @@
                   </tei:fs>
                 </j:declare>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/shalom"/>
-                <j:endDeclare target="#shacharit_amidah_sim_shalom_printed_wording_91"/>
+                <j:endDeclare target="#shacharit_amidah_sim_shalom_printed_wording_93"/>
                 <j:endDeclare target="#section_rh_minchah_repeated_amidah_settings"/>
               </tei:div>
               <j:endConditional target="#section_rh_minchah_repeated_amidah_condition"/>
