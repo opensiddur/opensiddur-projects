@@ -187,7 +187,19 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/repetition/gevurot/ending@prayerbook_for_the_new_year-marmorstein-1965-en"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:even_chug@prayerbook_for_the_new_year-marmorstein-1965-en"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/repetition/yimlokh@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/repetition/veattah_qadosh@prayerbook_for_the_new_year-marmorstein-1965-en"/>
+        <j:declare xml:id="repetition_veattah_qadosh_wording">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:bible:psalms/22/4/holy_one_dwellest">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:bible:psalms/22/4/holy_one_art_enthroned">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <tei:pb ed="1965" facs="https://archive.org/download/mahzor-lyom-rishon-shel-rosh-hashanah-day-one-jenny-marmorstein-1965/page/n130.jpg" n="51"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:veattah_qadosh_el_na/text@prayerbook_for_the_new_year-marmorstein-1965-en"/>
+        <j:endDeclare target="#repetition_veattah_qadosh_wording"/>
         <tei:div>
           <j:conditional xml:id="documentary_repetition_attah_hu_frankfurt_source_en">
             <j:all>
@@ -267,7 +279,7 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:adirei_ayummah@prayerbook_for_the_new_year-marmorstein-1965-en"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:uvekhen_dayyan_emet_attah@prayerbook_for_the_new_year-marmorstein-1965-en"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:lael_orekh_din@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-        <j:declare xml:id="uvekhen_lekha_taaleh_qedushah_printed_wording_4">
+        <j:declare xml:id="uvekhen_lekha_taaleh_qedushah_printed_wording_5">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:uvekhen_lekha_taaleh_qedushah/text/let_sanctification_arise">
               <tei:binary value="true"/>
@@ -278,7 +290,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:uvekhen_lekha_taaleh_qedushah@prayerbook_for_the_new_year-marmorstein-1965-en"/>
-        <j:endDeclare target="#uvekhen_lekha_taaleh_qedushah_printed_wording_4"/>
+        <j:endDeclare target="#uvekhen_lekha_taaleh_qedushah_printed_wording_5"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:melekh_bemishpat_yaamid_aretz@prayerbook_for_the_new_year-marmorstein-1965-en"/>
         <tei:div>
           <j:conditional xml:id="documentary_morning_avinu_malkenu_en">

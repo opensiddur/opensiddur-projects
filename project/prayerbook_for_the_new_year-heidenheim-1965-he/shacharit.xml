@@ -78,7 +78,7 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/34@prayerbook_for_the_new_year-heidenheim-1965-he"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/90@prayerbook_for_the_new_year-heidenheim-1965-he"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/91@prayerbook_for_the_new_year-heidenheim-1965-he"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/psalm_91_repeat@prayerbook_for_the_new_year-heidenheim-1965-he"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/91/16@prayerbook_for_the_new_year-heidenheim-1965-he"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/135@prayerbook_for_the_new_year-heidenheim-1965-he"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/136/1@prayerbook_for_the_new_year-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:bible:psalms/136/24"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/136/25@prayerbook_for_the_new_year-heidenheim-1965-he"/>
@@ -104,7 +104,7 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/148@prayerbook_for_the_new_year-heidenheim-1965-he"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/149@prayerbook_for_the_new_year-heidenheim-1965-he"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/150@prayerbook_for_the_new_year-heidenheim-1965-he"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/psalm_150_repeat@prayerbook_for_the_new_year-heidenheim-1965-he"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/150/6@prayerbook_for_the_new_year-heidenheim-1965-he"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/barukh_adonai@prayerbook_for_the_new_year-heidenheim-1965-he"/>
         <tei:note type="instruction" facs="https://archive.org/download/mahzor-lyom-rishon-shel-rosh-hashanah-day-one-jenny-marmorstein-1965/page/n85.jpg" xml:lang="en">The following until after <tei:foreign xml:lang="he">ברכו</tei:foreign> is recited standing.</tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/vayevarekh_david@prayerbook_for_the_new_year-heidenheim-1965-he"/>
@@ -203,7 +203,19 @@
         <tei:note type="instruction" facs="https://archive.org/download/mahzor-lyom-rishon-shel-rosh-hashanah-day-one-jenny-marmorstein-1965/page/n129.jpg" xml:lang="he">סוגרים הארון.</tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:even_chug@prayerbook_for_the_new_year-heidenheim-1965-he"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/repetition/yimlokh@prayerbook_for_the_new_year-heidenheim-1965-he"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/repetition/veattah_qadosh@prayerbook_for_the_new_year-heidenheim-1965-he"/>
+        <j:declare xml:id="repetition_veattah_qadosh_wording">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:bible:psalms/22/4/holy_one_dwellest">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:bible:psalms/22/4/holy_one_art_enthroned">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <tei:pb ed="1965" facs="https://archive.org/download/mahzor-lyom-rishon-shel-rosh-hashanah-day-one-jenny-marmorstein-1965/page/n129.jpg" n="51"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:veattah_qadosh_el_na/text@prayerbook_for_the_new_year-heidenheim-1965-he"/>
+        <j:endDeclare target="#repetition_veattah_qadosh_wording"/>
         <tei:div>
           <j:conditional xml:id="documentary_repetition_attah_hu_frankfurt_source_he">
             <tei:note type="instruction" xml:lang="de-Hebr">אין פֿפֿד״מ ווירד דיעזעז ניכֿט געזאַגט, מאַן בעגיננט גלייך מיט תָּעִיר וְתָרִיעַ.</tei:note>
@@ -290,7 +302,7 @@
         <tei:note type="instruction" facs="https://archive.org/download/mahzor-lyom-rishon-shel-rosh-hashanah-day-one-jenny-marmorstein-1965/page/n143.jpg" xml:lang="he">פותחים הארון.</tei:note>
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:lael_orekh_din@prayerbook_for_the_new_year-heidenheim-1965-he"/>
         <tei:note type="instruction" facs="https://archive.org/download/mahzor-lyom-rishon-shel-rosh-hashanah-day-one-jenny-marmorstein-1965/page/n145.jpg" xml:lang="he">סוגרים הארון.</tei:note>
-        <j:declare xml:id="uvekhen_lekha_taaleh_qedushah_printed_wording_5">
+        <j:declare xml:id="uvekhen_lekha_taaleh_qedushah_printed_wording_6">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:uvekhen_lekha_taaleh_qedushah/text/let_sanctification_arise">
               <tei:binary value="true"/>
@@ -301,7 +313,7 @@
           </tei:fs>
         </j:declare>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:uvekhen_lekha_taaleh_qedushah@prayerbook_for_the_new_year-heidenheim-1965-he"/>
-        <j:endDeclare target="#uvekhen_lekha_taaleh_qedushah_printed_wording_5"/>
+        <j:endDeclare target="#uvekhen_lekha_taaleh_qedushah_printed_wording_6"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:poem:melekh_bemishpat_yaamid_aretz@prayerbook_for_the_new_year-heidenheim-1965-he"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/repetition/qedushah@prayerbook_for_the_new_year-heidenheim-1965-he"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/repetition/qedushat_hashem@prayerbook_for_the_new_year-heidenheim-1965-he"/>
