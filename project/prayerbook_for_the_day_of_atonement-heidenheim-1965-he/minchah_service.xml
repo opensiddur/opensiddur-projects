@@ -1,0 +1,798 @@
+<tei:TEI xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:j="http://jewishliturgy.org/ns/jlptei/2" xml:lang="he">
+  <tei:teiHeader>
+    <tei:fileDesc>
+      <tei:titleStmt>
+        <tei:title type="main">מנחה ליום כפור</tei:title>
+        <tei:respStmt>
+          <tei:resp key="trc">AI-assisted image transcription</tei:resp>
+          <tei:name ref="urn:x-opensiddur:contributor:opensiddur.org/codex">Codex</tei:name>
+        </tei:respStmt>
+        <tei:respStmt>
+          <tei:resp key="mrk">JLPTEI markup</tei:resp>
+          <tei:name ref="urn:x-opensiddur:contributor:opensiddur.org/codex">Codex</tei:name>
+        </tei:respStmt>
+      </tei:titleStmt>
+      <tei:editionStmt>
+        <tei:edition>Daytime source witness. Exact acceptance scope is recorded in sources/marmorstein_yom_kippur_day/progress.json.</tei:edition>
+      </tei:editionStmt>
+      <tei:publicationStmt>
+        <tei:distributor>
+          <tei:ref target="https://opensiddur.org">Open Siddur Project</tei:ref>
+        </tei:distributor>
+        <tei:idno type="urn">urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah@prayerbook_for_the_day_of_atonement-heidenheim-1965-he</tei:idno>
+        <tei:availability status="free">
+          <tei:licence target="http://www.creativecommons.org/publicdomain/zero/1.0">Creative Commons Zero (Public Domain Dedication)</tei:licence>
+        </tei:availability>
+      </tei:publicationStmt>
+      <tei:sourceDesc>
+        <tei:bibl>
+          <tei:ptr target="/prayerbook_for_the_day_of_atonement-heidenheim-1965-he/index#daytime_source_bibl"/>
+        </tei:bibl>
+      </tei:sourceDesc>
+    </tei:fileDesc>
+  </tei:teiHeader>
+  <tei:text>
+    <tei:body>
+      <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah">
+        <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/sections/torah_opening">
+          <tei:pb ed="1965" facs="https://archive.org/download/mahzor-lyom-kipur-jenny-marmorstein-1965/page/n503.jpg" n="259"/>
+          <tei:head facs="https://archive.org/download/mahzor-lyom-kipur-jenny-marmorstein-1965/page/n503.jpg">סֵדֶר הוֹצָאַת סֵפֶר הַתּוֹרָה.</tei:head>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_vayehi_binsoa_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_vayehi_binsoa/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_vayehi_binsoa/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_barukh_shenatan_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_barukh_shenatan/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_barukh_shenatan/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <j:conditional xml:id="close_torah_rubric_0">
+            <tei:note type="instruction" xml:lang="en" facs="https://archive.org/download/mahzor-lyom-kipur-jenny-marmorstein-1965/page/n503.jpg">In Frankfurt a. M. and many congregations neither <tei:foreign xml:lang="he">בריך שמה</tei:foreign> nor <tei:foreign xml:lang="he">שמע ישראל</tei:foreign> is said,</tei:note>
+            <j:all>
+              <tei:fs type="opensiddur:rite">
+                <tei:f name="frankfurt_am_main">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/shacharit/begin_at_gaddelu">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+            </j:all>
+          </j:conditional>
+          <j:endConditional target="#close_torah_rubric_0"/>
+          <j:conditional xml:id="close_torah_rubric_1">
+            <j:all>
+              <j:any>
+                <tei:fs type="opensiddur:rite">
+                  <tei:f name="frankfurt_am_main">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+                <tei:fs type="opensiddur:variant">
+                  <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/shacharit/begin_at_gaddelu">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:any>
+            </j:all>
+          </j:conditional>
+          <tei:note type="instruction" xml:lang="en" facs="https://archive.org/download/mahzor-lyom-kipur-jenny-marmorstein-1965/page/n503.jpg">but the reader begins with <tei:foreign xml:lang="he">גדלו</tei:foreign></tei:note>
+          <j:endConditional target="#close_torah_rubric_1"/>
+          <j:conditional xml:id="daytime_minchah_2">
+            <j:all>
+              <tei:fs type="opensiddur:rite">
+                <tei:f name="frankfurt_am_main">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/shacharit/begin_at_gaddelu">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+            </j:all>
+          </j:conditional>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_berikh_shemeh_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_berikh_shemeh/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_berikh_shemeh/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <j:endConditional target="#daytime_minchah_2"/>
+          <j:conditional xml:id="daytime_minchah_3">
+            <j:all>
+              <tei:fs type="opensiddur:rite">
+                <tei:f name="frankfurt_am_main">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/shacharit/begin_at_gaddelu">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+            </j:all>
+          </j:conditional>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_shema_torah_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_shema_torah/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_shema_torah/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_shema_torah/alignment/row_2"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_shema_torah/row_2@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <j:endConditional target="#daytime_minchah_3"/>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_gaddelu_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_gaddelu/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_gaddelu/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_procession_responses_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_procession_responses/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_procession_responses/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_procession_responses/alignment/row_2"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_procession_responses/row_2@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_procession_responses/alignment/row_3"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_procession_responses/row_3@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_av_harachamim_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_av_harachamim/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_av_harachamim/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_vetiggaleh_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_vetiggaleh/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_vetiggaleh/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_vetiggaleh/alignment/row_2"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_vetiggaleh/row_2@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_veattem_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_veattem/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_veattem/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_torah_blessings_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_torah_blessings/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_torah_blessings/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_torah_blessings/alignment/row_2"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_torah_blessings/row_2@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_torah_blessings/alignment/row_3"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_torah_blessings/row_3@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_torah_blessings/alignment/row_4"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_torah_blessings/row_4@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+        </tei:div>
+        <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/sections/torah">
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_leviticus_18_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_2"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_2@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_3"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_3@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_4"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_4@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_5"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_5@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_6"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_6@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_7"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_7@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_8"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_8@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_9"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_9@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_10"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_10@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_11"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_11@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_12"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_12@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_13"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_13@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_14"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_14@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_15"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_15@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_16"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_16@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_17"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_17@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_18"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_18@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_19"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_19@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_20"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_20@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_21"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_21@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_22"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_22@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_23"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_23@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_24"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_24@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_25"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_25@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_26"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_26@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_27"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_27@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_28"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_28@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_29"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_29@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_leviticus_18/alignment/row_30"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_leviticus_18/row_30@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_vezot_hatorah_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_vezot_hatorah/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_vezot_hatorah/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_vezot_hatorah/alignment/row_2"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_vezot_hatorah/row_2@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_vezot_hatorah/alignment/row_3"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_vezot_hatorah/row_3@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_vezot_hatorah/alignment/row_4"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_vezot_hatorah/row_4@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_vezot_hatorah/alignment/row_5"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_vezot_hatorah/row_5@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+        </tei:div>
+        <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/sections/haftarah">
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_haftarah_before_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_haftarah_before/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_haftarah_before/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+        </tei:div>
+        <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/sections/haftarah/reading">
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_jonah_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_2"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_2@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_3"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_3@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_4"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_4@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_5"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_5@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_6"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_6@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_7"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_7@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_8"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_8@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_9"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_9@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_10"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_10@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_11"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_11@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_12"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_12@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_13"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_13@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_14"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_14@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_15"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_15@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_16"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_16@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_17"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_17@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_18"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_18@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_19"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_19@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_20"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_20@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_21"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_21@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_22"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_22@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_23"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_23@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_24"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_24@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_25"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_25@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_26"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_26@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_27"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_27@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_28"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_28@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_29"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_29@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_30"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_30@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_31"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_31@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_32"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_32@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_33"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_33@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_34"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_34@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_35"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_35@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_36"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_36@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_37"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_37@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_38"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_38@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_39"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_39@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_40"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_40@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_41"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_41@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_42"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_42@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_43"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_43@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_44"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_44@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_45"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_45@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_46"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_46@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_47"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_47@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_jonah/alignment/row_48"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_jonah/row_48@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <j:conditional xml:id="daytime_minchah_14">
+            <tei:note type="instruction" xml:lang="en" facs="https://archive.org/download/mahzor-lyom-kipur-jenny-marmorstein-1965/page/n519.jpg">In Frankfurt a. M. and in many other communities the <tei:foreign xml:lang="he">הפטרה</tei:foreign> ends here, but in Mainz and a few other communities the following paragraph is now inserted:</tei:note>
+            <j:all>
+              <tei:fs type="opensiddur:rite">
+                <tei:f name="mainz">
+                  <tei:binary value="true"/>
+                </tei:f>
+              </tei:fs>
+            </j:all>
+          </j:conditional>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_micah_tail_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_micah_tail/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_micah_tail/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_micah_tail/alignment/row_2"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_micah_tail/row_2@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_micah_tail/alignment/row_3"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_micah_tail/row_3@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <j:endConditional target="#daytime_minchah_14"/>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_haftarah_after_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_haftarah_after/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_haftarah_after/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_haftarah_after/alignment/row_2"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_haftarah_after/row_2@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_haftarah_after/alignment/row_3"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_haftarah_after/row_3@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_haftarah_after/alignment/row_4"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_haftarah_after/row_4@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+        </tei:div>
+        <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/sections/torah_return">
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_yehalelu_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_yehalelu/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_yehalelu/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_yehalelu/alignment/row_2"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_yehalelu/row_2@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_psalm_24_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_psalm_24/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_psalm_24/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_psalm_24/alignment/row_2"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_psalm_24/row_2@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_psalm_24/alignment/row_3"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_psalm_24/row_3@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_psalm_24/alignment/row_4"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_psalm_24/row_4@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_psalm_24/alignment/row_5"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_psalm_24/row_5@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_psalm_24/alignment/row_6"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_psalm_24/row_6@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_psalm_24/alignment/row_7"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_psalm_24/row_7@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_psalm_24/alignment/row_8"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_psalm_24/row_8@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_psalm_24/alignment/row_9"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_psalm_24/row_9@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_psalm_24/alignment/row_10"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_psalm_24/row_10@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_uvenuchoh_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_uvenuchoh/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_uvenuchoh/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_uvenuchoh/alignment/row_2"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_uvenuchoh/row_2@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_uvenuchoh/alignment/row_3"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_uvenuchoh/row_3@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_uvenuchoh/alignment/row_4"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_uvenuchoh/row_4@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_uvenuchoh/alignment/row_5"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_uvenuchoh/row_5@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_uvenuchoh/alignment/row_6"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_uvenuchoh/row_6@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_uvenuchoh/alignment/row_7"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_uvenuchoh/row_7@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_uvenuchoh/alignment/row_8"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_uvenuchoh/row_8@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+        </tei:div>
+        <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/sections/amidah">
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_veattah_yigdal_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_veattah_yigdal/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_veattah_yigdal/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_veattah_yigdal/alignment/row_2"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_veattah_yigdal/row_2@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_half_kaddish_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_half_kaddish/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_half_kaddish/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_half_kaddish/alignment/row_2"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_half_kaddish/row_2@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_half_kaddish/alignment/row_3"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_half_kaddish/row_3@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_adonai_sefatai_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_adonai_sefatai/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_adonai_sefatai/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_avot_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_avot/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_avot/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_avot/alignment/row_2"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_avot/row_2@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_gevurot_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_gevurot/alignment/row_1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_gevurot/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_gevurot/alignment/row_2"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_gevurot/row_2@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_gevurot/alignment/row_3"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_gevurot/row_3@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_gevurot/alignment/row_4"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_gevurot/row_4@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_attah_qadosh_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_attah_qadosh/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_attah_qadosh/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_uvekhen_ten_pachdekha_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_uvekhen_ten_pachdekha/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_uvekhen_ten_pachdekha/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_uvekhen_ten_kavod_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_uvekhen_ten_kavod/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_uvekhen_ten_kavod/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_uvekhen_tzaddiqim_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_uvekhen_tzaddiqim/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_uvekhen_tzaddiqim/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_vetimlokh_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_vetimlokh/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_vetimlokh/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_qadosh_attah_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_qadosh_attah/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_qadosh_attah/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_attah_vechartanu_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_attah_vechartanu/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_attah_vechartanu/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_vatitten_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_vatitten/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_vatitten/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_yaaleh_veyavo_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_yaaleh_veyavo/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_yaaleh_veyavo/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_mechal_laavonoteinu_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_mechal_laavonoteinu/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_mechal_laavonoteinu/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_mechal_laavonoteinu/alignment/2"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_mechal_laavonoteinu/row_2@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_avodah_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_avodah/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_avodah/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_avodah/alignment/2"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_avodah/row_2@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_modim_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_modim/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_modim/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_veal_kullam_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_veal_kullam/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_veal_kullam/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_ukhetov_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_ukhetov/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_ukhetov/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_vekhol_hachayyim_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_vekhol_hachayyim/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_vekhol_hachayyim/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_sim_shalom_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_sim_shalom/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_sim_shalom/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_besefer_chayyim_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_besefer_chayyim/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_besefer_chayyim/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_besefer_chayyim/alignment/2"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_besefer_chayyim/row_2@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_tavo_lefanekha_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_tavo_lefanekha/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_tavo_lefanekha/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_ashamnu_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_ashamnu/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_ashamnu/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_sarnu_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_sarnu/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_sarnu/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_mah_nomar_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_mah_nomar/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_mah_nomar/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_attah_yodea_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_attah_yodea/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_attah_yodea/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_uvekhen_yehi_ratzon_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_uvekhen_yehi_ratzon/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_uvekhen_yehi_ratzon/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_al_chet_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/2"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_2@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/3"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_3@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/4"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_4@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/5"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_5@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/6"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_6@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/7"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_7@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/8"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_8@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/9"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_9@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/10"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_10@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/11"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_11@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/12"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_12@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/13"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_13@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/14"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_14@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/15"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_15@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/16"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_16@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/17"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_17@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/18"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_18@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/19"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_19@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/20"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_20@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/21"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_21@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/22"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_22@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/23"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_23@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/24"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_24@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/25"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_25@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/26"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_26@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/27"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_27@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/28"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_28@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/29"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_29@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/30"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_30@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/31"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_31@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/32"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_32@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/33"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_33@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/34"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_34@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/35"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_35@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/36"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_36@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/37"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_37@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/38"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_38@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/39"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_39@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/40"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_40@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/41"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_41@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/42"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_42@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/43"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_43@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/44"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_44@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/45"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_45@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/46"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_46@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/47"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_47@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/48"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_48@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/49"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_49@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/50"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_50@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <j:conditional xml:id="daytime_minchah_48">
+            <tei:note type="instruction" xml:lang="de-Hebr" facs="https://archive.org/download/mahzor-lyom-kipur-jenny-marmorstein-1965/page/n537.jpg">אין פֿפֿר״מ אונד מעהרערען געמיינדען ווירד דאַז היער אונטענשטעהענדע געבעטעט.</tei:note>
+            <j:all>
+              <j:none>
+                <tei:fs type="opensiddur:rite">
+                  <tei:f name="frankfurt_am_main">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+                <tei:fs type="opensiddur:variant">
+                  <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/shacharit/frankfurt_penalty_order">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:none>
+            </j:all>
+          </j:conditional>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_al_chet_service_rows/2">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/51"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_51@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/52"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_52@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/53"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_53@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/54"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_54@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/55"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_55@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/56"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_56@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <j:endConditional target="#daytime_minchah_48"/>
+          <j:conditional xml:id="daytime_minchah_49">
+            <tei:note type="instruction" xml:lang="de-Hebr" facs="https://archive.org/download/mahzor-lyom-kipur-jenny-marmorstein-1965/page/n537.jpg">אין פֿפֿר״מ אונד מעהרערען געמיינדען ווירד נאַך דיעזער אָרדנונג געבעטעט.</tei:note>
+            <j:all>
+              <j:any>
+                <tei:fs type="opensiddur:rite">
+                  <tei:f name="frankfurt_am_main">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+                <tei:fs type="opensiddur:variant">
+                  <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/shacharit/frankfurt_penalty_order">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                </tei:fs>
+              </j:any>
+            </j:all>
+          </j:conditional>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_al_chet_service_rows/3">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/58"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_58@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/59"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_59@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/60"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_60@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/61"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_61@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/62"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_62@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/63"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_63@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/64"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_64@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <j:endConditional target="#daytime_minchah_49"/>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_al_chet_service_rows/4">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/570"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_570@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_al_chet_service_rows/5">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_al_chet/alignment/571"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_al_chet/row_571@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_elohay_ad_shelo_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_elohay_ad_shelo/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_elohay_ad_shelo/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_elohay_netzor_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_elohay_netzor/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_elohay_netzor/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/service_occurrences/minchah_yehi_ratzon_sheyyibbaneh_service_rows/1">
+            <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/occurrences/minchah_yehi_ratzon_sheyyibbaneh/alignment/1"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_yehi_ratzon_sheyyibbaneh/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <tei:milestone unit="stanza"/>
+          </tei:div>
+        </tei:div>
+      <j:transclude target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/repetition@prayerbook_for_the_day_of_atonement-heidenheim-1965-he" type="external"/></tei:div>
+    </tei:body>
+  </tei:text>
+</tei:TEI>
