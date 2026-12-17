@@ -98,8 +98,80 @@
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/offering_formula/ushenei_seirim@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
             </tei:div>
             <tei:div xml:id="day_two_frankfurt_offerings"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/aleinu@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/al_ken@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
+            <j:declare xml:id="aleinu_en_wording">
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/en/second_day_musaf_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/en/second_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/second_day_evening_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/second_day_musaf_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/second_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/second_day_musaf_conclusion_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/second_day_evening_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/second_day_musaf_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/second_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/kakkatuv_betorato/he/second_day_evening_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/kakkatuv_betorato/he/second_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/second_day_evening_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/second_day_musaf_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/second_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/second_day_musaf_conclusion_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/second_day_evening_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/second_day_musaf_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/second_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/second_day_musaf_conclusion_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+            </j:declare>
+            <j:declare xml:id="canonical_caller_wording_0">
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/yimlokh/verse/he/second_day_evening_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/yimlokh/verse/he/second_day_musaf_conclusion_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+            </j:declare>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aleinu@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
+            <j:endDeclare target="#canonical_caller_wording_0"/>
+            <j:endDeclare target="#aleinu_en_wording"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/malkhuyot_verses@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/malkhuyot_close@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/zikhronot_open@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
@@ -192,7 +264,51 @@
                   </tei:div>
                   <tei:div xml:id="second_day_frankfurt_musaf_offerings"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/repetition/aleinu/ark_directions@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
-                  <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/repetition/aleinu@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
+                  <j:declare xml:id="musaf_repetition_aleinu_wording">
+                    <tei:fs type="opensiddur:variant">
+                      <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/second_day_evening_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/second_day_musaf_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/second_day_musaf_repetition_printing">
+                        <tei:binary value="true"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/second_day_musaf_conclusion_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/second_day_evening_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/second_day_musaf_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/second_day_musaf_repetition_printing">
+                        <tei:binary value="true"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/kakkatuv_betorato/he/second_day_evening_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/kakkatuv_betorato/he/second_day_musaf_repetition_printing">
+                        <tei:binary value="true"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/second_day_evening_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/second_day_musaf_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/second_day_musaf_repetition_printing">
+                        <tei:binary value="true"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/second_day_musaf_conclusion_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                    </tei:fs>
+                  </j:declare>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aleinu/aleinu@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
+                  <j:endDeclare target="#musaf_repetition_aleinu_wording"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/repetition/attah_horeta_quiet@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
                   <tei:note type="instruction" xml:lang="en" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n246.jpg">The Holy Ark is closed.</tei:note>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/heyeh_im_pifiyot@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
@@ -200,7 +316,30 @@
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/repetition/al_yevoshu@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
                   </tei:div>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/ochilah@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
-                  <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/repetition/al_ken@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
+                  <j:declare xml:id="musaf_repetition_al_ken_wording">
+                    <tei:fs type="opensiddur:variant">
+                      <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/second_day_evening_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/second_day_musaf_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/second_day_musaf_repetition_printing">
+                        <tei:binary value="true"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/second_day_musaf_conclusion_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/en/second_day_musaf_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/en/second_day_musaf_repetition_printing">
+                        <tei:binary value="true"/>
+                      </tei:f>
+                    </tei:fs>
+                  </j:declare>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aleinu/al_ken@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>
+                  <j:endDeclare target="#musaf_repetition_al_ken_wording"/>
                   <tei:note type="instruction" xml:lang="en" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n250.jpg">On Sunday the prayer below the line is said.</tei:note>
                   <tei:div xml:id="second_day_malkhuyot_other_days">
                     <j:transclude type="external" target="urn:x-opensiddur:text:poem:ahallelah_elohai@prayerbook_for_the_new_year_second_day-marmorstein-1965-en"/>

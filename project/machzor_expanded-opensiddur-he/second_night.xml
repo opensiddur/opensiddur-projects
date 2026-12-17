@@ -393,7 +393,75 @@
               <j:endConditional target="#second_night_kiddush_havdalah"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shehecheyanu"/>
             </tei:div>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/conclusion/aleinu"/>
+            <j:declare xml:id="canonical_caller_wording_0">
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/second_day_evening_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/second_day_musaf_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/second_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/second_day_musaf_conclusion_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/second_day_evening_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/second_day_musaf_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/second_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/kakkatuv_betorato/he/second_day_evening_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/kakkatuv_betorato/he/second_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/second_day_evening_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/second_day_musaf_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/second_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/second_day_musaf_conclusion_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/second_day_evening_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/second_day_musaf_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/second_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/second_day_musaf_conclusion_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/yimlokh/verse/he/second_day_evening_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/yimlokh/verse/he/second_day_musaf_conclusion_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/en/second_day_musaf_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/en/second_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+            </j:declare>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aleinu"/>
+            <j:endDeclare target="#canonical_caller_wording_0"/>
             <j:conditional xml:id="second_night_mourner_kaddish">
               <j:all>
                 <tei:fs type="opensiddur:quorum">
