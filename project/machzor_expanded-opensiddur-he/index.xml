@@ -1231,6 +1231,45 @@
             </tei:div>
             <j:declare xml:id="aleinu_printed_wording_25">
               <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/first_day_evening_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/first_day_musaf_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/first_day_musaf_conclusion_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/first_day_evening_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/first_day_musaf_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/first_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/first_day_musaf_conclusion_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/kakkatuv_betorato/he/first_day_evening_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/kakkatuv_betorato/he/first_day_musaf_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/kakkatuv_betorato/he/first_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/first_day_evening_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/first_day_musaf_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/first_day_musaf_conclusion_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
                 <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/first_day_evening_printing">
                   <tei:binary value="true"/>
                 </tei:f>
@@ -1240,25 +1279,19 @@
                 <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/first_day_musaf_repetition_printing">
                   <tei:binary value="false"/>
                 </tei:f>
-                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/kekhol_hamonam_with_maqaf">
-                  <tei:binary value="true"/>
-                </tei:f>
-                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/kekhol_hamonam_without_maqaf">
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/first_day_musaf_conclusion_printing">
                   <tei:binary value="false"/>
                 </tei:f>
-                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/he/first_day_evening_printing">
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/yimlokh/verse/he/first_day_evening_printing">
                   <tei:binary value="true"/>
                 </tei:f>
-                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/he/first_day_musaf_printing">
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/yimlokh/verse/he/first_day_musaf_conclusion_printing">
                   <tei:binary value="false"/>
                 </tei:f>
-                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/he/first_day_musaf_repetition_printing">
-                  <tei:binary value="false"/>
-                </tei:f>
-                <tei:f name="urn:x-opensiddur:condition:bible:deuteronomy/4/39/name_plene">
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/vehayah/he/first_day_evening_printing">
                   <tei:binary value="true"/>
                 </tei:f>
-                <tei:f name="urn:x-opensiddur:condition:bible:deuteronomy/4/39/name_abbreviated">
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/vehayah/he/first_day_musaf_conclusion_printing">
                   <tei:binary value="false"/>
                 </tei:f>
               </tei:fs>
@@ -1940,7 +1973,18 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/attah_hu"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/vayyosha"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/az_yashir/quoted_exodus_15_1-/shacharit/pesuqei_dezimrah/az_yashir/quoted_exodus_15_18"/>
+            <j:declare xml:id="canonical_caller_wording_9">
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/yimlokh/verse/he/first_day_evening_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/yimlokh/verse/he/first_day_musaf_conclusion_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+            </j:declare>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:exodus/15/18"/>
+            <j:endDeclare target="#canonical_caller_wording_9"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:bible:exodus/15/19"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/ki_ladonai"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/morning_song_shema"/>
@@ -2955,7 +2999,7 @@
                     </tei:div>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing"/>
                     <tei:note type="instruction" xml:lang="en">Then the reading of the Torah begins until the end of the portion when the individual who had been called upon, says:</tei:note>
-                    <j:declare xml:id="canonical_caller_wording_9">
+                    <j:declare xml:id="canonical_caller_wording_10">
                       <tei:fs type="opensiddur:variant">
                         <tei:f name="urn:x-opensiddur:condition:bible:numbers/29/1/he/prior_printing">
                           <tei:binary value="true"/>
@@ -2978,7 +3022,7 @@
                       </tei:fs>
                     </j:declare>
                     <j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/29/1" targetEnd="urn:x-opensiddur:text:bible:numbers/29/6"/>
-                    <j:endDeclare target="#canonical_caller_wording_9"/>
+                    <j:endDeclare target="#canonical_caller_wording_10"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing"/>
                   </tei:div>
                 </tei:div>
@@ -3223,7 +3267,7 @@
                   <j:endConditional target="#section_musaf_half_kaddish_condition"/>
                 </tei:div>
                 <tei:div xml:id="section_musaf_quiet_amidah_s200">
-                  <tei:div><j:declare xml:id="section_musaf_quiet_amidah_s200_settings"><tei:fs type="opensiddur:recitation"><tei:f name="silent"><tei:binary value="true"/></tei:f><tei:f name="repetition"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/adonai_sefatai"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/avot"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/gevurot"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/attah_qadosh"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/uvekhen_ten_pachdekha"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/uvekhen_ten_kavod"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/uvekhen_tzaddiqim"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/vetimlokh"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/qadosh_attah"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/attah_vechartanu"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/vattitten_lanu"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/umippenei"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/sabbath_offering"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/festival_offering"/><j:declare xml:id="musaf_offering_formula_wording"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:siddur:rosh_hashanah/musaf/offering_formula/text/he/quiet_printing"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:siddur:rosh_hashanah/musaf/offering_formula/text/he/repetition_printing"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/offering_formula/text"/> <j:conditional xml:id="musaf_offering_formula_segment_1"><j:all><tei:fs type="opensiddur:rite"><tei:f name="frankfurt_am_main"><tei:binary value="false"/></tei:f></tei:fs></j:all></j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/offering_formula/ushenei_seirim"/> <j:endConditional target="#musaf_offering_formula_segment_1"/><j:endDeclare target="#musaf_offering_formula_wording"/><j:conditional xml:id="musaf_useir_lekhapper_condition"><tei:note type="instruction" xml:lang="he"><tei:choice><tei:abbr>בק״ק</tei:abbr><tei:expan>בקהלה קדושה</tei:expan></tei:choice> <tei:choice><tei:abbr>פפ״דמ</tei:abbr><tei:expan>פרנקפורט דמיין</tei:expan></tei:choice> <tei:choice><tei:abbr>ובנותי׳</tei:abbr><tei:expan>ובנותיה</tei:expan></tei:choice> אומרים.</tei:note><j:all><tei:fs type="opensiddur:rite"><tei:f name="frankfurt_am_main"><tei:binary value="true"/></tei:f></tei:fs></j:all></j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/offering_formula/useir_lekhapper/text"/><j:endConditional target="#musaf_useir_lekhapper_condition"/><j:conditional type="marked" xml:id="musaf_yismechu_condition"><tei:note type="instruction"><tei:foreign xml:lang="de-Hebr">(אַם שַׁבָּת:)</tei:foreign> <tei:foreign xml:lang="en">On the Sabbath</tei:foreign> </tei:note><j:all><tei:fs type="opensiddur:holiday-aggregate"><tei:f name="shabbat"><tei:binary value="true"/></tei:f></tei:fs></j:all></j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/yismechu/text"/><j:endConditional target="#musaf_yismechu_condition"/><j:declare xml:id="musaf_aleinu_wording"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/he/first_day_evening_printing"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/he/first_day_musaf_printing"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/he/first_day_musaf_repetition_printing"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/first_day_evening_printing"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/first_day_musaf_printing"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/first_day_musaf_repetition_printing"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/en/first_day_musaf_printing"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/en/first_day_musaf_repetition_printing"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/kekhol_hamonam_with_maqaf"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/kekhol_hamonam_without_maqaf"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:deuteronomy/4/39/name_plene"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:deuteronomy/4/39/name_abbreviated"><tei:binary value="true"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:aleinu/aleinu"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:aleinu/al_ken"/><j:endDeclare target="#musaf_aleinu_wording"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/malkhuyot_verses"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/malkhuyot_close"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/zikhronot_open"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/zikhronot_verses"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/zikhronot_close"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/covenant_verse"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/zikhronot_blessing"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/shofarot_open"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/shofarot_verses"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/shofarot_close"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/trumpet_verse"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/shofarot_blessing"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/avodah"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/hodaah"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/sim_shalom"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/elohai_netzor"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/yehi_ratzon_temple"/><j:endDeclare target="#section_musaf_quiet_amidah_s200_settings"/></tei:div>
+                  <tei:div><j:declare xml:id="section_musaf_quiet_amidah_s200_settings"><tei:fs type="opensiddur:recitation"><tei:f name="silent"><tei:binary value="true"/></tei:f><tei:f name="repetition"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/adonai_sefatai"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/avot"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/gevurot"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/attah_qadosh"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/uvekhen_ten_pachdekha"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/uvekhen_ten_kavod"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/uvekhen_tzaddiqim"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/vetimlokh"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/qadosh_attah"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/attah_vechartanu"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/vattitten_lanu"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/umippenei"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/sabbath_offering"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/festival_offering"/><j:declare xml:id="musaf_offering_formula_wording"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:siddur:rosh_hashanah/musaf/offering_formula/text/he/quiet_printing"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:siddur:rosh_hashanah/musaf/offering_formula/text/he/repetition_printing"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/offering_formula/text"/> <j:conditional xml:id="musaf_offering_formula_segment_1"><j:all><tei:fs type="opensiddur:rite"><tei:f name="frankfurt_am_main"><tei:binary value="false"/></tei:f></tei:fs></j:all></j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/offering_formula/ushenei_seirim"/> <j:endConditional target="#musaf_offering_formula_segment_1"/><j:endDeclare target="#musaf_offering_formula_wording"/><j:conditional xml:id="musaf_useir_lekhapper_condition"><tei:note type="instruction" xml:lang="he"><tei:choice><tei:abbr>בק״ק</tei:abbr><tei:expan>בקהלה קדושה</tei:expan></tei:choice> <tei:choice><tei:abbr>פפ״דמ</tei:abbr><tei:expan>פרנקפורט דמיין</tei:expan></tei:choice> <tei:choice><tei:abbr>ובנותי׳</tei:abbr><tei:expan>ובנותיה</tei:expan></tei:choice> אומרים.</tei:note><j:all><tei:fs type="opensiddur:rite"><tei:f name="frankfurt_am_main"><tei:binary value="true"/></tei:f></tei:fs></j:all></j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/offering_formula/useir_lekhapper/text"/><j:endConditional target="#musaf_useir_lekhapper_condition"/><j:conditional type="marked" xml:id="musaf_yismechu_condition"><tei:note type="instruction"><tei:foreign xml:lang="de-Hebr">(אַם שַׁבָּת:)</tei:foreign> <tei:foreign xml:lang="en">On the Sabbath</tei:foreign> </tei:note><j:all><tei:fs type="opensiddur:holiday-aggregate"><tei:f name="shabbat"><tei:binary value="true"/></tei:f></tei:fs></j:all></j:conditional><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/yismechu/text"/><j:endConditional target="#musaf_yismechu_condition"/><j:declare xml:id="musaf_aleinu_wording"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/first_day_evening_printing"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/first_day_musaf_printing"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/first_day_musaf_conclusion_printing"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/first_day_evening_printing"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/first_day_musaf_printing"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/first_day_musaf_repetition_printing"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/first_day_musaf_conclusion_printing"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/kakkatuv_betorato/he/first_day_evening_printing"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/kakkatuv_betorato/he/first_day_musaf_printing"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/kakkatuv_betorato/he/first_day_musaf_repetition_printing"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/first_day_evening_printing"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/first_day_musaf_printing"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/first_day_musaf_conclusion_printing"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/first_day_evening_printing"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/first_day_musaf_printing"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/first_day_musaf_repetition_printing"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/first_day_musaf_conclusion_printing"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/en/first_day_musaf_printing"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/en/first_day_musaf_repetition_printing"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:aleinu/aleinu"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:aleinu/al_ken"/><j:endDeclare target="#musaf_aleinu_wording"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/malkhuyot_verses"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/malkhuyot_close"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/zikhronot_open"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/zikhronot_verses"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/zikhronot_close"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/covenant_verse"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/zikhronot_blessing"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/shofarot_open"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/shofarot_verses"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/shofarot_close"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/trumpet_verse"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/shofarot_blessing"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/avodah"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/hodaah"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/sim_shalom"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/elohai_netzor"/><j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/yehi_ratzon_temple"/><j:endDeclare target="#section_musaf_quiet_amidah_s200_settings"/></tei:div>
                 </tei:div>
                 <tei:div xml:id="section_musaf_repetition_s220">
                   <j:conditional xml:id="section_musaf_repetition_s220_condition">
@@ -3248,26 +3292,44 @@
                         </tei:f>
                       </tei:fs>
                       <tei:fs type="opensiddur:variant">
-                        <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/he/first_day_evening_printing">
+                        <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/first_day_evening_printing">
                           <tei:binary value="false"/>
                         </tei:f>
-                        <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/he/first_day_musaf_printing">
-                          <tei:binary value="false"/>
-                        </tei:f>
-                        <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/he/first_day_musaf_repetition_printing">
+                        <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/first_day_musaf_printing">
                           <tei:binary value="true"/>
                         </tei:f>
-                        <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/kekhol_hamonam_with_maqaf">
+                        <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/first_day_musaf_conclusion_printing">
                           <tei:binary value="false"/>
                         </tei:f>
-                        <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/kekhol_hamonam_without_maqaf">
-                          <tei:binary value="true"/>
-                        </tei:f>
-                        <tei:f name="urn:x-opensiddur:condition:bible:deuteronomy/4/39/name_plene">
+                        <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/first_day_evening_printing">
                           <tei:binary value="false"/>
                         </tei:f>
-                        <tei:f name="urn:x-opensiddur:condition:bible:deuteronomy/4/39/name_abbreviated">
+                        <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/first_day_musaf_printing">
+                          <tei:binary value="false"/>
+                        </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/first_day_musaf_repetition_printing">
                           <tei:binary value="true"/>
+                        </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/first_day_musaf_conclusion_printing">
+                          <tei:binary value="false"/>
+                        </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/kakkatuv_betorato/he/first_day_evening_printing">
+                          <tei:binary value="false"/>
+                        </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/kakkatuv_betorato/he/first_day_musaf_printing">
+                          <tei:binary value="false"/>
+                        </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/kakkatuv_betorato/he/first_day_musaf_repetition_printing">
+                          <tei:binary value="true"/>
+                        </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/first_day_evening_printing">
+                          <tei:binary value="false"/>
+                        </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/first_day_musaf_printing">
+                          <tei:binary value="true"/>
+                        </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/first_day_musaf_conclusion_printing">
+                          <tei:binary value="false"/>
                         </tei:f>
                       </tei:fs>
                     </j:declare>
@@ -3495,7 +3557,7 @@
                     <tei:div xml:id="section_musaf_shema_response">
                       <tei:div>
                         <tei:note type="description" xml:lang="he" corresp="urn:x-opensiddur:instruction:role/reader_and_congregation"><tei:choice><tei:abbr>קו״ח</tei:abbr><tei:expan>קהל וחזן</tei:expan></tei:choice></tei:note>
-                        <j:declare xml:id="canonical_caller_wording_10">
+                        <j:declare xml:id="canonical_caller_wording_11">
                           <tei:fs type="opensiddur:variant">
                             <tei:f name="urn:x-opensiddur:condition:prayer:shema/shema_yisrael/first_day_night_printing">
                               <tei:binary value="true"/>
@@ -3506,7 +3568,7 @@
                           </tei:fs>
                         </j:declare>
                         <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/6/4"/>
-                        <j:endDeclare target="#canonical_caller_wording_10"/>
+                        <j:endDeclare target="#canonical_caller_wording_11"/>
                       </tei:div>
                     </tei:div>
                     <tei:div xml:id="section_musaf_echad_first">
@@ -3911,6 +3973,9 @@
                             <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/first_day_musaf_repetition_printing">
                               <tei:binary value="true"/>
                             </tei:f>
+                            <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/first_day_musaf_conclusion_printing">
+                              <tei:binary value="false"/>
+                            </tei:f>
                             <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/en/first_day_musaf_printing">
                               <tei:binary value="false"/>
                             </tei:f>
@@ -3929,6 +3994,9 @@
                             </tei:f>
                             <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/first_day_musaf_repetition_printing">
                               <tei:binary value="true"/>
+                            </tei:f>
+                            <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/first_day_musaf_conclusion_printing">
+                              <tei:binary value="false"/>
                             </tei:f>
                             <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/en/first_day_musaf_printing">
                               <tei:binary value="false"/>
@@ -4941,7 +5009,7 @@
                     <tei:div xml:id="section_musaf_repetition_retzeh">
                       <tei:div>
                         <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/reader" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">חזן:</tei:foreign> / <tei:foreign xml:lang="en">Cantor:</tei:foreign></tei:note>
-                        <j:declare xml:id="canonical_caller_wording_11">
+                        <j:declare xml:id="canonical_caller_wording_12">
                           <tei:fs type="opensiddur:variant">
                             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/avodah/retzeh/heidenheim_1965_printing_1/earlier">
                               <tei:binary value="true"/>
@@ -4952,7 +5020,7 @@
                           </tei:fs>
                         </j:declare>
                         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/retzeh"/>
-                        <j:endDeclare target="#canonical_caller_wording_11"/>
+                        <j:endDeclare target="#canonical_caller_wording_12"/>
                       </tei:div>
                     </tei:div>
                     <tei:div xml:id="section_musaf_priests_avodah">
@@ -5002,7 +5070,7 @@
                     <tei:div xml:id="section_musaf_repetition_modim">
                       <tei:div>
                         <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/reader" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">חזן:</tei:foreign> / <tei:foreign xml:lang="en">Cantor:</tei:foreign></tei:note>
-                        <j:declare xml:id="canonical_caller_wording_12">
+                        <j:declare xml:id="canonical_caller_wording_13">
                           <tei:fs type="opensiddur:variant">
                             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/heidenheim_1965_printing_1/earlier">
                               <tei:binary value="true"/>
@@ -5019,13 +5087,13 @@
                           </tei:fs>
                         </j:declare>
                         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim"/>
-                        <j:endDeclare target="#canonical_caller_wording_12"/>
+                        <j:endDeclare target="#canonical_caller_wording_13"/>
                       </tei:div>
                     </tei:div>
                     <tei:div xml:id="section_musaf_repetition_modim_derabbanan">
                       <tei:div>
                         <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">קהל:</tei:foreign> / <tei:foreign xml:lang="en">Congregation:</tei:foreign></tei:note>
-                        <j:declare xml:id="canonical_caller_wording_13">
+                        <j:declare xml:id="canonical_caller_wording_14">
                           <tei:fs type="opensiddur:variant">
                             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim_derabbanan/heidenheim_1965_printing_1/earlier">
                               <tei:binary value="true"/>
@@ -5042,10 +5110,10 @@
                           </tei:fs>
                         </j:declare>
                         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim_derabbanan"/>
-                        <j:endDeclare target="#canonical_caller_wording_13"/>
+                        <j:endDeclare target="#canonical_caller_wording_14"/>
                       </tei:div>
                     </tei:div>
-                    <j:declare xml:id="canonical_caller_wording_14">
+                    <j:declare xml:id="canonical_caller_wording_15">
                       <tei:fs type="opensiddur:variant">
                         <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/veal_kullam/heidenheim_1965_printing_1/earlier">
                           <tei:binary value="true"/>
@@ -5056,8 +5124,8 @@
                       </tei:fs>
                     </j:declare>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/veal_kullam"/>
-                    <j:endDeclare target="#canonical_caller_wording_14"/>
-                    <j:declare xml:id="canonical_caller_wording_15">
+                    <j:endDeclare target="#canonical_caller_wording_15"/>
+                    <j:declare xml:id="canonical_caller_wording_16">
                       <tei:fs type="opensiddur:variant">
                         <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/ukhetov/heidenheim_1965_printing_1/earlier">
                           <tei:binary value="true"/>
@@ -5068,8 +5136,8 @@
                       </tei:fs>
                     </j:declare>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/ukhetov"/>
-                    <j:endDeclare target="#canonical_caller_wording_15"/>
-                    <j:declare xml:id="canonical_caller_wording_16">
+                    <j:endDeclare target="#canonical_caller_wording_16"/>
+                    <j:declare xml:id="canonical_caller_wording_17">
                       <tei:fs type="opensiddur:variant">
                         <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/hatov_shimkha/heidenheim_1965_printing_1/earlier">
                           <tei:binary value="true"/>
@@ -5080,7 +5148,7 @@
                       </tei:fs>
                     </j:declare>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha"/>
-                    <j:endDeclare target="#canonical_caller_wording_16"/>
+                    <j:endDeclare target="#canonical_caller_wording_17"/>
                     <tei:div xml:id="section_musaf_repetition_kohanim_intro">
                       <tei:div>
                         <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/reader" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">חזן:</tei:foreign> / <tei:foreign xml:lang="en">Cantor:</tei:foreign></tei:note>
@@ -5118,7 +5186,7 @@
                       <tei:div>
                         <tei:note type="instruction" xml:lang="he">והכהנים מברכין.</tei:note>
                         <tei:note type="instruction" xml:lang="en">The Priests:</tei:note>
-                        <j:declare xml:id="canonical_caller_wording_17">
+                        <j:declare xml:id="canonical_caller_wording_18">
                           <tei:fs type="opensiddur:variant">
                             <tei:f name="urn:x-opensiddur:condition:prayer:asher_qiddeshanu_biqdushato/heidenheim_1965_printing_1/earlier">
                               <tei:binary value="true"/>
@@ -5129,7 +5197,7 @@
                           </tei:fs>
                         </j:declare>
                         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:asher_qiddeshanu_biqdushato"/>
-                        <j:endDeclare target="#canonical_caller_wording_17"/>
+                        <j:endDeclare target="#canonical_caller_wording_18"/>
                         <tei:div xml:id="section_musaf_cantor_prompt_1_1">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/reader" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">חזן:</tei:foreign> / <tei:foreign xml:lang="en">Cantor:</tei:foreign></tei:note>
@@ -5163,7 +5231,7 @@
                         <tei:div xml:id="section_musaf_congregation_reply_1_2">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">קהל:</tei:foreign> / <tei:foreign xml:lang="en">Congregation:</tei:foreign></tei:note>
-                            <j:declare xml:id="canonical_caller_wording_18">
+                            <j:declare xml:id="canonical_caller_wording_19">
                               <tei:fs type="opensiddur:variant">
                                 <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_1_2/response/heidenheim_1965_printing/earlier">
                                   <tei:binary value="true"/>
@@ -5174,29 +5242,12 @@
                               </tei:fs>
                             </j:declare>
                             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/text/kohanim_response_1_2/response"/>
-                            <j:endDeclare target="#canonical_caller_wording_18"/>
+                            <j:endDeclare target="#canonical_caller_wording_19"/>
                           </tei:div>
                         </tei:div>
                         <tei:div xml:id="section_musaf_cantor_prompt_1_3">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/reader" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">חזן:</tei:foreign> / <tei:foreign xml:lang="en">Cantor:</tei:foreign></tei:note>
-                            <j:declare xml:id="canonical_caller_wording_19">
-                              <tei:fs type="opensiddur:variant">
-                                <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_1_3/priest/heidenheim_1965_printing/earlier">
-                                  <tei:binary value="true"/>
-                                </tei:f>
-                                <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_1_3/priest/heidenheim_1965_printing/kohanim_appendix">
-                                  <tei:binary value="false"/>
-                                </tei:f>
-                              </tei:fs>
-                            </j:declare>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/text/kohanim_response_1_3/priest"/>
-                            <j:endDeclare target="#canonical_caller_wording_19"/>
-                          </tei:div>
-                        </tei:div>
-                        <tei:div xml:id="section_musaf_priest_repeat_1_3">
-                          <tei:div>
-                            <tei:note type="description" xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/codex" corresp="urn:x-opensiddur:instruction:role/kohanim">כהנים</tei:note>
                             <j:declare xml:id="canonical_caller_wording_20">
                               <tei:fs type="opensiddur:variant">
                                 <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_1_3/priest/heidenheim_1965_printing/earlier">
@@ -5209,6 +5260,23 @@
                             </j:declare>
                             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/text/kohanim_response_1_3/priest"/>
                             <j:endDeclare target="#canonical_caller_wording_20"/>
+                          </tei:div>
+                        </tei:div>
+                        <tei:div xml:id="section_musaf_priest_repeat_1_3">
+                          <tei:div>
+                            <tei:note type="description" xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/codex" corresp="urn:x-opensiddur:instruction:role/kohanim">כהנים</tei:note>
+                            <j:declare xml:id="canonical_caller_wording_21">
+                              <tei:fs type="opensiddur:variant">
+                                <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_1_3/priest/heidenheim_1965_printing/earlier">
+                                  <tei:binary value="true"/>
+                                </tei:f>
+                                <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_1_3/priest/heidenheim_1965_printing/kohanim_appendix">
+                                  <tei:binary value="false"/>
+                                </tei:f>
+                              </tei:fs>
+                            </j:declare>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/text/kohanim_response_1_3/priest"/>
+                            <j:endDeclare target="#canonical_caller_wording_21"/>
                           </tei:div>
                         </tei:div>
                         <tei:div xml:id="section_musaf_congregation_reply_1_3">
@@ -5257,7 +5325,7 @@
                         <tei:div xml:id="section_musaf_congregation_reply_2_2">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">קהל:</tei:foreign> / <tei:foreign xml:lang="en">Congregation:</tei:foreign></tei:note>
-                            <j:declare xml:id="canonical_caller_wording_21">
+                            <j:declare xml:id="canonical_caller_wording_22">
                               <tei:fs type="opensiddur:variant">
                                 <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_2_2/response/heidenheim_1965_printing/earlier">
                                   <tei:binary value="true"/>
@@ -5268,7 +5336,7 @@
                               </tei:fs>
                             </j:declare>
                             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/text/kohanim_response_2_2/response"/>
-                            <j:endDeclare target="#canonical_caller_wording_21"/>
+                            <j:endDeclare target="#canonical_caller_wording_22"/>
                           </tei:div>
                         </tei:div>
                         <tei:div xml:id="section_musaf_cantor_prompt_2_3">
@@ -5286,7 +5354,7 @@
                         <tei:div xml:id="section_musaf_congregation_reply_2_3">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">קהל:</tei:foreign> / <tei:foreign xml:lang="en">Congregation:</tei:foreign></tei:note>
-                            <j:declare xml:id="canonical_caller_wording_22">
+                            <j:declare xml:id="canonical_caller_wording_23">
                               <tei:fs type="opensiddur:variant">
                                 <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_2_3/response/heidenheim_1965_printing/earlier">
                                   <tei:binary value="true"/>
@@ -5297,7 +5365,7 @@
                               </tei:fs>
                             </j:declare>
                             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/text/kohanim_response_2_3/response"/>
-                            <j:endDeclare target="#canonical_caller_wording_22"/>
+                            <j:endDeclare target="#canonical_caller_wording_23"/>
                           </tei:div>
                         </tei:div>
                         <tei:div xml:id="section_musaf_cantor_prompt_2_4">
@@ -5377,7 +5445,7 @@
                         <tei:div xml:id="section_musaf_congregation_reply_3_2">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">קהל:</tei:foreign> / <tei:foreign xml:lang="en">Congregation:</tei:foreign></tei:note>
-                            <j:declare xml:id="canonical_caller_wording_23">
+                            <j:declare xml:id="canonical_caller_wording_24">
                               <tei:fs type="opensiddur:variant">
                                 <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_3_2/response/heidenheim_1965_printing/earlier">
                                   <tei:binary value="true"/>
@@ -5388,7 +5456,7 @@
                               </tei:fs>
                             </j:declare>
                             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/text/kohanim_response_3_2/response"/>
-                            <j:endDeclare target="#canonical_caller_wording_23"/>
+                            <j:endDeclare target="#canonical_caller_wording_24"/>
                           </tei:div>
                         </tei:div>
                         <tei:div xml:id="section_musaf_cantor_prompt_3_3">
@@ -5406,7 +5474,7 @@
                         <tei:div xml:id="section_musaf_congregation_reply_3_3">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">קהל:</tei:foreign> / <tei:foreign xml:lang="en">Congregation:</tei:foreign></tei:note>
-                            <j:declare xml:id="canonical_caller_wording_24">
+                            <j:declare xml:id="canonical_caller_wording_25">
                               <tei:fs type="opensiddur:variant">
                                 <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_3_3/response/heidenheim_1965_printing/earlier">
                                   <tei:binary value="true"/>
@@ -5417,7 +5485,7 @@
                               </tei:fs>
                             </j:declare>
                             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/text/kohanim_response_3_3/response"/>
-                            <j:endDeclare target="#canonical_caller_wording_24"/>
+                            <j:endDeclare target="#canonical_caller_wording_25"/>
                           </tei:div>
                         </tei:div>
                         <tei:div xml:id="section_musaf_cantor_prompt_3_4">
@@ -5435,7 +5503,7 @@
                         <tei:div xml:id="section_musaf_congregation_reply_3_4">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">קהל:</tei:foreign> / <tei:foreign xml:lang="en">Congregation:</tei:foreign></tei:note>
-                            <j:declare xml:id="canonical_caller_wording_25">
+                            <j:declare xml:id="canonical_caller_wording_26">
                               <tei:fs type="opensiddur:variant">
                                 <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_3_4/response/heidenheim_1965_printing/earlier">
                                   <tei:binary value="true"/>
@@ -5446,7 +5514,7 @@
                               </tei:fs>
                             </j:declare>
                             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/text/kohanim_response_3_4/response"/>
-                            <j:endDeclare target="#canonical_caller_wording_25"/>
+                            <j:endDeclare target="#canonical_caller_wording_26"/>
                           </tei:div>
                         </tei:div>
                         <tei:div xml:id="section_musaf_cantor_prompt_3_5">
@@ -5488,23 +5556,6 @@
                         <tei:div xml:id="section_musaf_cantor_prompt_3_7">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/reader" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">חזן:</tei:foreign> / <tei:foreign xml:lang="en">Cantor:</tei:foreign></tei:note>
-                            <j:declare xml:id="canonical_caller_wording_26">
-                              <tei:fs type="opensiddur:variant">
-                                <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_3_7/priest/heidenheim_1965_printing/earlier">
-                                  <tei:binary value="true"/>
-                                </tei:f>
-                                <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_3_7/priest/heidenheim_1965_printing/kohanim_appendix">
-                                  <tei:binary value="false"/>
-                                </tei:f>
-                              </tei:fs>
-                            </j:declare>
-                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/text/kohanim_response_3_7/priest"/>
-                            <j:endDeclare target="#canonical_caller_wording_26"/>
-                          </tei:div>
-                        </tei:div>
-                        <tei:div xml:id="section_musaf_priest_repeat_3_7">
-                          <tei:div>
-                            <tei:note type="description" xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/codex" corresp="urn:x-opensiddur:instruction:role/kohanim">כהנים</tei:note>
                             <j:declare xml:id="canonical_caller_wording_27">
                               <tei:fs type="opensiddur:variant">
                                 <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_3_7/priest/heidenheim_1965_printing/earlier">
@@ -5519,6 +5570,23 @@
                             <j:endDeclare target="#canonical_caller_wording_27"/>
                           </tei:div>
                         </tei:div>
+                        <tei:div xml:id="section_musaf_priest_repeat_3_7">
+                          <tei:div>
+                            <tei:note type="description" xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/codex" corresp="urn:x-opensiddur:instruction:role/kohanim">כהנים</tei:note>
+                            <j:declare xml:id="canonical_caller_wording_28">
+                              <tei:fs type="opensiddur:variant">
+                                <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_3_7/priest/heidenheim_1965_printing/earlier">
+                                  <tei:binary value="true"/>
+                                </tei:f>
+                                <tei:f name="urn:x-opensiddur:condition:siddur:shalosh_regalim/musaf/text/kohanim_response_3_7/priest/heidenheim_1965_printing/kohanim_appendix">
+                                  <tei:binary value="false"/>
+                                </tei:f>
+                              </tei:fs>
+                            </j:declare>
+                            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shalosh_regalim/musaf/text/kohanim_response_3_7/priest"/>
+                            <j:endDeclare target="#canonical_caller_wording_28"/>
+                          </tei:div>
+                        </tei:div>
                         <tei:div xml:id="section_musaf_congregation_reply_3_7">
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">קהל:</tei:foreign> / <tei:foreign xml:lang="en">Congregation:</tei:foreign></tei:note>
@@ -5529,7 +5597,7 @@
                           <tei:div>
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">קהל:</tei:foreign> / <tei:foreign xml:lang="en">Congregation:</tei:foreign></tei:note>
                             <tei:note type="instruction" xml:lang="he">בשערי ציון כתוב שלא יאמר אצל שלום הרבון רק יאמר זה:</tei:note>
-                            <j:declare xml:id="canonical_caller_wording_28">
+                            <j:declare xml:id="canonical_caller_wording_29">
                               <tei:fs type="opensiddur:variant">
                                 <tei:f name="urn:x-opensiddur:condition:prayer:birkat_kohanim/yehi_ratzon/printing/main">
                                   <tei:binary value="true"/>
@@ -5540,7 +5608,7 @@
                               </tei:fs>
                             </j:declare>
                             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_kohanim/yehi_ratzon/prayer"/>
-                            <j:endDeclare target="#canonical_caller_wording_28"/>
+                            <j:endDeclare target="#canonical_caller_wording_29"/>
                             <tei:div xml:id="section_musaf_parnassah_finish_together">
                               <tei:div>
                                 <tei:note type="description" xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/codex">ויכוין לסיים עם הכהנים כדי שיענו הקהל</tei:note>
@@ -5555,7 +5623,7 @@
                             <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">קהל:</tei:foreign> / <tei:foreign xml:lang="en">Congregation:</tei:foreign></tei:note>
                             <tei:note type="instruction" xml:lang="he">נאכֿדעם דיא כֹּהֲנִים דען זעגען בעענדיגט, ספריכֿט דיא געמיינדע:</tei:note>
                             <tei:note type="instruction" xml:lang="en">After the priests have finished the benediction the congregation says:</tei:note>
-                            <j:declare xml:id="canonical_caller_wording_29">
+                            <j:declare xml:id="canonical_caller_wording_30">
                               <tei:fs type="opensiddur:variant">
                                 <tei:f name="urn:x-opensiddur:condition:prayer:addir_bamarom_shokhen/heidenheim_1965_printing_1/earlier">
                                   <tei:binary value="true"/>
@@ -5566,7 +5634,7 @@
                               </tei:fs>
                             </j:declare>
                             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:addir_bamarom_shokhen"/>
-                            <j:endDeclare target="#canonical_caller_wording_29"/>
+                            <j:endDeclare target="#canonical_caller_wording_30"/>
                           </tei:div>
                         </tei:div>
                         <tei:div xml:id="section_musaf_after_priestly_blessing_priests">
@@ -5600,7 +5668,7 @@
                       <tei:div>
                         <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/reader" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">חזן:</tei:foreign> / <tei:foreign xml:lang="en">Cantor:</tei:foreign></tei:note>
                         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/repetition/shalom/sim_shalom"/>
-                        <j:declare xml:id="canonical_caller_wording_30">
+                        <j:declare xml:id="canonical_caller_wording_31">
                           <tei:fs type="opensiddur:variant">
                             <tei:f name="urn:x-opensiddur:condition:siddur:rosh_hashanah/musaf/repetition/shalom/besefer/heidenheim_1965_printing_1/earlier">
                               <tei:binary value="true"/>
@@ -5611,7 +5679,7 @@
                           </tei:fs>
                         </j:declare>
                         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/repetition/shalom/besefer"/>
-                        <j:endDeclare target="#canonical_caller_wording_30"/>
+                        <j:endDeclare target="#canonical_caller_wording_31"/>
                         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/repetition/shalom/proofs"/>
                       </tei:div>
                     </tei:div>
@@ -5645,7 +5713,87 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/conclusion/pittum_haqetoret"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/conclusion/shir_shel_yom"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/conclusion/amar_rabbi_elazar"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/conclusion/aleinu"/>
+                <j:declare xml:id="musaf_concluding_aleinu_wording">
+                  <tei:fs type="opensiddur:variant">
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/first_day_evening_printing">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/first_day_musaf_printing">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/first_day_musaf_conclusion_printing">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/first_day_evening_printing">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/first_day_musaf_printing">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/first_day_musaf_repetition_printing">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/first_day_musaf_conclusion_printing">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/kakkatuv_betorato/he/first_day_evening_printing">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/kakkatuv_betorato/he/first_day_musaf_printing">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/kakkatuv_betorato/he/first_day_musaf_repetition_printing">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/first_day_evening_printing">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/first_day_musaf_printing">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/first_day_musaf_conclusion_printing">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/first_day_evening_printing">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/first_day_musaf_printing">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/first_day_musaf_repetition_printing">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/first_day_musaf_conclusion_printing">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/yimlokh/verse/he/first_day_evening_printing">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/yimlokh/verse/he/first_day_musaf_conclusion_printing">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/vehayah/he/first_day_evening_printing">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/vehayah/he/first_day_musaf_conclusion_printing">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:declare>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aleinu/aleinu"/>
+                <j:declare xml:id="canonical_caller_wording_32">
+                  <tei:fs type="opensiddur:variant">
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/en/first_day_musaf_printing">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/en/first_day_musaf_repetition_printing">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:declare>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aleinu/al_ken" targetEnd="urn:x-opensiddur:text:prayer:aleinu/vehayah"/>
+                <j:endDeclare target="#canonical_caller_wording_32"/>
+                <j:endDeclare target="#musaf_concluding_aleinu_wording"/>
                 <tei:div xml:id="section_musaf_mourner_kaddish">
                   <j:conditional xml:id="section_musaf_mourner_kaddish_condition">
                     <j:all>
@@ -5667,7 +5815,7 @@
                           </tei:fs>
                         </j:all>
                       </j:conditional>
-                      <tei:div><tei:note type="description" corresp="urn:x-opensiddur:instruction:role/reader" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">חזן:</tei:foreign> / <tei:foreign xml:lang="en">Cantor:</tei:foreign></tei:note><j:declare xml:id="section_closing_yatom_occurrence_3_settings"><tei:fs type="opensiddur:holiday-aggregate"><tei:f name="aseret-ymei-tshuva"><tei:binary value="true"/></tei:f></tei:fs></j:declare><j:declare xml:id="closing_kaddish_preface_wording_3"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/heidenheim_1965_printing/earlier"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/heidenheim_1965_printing/closing_appendix"><tei:binary value="true"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/14/17"/> <j:declare xml:id="canonical_caller_wording_31"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/marmorstein_translation/preface"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/marmorstein_translation/morning_psalms"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/25/6"/><j:endDeclare target="#canonical_caller_wording_31"/> <j:endDeclare target="#closing_kaddish_preface_wording_3"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitbarakh"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/yehe_shelama"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom"/><j:endDeclare target="#section_closing_yatom_occurrence_3_settings"/></tei:div>
+                      <tei:div><tei:note type="description" corresp="urn:x-opensiddur:instruction:role/reader" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">חזן:</tei:foreign> / <tei:foreign xml:lang="en">Cantor:</tei:foreign></tei:note><j:declare xml:id="section_closing_yatom_occurrence_3_settings"><tei:fs type="opensiddur:holiday-aggregate"><tei:f name="aseret-ymei-tshuva"><tei:binary value="true"/></tei:f></tei:fs></j:declare><j:declare xml:id="closing_kaddish_preface_wording_3"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/heidenheim_1965_printing/earlier"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/heidenheim_1965_printing/closing_appendix"><tei:binary value="true"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/14/17"/> <j:declare xml:id="canonical_caller_wording_33"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/marmorstein_translation/preface"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/marmorstein_translation/morning_psalms"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/25/6"/><j:endDeclare target="#canonical_caller_wording_33"/> <j:endDeclare target="#closing_kaddish_preface_wording_3"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitbarakh"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/yehe_shelama"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom"/><j:endDeclare target="#section_closing_yatom_occurrence_3_settings"/></tei:div>
                       <j:endConditional target="#section_closing_yatom_occurrence_3_condition"/>
                     </tei:div>
                   </tei:div>
@@ -5806,7 +5954,7 @@
                   <tei:div>
                     <tei:head xml:lang="he">שיר של יום — ראשון</tei:head>
                     <tei:head xml:lang="en">Psalm for Sunday</tei:head>
-                    <j:declare xml:id="canonical_caller_wording_32">
+                    <j:declare xml:id="canonical_caller_wording_34">
                       <tei:fs type="opensiddur:variant">
                         <tei:f name="urn:x-opensiddur:condition:bible:psalms/24/5/heidenheim_1965_printing/daily_appendix">
                           <tei:binary value="true"/>
@@ -5817,7 +5965,7 @@
                       </tei:fs>
                     </j:declare>
                     <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/24"/>
-                    <j:endDeclare target="#canonical_caller_wording_32"/>
+                    <j:endDeclare target="#canonical_caller_wording_34"/>
                   </tei:div>
                   <j:endConditional target="#section_musaf_daily_psalm_1_condition"/>
                 </tei:div>
@@ -5885,7 +6033,7 @@
                   <tei:div>
                     <tei:head xml:lang="he">שיר של יום — חמישי</tei:head>
                     <tei:head xml:lang="en">Psalm for Thursday</tei:head>
-                    <j:declare xml:id="canonical_caller_wording_33">
+                    <j:declare xml:id="canonical_caller_wording_35">
                       <tei:fs type="opensiddur:variant">
                         <tei:f name="urn:x-opensiddur:condition:bible:psalms/81/4/heidenheim_1965_earlier">
                           <tei:binary value="true"/>
@@ -5902,7 +6050,7 @@
                       </tei:fs>
                     </j:declare>
                     <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/81"/>
-                    <j:endDeclare target="#canonical_caller_wording_33"/>
+                    <j:endDeclare target="#canonical_caller_wording_35"/>
                   </tei:div>
                   <j:endConditional target="#section_musaf_daily_psalm_5_condition"/>
                 </tei:div>
@@ -5919,7 +6067,7 @@
                   <tei:div>
                     <tei:head xml:lang="he">שיר של יום — ששי</tei:head>
                     <tei:head xml:lang="en">Psalm for Friday</tei:head>
-                    <j:declare xml:id="canonical_caller_wording_34">
+                    <j:declare xml:id="canonical_caller_wording_36">
                       <tei:fs type="opensiddur:variant">
                         <tei:f name="urn:x-opensiddur:condition:bible:psalms/93/1/heidenheim_1965_opening">
                           <tei:binary value="true"/>
@@ -5954,7 +6102,7 @@
                       </tei:fs>
                     </j:declare>
                     <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/93"/>
-                    <j:endDeclare target="#canonical_caller_wording_34"/>
+                    <j:endDeclare target="#canonical_caller_wording_36"/>
                   </tei:div>
                   <j:endConditional target="#section_musaf_daily_psalm_6_condition"/>
                 </tei:div>
@@ -5971,7 +6119,7 @@
                   <tei:div>
                     <tei:head xml:lang="he">שיר של יום — שבת</tei:head>
                     <tei:head xml:lang="en">Psalm for Shabbat</tei:head>
-                    <j:declare xml:id="canonical_caller_wording_35">
+                    <j:declare xml:id="canonical_caller_wording_37">
                       <tei:fs type="opensiddur:variant">
                         <tei:f name="urn:x-opensiddur:condition:bible:psalms/92/2/heidenheim_1965_opening">
                           <tei:binary value="true"/>
@@ -6066,7 +6214,7 @@
                       </tei:fs>
                     </j:declare>
                     <j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/92"/>
-                    <j:endDeclare target="#canonical_caller_wording_35"/>
+                    <j:endDeclare target="#canonical_caller_wording_37"/>
                   </tei:div>
                   <j:endConditional target="#section_musaf_daily_psalm_7_condition"/>
                 </tei:div>
@@ -6246,7 +6394,7 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/qedushat_hayom"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/avodah"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/hodaah"/>
-                <j:declare xml:id="shacharit_amidah_sim_shalom_printed_wording_87">
+                <j:declare xml:id="shacharit_amidah_sim_shalom_printed_wording_88">
                   <tei:fs type="opensiddur:variant">
                     <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shalom/sim_shalom/heidenheim_1965_printing_1/earlier">
                       <tei:binary value="true"/>
@@ -6257,7 +6405,7 @@
                   </tei:fs>
                 </j:declare>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/shalom"/>
-                <j:endDeclare target="#shacharit_amidah_sim_shalom_printed_wording_87"/>
+                <j:endDeclare target="#shacharit_amidah_sim_shalom_printed_wording_88"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/elohai_netzor"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/yehi_ratzon_temple"/>
                 <j:endDeclare target="#section_rh_minchah_silent_amidah_settings"/>
@@ -6328,7 +6476,7 @@
                 <tei:div xml:id="section_rh_minchah_modim_congregation">
                   <tei:div>
                     <tei:note type="description" corresp="urn:x-opensiddur:instruction:role/congregation" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">קהל:</tei:foreign> / <tei:foreign xml:lang="en">Congregation:</tei:foreign></tei:note>
-                    <j:declare xml:id="canonical_caller_wording_36">
+                    <j:declare xml:id="canonical_caller_wording_38">
                       <tei:fs type="opensiddur:variant">
                         <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim_derabbanan/heidenheim_1965_printing_1/earlier">
                           <tei:binary value="true"/>
@@ -6345,11 +6493,11 @@
                       </tei:fs>
                     </j:declare>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim_derabbanan"/>
-                    <j:endDeclare target="#canonical_caller_wording_36"/>
+                    <j:endDeclare target="#canonical_caller_wording_38"/>
                   </tei:div>
                 </tei:div>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/hodaah/veal_kullam" targetEnd="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/hodaah/vekhol_hachayyim"/>
-                <j:declare xml:id="shacharit_amidah_sim_shalom_printed_wording_90">
+                <j:declare xml:id="shacharit_amidah_sim_shalom_printed_wording_91">
                   <tei:fs type="opensiddur:variant">
                     <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shalom/sim_shalom/heidenheim_1965_printing_1/earlier">
                       <tei:binary value="true"/>
@@ -6360,7 +6508,7 @@
                   </tei:fs>
                 </j:declare>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/shalom"/>
-                <j:endDeclare target="#shacharit_amidah_sim_shalom_printed_wording_90"/>
+                <j:endDeclare target="#shacharit_amidah_sim_shalom_printed_wording_91"/>
                 <j:endDeclare target="#section_rh_minchah_repeated_amidah_settings"/>
               </tei:div>
               <j:endConditional target="#section_rh_minchah_repeated_amidah_condition"/>
@@ -6395,7 +6543,87 @@
               </tei:div>
               <j:endConditional target="#section_rh_minchah_full_kaddish_condition"/>
             </tei:div>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/conclusion/aleinu"/>
+            <j:declare xml:id="musaf_concluding_aleinu_wording_2">
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/first_day_evening_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/first_day_musaf_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/opening/he/first_day_musaf_conclusion_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/first_day_evening_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/first_day_musaf_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/first_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/hu_eloheinu/he/first_day_musaf_conclusion_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/kakkatuv_betorato/he/first_day_evening_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/kakkatuv_betorato/he/first_day_musaf_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/kakkatuv_betorato/he/first_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/first_day_evening_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/first_day_musaf_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/aleinu/verse/he/first_day_musaf_conclusion_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/first_day_evening_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/first_day_musaf_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/first_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/he/first_day_musaf_conclusion_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/yimlokh/verse/he/first_day_evening_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/yimlokh/verse/he/first_day_musaf_conclusion_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/vehayah/he/first_day_evening_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/vehayah/he/first_day_musaf_conclusion_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+              </tei:fs>
+            </j:declare>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aleinu/aleinu"/>
+            <j:declare xml:id="canonical_caller_wording_39">
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/en/first_day_musaf_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/en/first_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+            </j:declare>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aleinu/al_ken" targetEnd="urn:x-opensiddur:text:prayer:aleinu/vehayah"/>
+            <j:endDeclare target="#canonical_caller_wording_39"/>
+            <j:endDeclare target="#musaf_concluding_aleinu_wording_2"/>
             <tei:div xml:id="section_rh_minchah_mourner_kaddish">
               <j:conditional xml:id="section_rh_minchah_mourner_kaddish_condition">
                 <j:all>
@@ -6417,7 +6645,7 @@
                       </tei:fs>
                     </j:all>
                   </j:conditional>
-                  <tei:div><tei:note type="description" corresp="urn:x-opensiddur:instruction:role/reader" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">חזן:</tei:foreign> / <tei:foreign xml:lang="en">Cantor:</tei:foreign></tei:note><j:declare xml:id="section_closing_yatom_occurrence_4_settings"><tei:fs type="opensiddur:holiday-aggregate"><tei:f name="aseret-ymei-tshuva"><tei:binary value="true"/></tei:f></tei:fs></j:declare><j:declare xml:id="closing_kaddish_preface_wording_4"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/heidenheim_1965_printing/earlier"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/heidenheim_1965_printing/closing_appendix"><tei:binary value="true"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/14/17"/> <j:declare xml:id="canonical_caller_wording_37"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/marmorstein_translation/preface"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/marmorstein_translation/morning_psalms"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/25/6"/><j:endDeclare target="#canonical_caller_wording_37"/> <j:endDeclare target="#closing_kaddish_preface_wording_4"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitbarakh"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/yehe_shelama"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom"/><j:endDeclare target="#section_closing_yatom_occurrence_4_settings"/></tei:div>
+                  <tei:div><tei:note type="description" corresp="urn:x-opensiddur:instruction:role/reader" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">חזן:</tei:foreign> / <tei:foreign xml:lang="en">Cantor:</tei:foreign></tei:note><j:declare xml:id="section_closing_yatom_occurrence_4_settings"><tei:fs type="opensiddur:holiday-aggregate"><tei:f name="aseret-ymei-tshuva"><tei:binary value="true"/></tei:f></tei:fs></j:declare><j:declare xml:id="closing_kaddish_preface_wording_4"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/heidenheim_1965_printing/earlier"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/heidenheim_1965_printing/closing_appendix"><tei:binary value="true"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/14/17"/> <j:declare xml:id="canonical_caller_wording_40"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/marmorstein_translation/preface"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/marmorstein_translation/morning_psalms"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/25/6"/><j:endDeclare target="#canonical_caller_wording_40"/> <j:endDeclare target="#closing_kaddish_preface_wording_4"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitbarakh"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/yehe_shelama"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom"/><j:endDeclare target="#section_closing_yatom_occurrence_4_settings"/></tei:div>
                   <j:endConditional target="#section_closing_yatom_occurrence_4_condition"/>
                 </tei:div>
               </tei:div>
@@ -6511,7 +6739,7 @@
                   </tei:fs>
                 </j:all>
               </j:conditional>
-              <tei:div><tei:note type="description" corresp="urn:x-opensiddur:instruction:role/reader" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">חזן:</tei:foreign> / <tei:foreign xml:lang="en">Cantor:</tei:foreign></tei:note><j:declare xml:id="section_expanded_kaddish_derabbanan_settings"><tei:fs type="opensiddur:holiday-aggregate"><tei:f name="aseret-ymei-tshuva"><tei:binary value="true"/></tei:f></tei:fs></j:declare><j:declare xml:id="closing_kaddish_preface_wording_5"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/heidenheim_1965_printing/earlier"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/heidenheim_1965_printing/closing_appendix"><tei:binary value="true"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/14/17"/> <j:declare xml:id="canonical_caller_wording_38"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/marmorstein_translation/preface"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/marmorstein_translation/morning_psalms"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/25/6"/><j:endDeclare target="#canonical_caller_wording_38"/> <j:endDeclare target="#closing_kaddish_preface_wording_5"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitbarakh"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/derabbanan/al_yisrael"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/yehe_shelama"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom"/><j:endDeclare target="#section_expanded_kaddish_derabbanan_settings"/></tei:div>
+              <tei:div><tei:note type="description" corresp="urn:x-opensiddur:instruction:role/reader" resp="urn:x-opensiddur:contributor:opensiddur.org/codex"><tei:foreign xml:lang="he">חזן:</tei:foreign> / <tei:foreign xml:lang="en">Cantor:</tei:foreign></tei:note><j:declare xml:id="section_expanded_kaddish_derabbanan_settings"><tei:fs type="opensiddur:holiday-aggregate"><tei:f name="aseret-ymei-tshuva"><tei:binary value="true"/></tei:f></tei:fs></j:declare><j:declare xml:id="closing_kaddish_preface_wording_5"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/heidenheim_1965_printing/earlier"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/heidenheim_1965_printing/closing_appendix"><tei:binary value="true"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:bible:numbers/14/17"/> <j:declare xml:id="canonical_caller_wording_41"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/marmorstein_translation/preface"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:bible:psalms/25/6/marmorstein_translation/morning_psalms"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:bible:psalms/25/6"/><j:endDeclare target="#canonical_caller_wording_41"/> <j:endDeclare target="#closing_kaddish_preface_wording_5"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitgaddal"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yehe_shemeh"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yitbarakh"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/derabbanan/al_yisrael"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/yehe_shelama"/><j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish/yatom/oseh_shalom"/><j:endDeclare target="#section_expanded_kaddish_derabbanan_settings"/></tei:div>
               <j:endConditional target="#section_expanded_kaddish_derabbanan_condition"/>
             </tei:div>
           </tei:div>
