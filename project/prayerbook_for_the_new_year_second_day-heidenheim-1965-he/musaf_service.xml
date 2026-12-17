@@ -182,7 +182,94 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/trumpet_verse@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/shofarot_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/avodah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/hodaah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:declare xml:id="musaf_hodaah_wording">
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/opening/he/second_day_evening_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/opening/he/second_day_shacharit_repetition_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/opening/he/second_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/veal_nissekha/he/second_day_evening_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/veal_nissekha/he/second_day_shacharit_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/veal_nissekha/he/second_day_shacharit_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/veal_nissekha/vetovotekha/he/second_day_evening_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/veal_nissekha/vetovotekha/he/second_day_shacharit_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/veal_nissekha/vetovotekha/he/second_day_musaf_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/veal_nissekha/vetovotekha/he/second_day_kohanim_appendix_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/veal_kullam/he/second_day_evening_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/veal_kullam/he/second_day_shacharit_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/veal_kullam/he/second_day_musaf_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/veal_kullam/he/second_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/ukhetov/he/second_day_evening_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/ukhetov/he/second_day_shacharit_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/ukhetov/he/second_day_musaf_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/hatov_shimkha/he/second_day_evening_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/hatov_shimkha/he/second_day_shacharit_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/hatov_shimkha/he/second_day_shacharit_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/hatov_shimkha/he/second_day_musaf_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/hatov_shimkha/he/second_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/opening/en/second_day_evening_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/opening/en/second_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/veal_nissekha/vetovotekha/en/second_day_evening_printing">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/veal_nissekha/vetovotekha/en/second_day_musaf_repetition_printing">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+            </j:declare>
+            <tei:pb ed="1965" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n219.jpg" n="106"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/veal_kullam@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/ukhetov@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+            <j:endDeclare target="#musaf_hodaah_wording"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/sim_shalom@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/elohai_netzor@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/yehi_ratzon_temple@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
@@ -640,11 +727,102 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/sheotekha@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
                   <tei:div xml:id="d2_musaf_modim_reader_and_congregation">
                     <tei:note type="description" xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/codex">החזן אומר מודים והקהל אומרים מודים דרבנן באותה שעה.</tei:note>
-                    <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/repetition/modim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+                    <j:declare xml:id="musaf_repetition_modim_wording">
+                      <tei:fs type="opensiddur:variant">
+                        <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/opening/he/second_day_evening_printing">
+                          <tei:binary value="false"/>
+                        </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/opening/he/second_day_shacharit_repetition_printing">
+                          <tei:binary value="false"/>
+                        </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/opening/he/second_day_musaf_repetition_printing">
+                          <tei:binary value="true"/>
+                        </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/veal_nissekha/he/second_day_evening_printing">
+                          <tei:binary value="false"/>
+                        </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/veal_nissekha/he/second_day_shacharit_printing">
+                          <tei:binary value="false"/>
+                        </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/veal_nissekha/he/second_day_shacharit_repetition_printing">
+                          <tei:binary value="true"/>
+                        </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/veal_nissekha/vetovotekha/he/second_day_evening_printing">
+                          <tei:binary value="false"/>
+                        </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/veal_nissekha/vetovotekha/he/second_day_shacharit_printing">
+                          <tei:binary value="true"/>
+                        </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/veal_nissekha/vetovotekha/he/second_day_musaf_printing">
+                          <tei:binary value="false"/>
+                        </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/veal_nissekha/vetovotekha/he/second_day_kohanim_appendix_printing">
+                          <tei:binary value="false"/>
+                        </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/opening/en/second_day_evening_printing">
+                          <tei:binary value="false"/>
+                        </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/opening/en/second_day_musaf_repetition_printing">
+                          <tei:binary value="true"/>
+                        </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/veal_nissekha/vetovotekha/en/second_day_evening_printing">
+                          <tei:binary value="false"/>
+                        </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/veal_nissekha/vetovotekha/en/second_day_musaf_repetition_printing">
+                          <tei:binary value="true"/>
+                        </tei:f>
+                      </tei:fs>
+                    </j:declare>
+                    <tei:pb ed="1965" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n299.jpg" n="146"/>
+                    <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+                    <j:endDeclare target="#musaf_repetition_modim_wording"/>
                     <tei:note type="description" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n299.jpg">מודים דרבנן.</tei:note>
                     <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/repetition/modim_derabbanan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
                   </tei:div>
-                  <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/repetition/hodaah_tail@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+                  <j:declare xml:id="musaf_repetition_hodaah_tail_wording">
+                    <tei:fs type="opensiddur:variant">
+                      <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/veal_kullam/he/second_day_evening_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/veal_kullam/he/second_day_shacharit_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/veal_kullam/he/second_day_musaf_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/veal_kullam/he/second_day_musaf_repetition_printing">
+                        <tei:binary value="true"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/ukhetov/he/second_day_evening_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/ukhetov/he/second_day_shacharit_printing">
+                        <tei:binary value="true"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/ukhetov/he/second_day_musaf_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/hatov_shimkha/he/second_day_evening_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/hatov_shimkha/he/second_day_shacharit_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/hatov_shimkha/he/second_day_shacharit_repetition_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/hatov_shimkha/he/second_day_musaf_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/hatov_shimkha/he/second_day_musaf_repetition_printing">
+                        <tei:binary value="true"/>
+                      </tei:f>
+                    </tei:fs>
+                  </j:declare>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/veal_kullam@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/ukhetov@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+                  <j:endDeclare target="#musaf_repetition_hodaah_tail_wording"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/repetition/kohanim_intro/introduction@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
                   <tei:note type="description" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n299.jpg">הש״ץ בקול</tei:note>
                   <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/repetition/kohanim_intro/call@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
@@ -674,7 +852,20 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nesiat_kappayim/response_3_6@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nesiat_kappayim/response_3_7@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
                   <tei:note type="instruction" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n303.jpg">בשערי ציון כתוב שלא יאמר אצל שלום הרבון רק יאמר זה:</tei:note>
-                  <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/repetition/kohanim/yehi_ratzon_printing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+                  <j:declare xml:id="musaf_kohanim_yehi_ratzon_wording">
+                    <tei:fs type="opensiddur:variant">
+                      <tei:f name="urn:x-opensiddur:condition:prayer:birkat_kohanim/yehi_ratzon/printing/main">
+                        <tei:binary value="true"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:birkat_kohanim/yehi_ratzon/printing/appendix">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                    </tei:fs>
+                  </j:declare>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_kohanim/yehi_ratzon/prayer@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+                  <tei:note type="instruction" xml:lang="he">ויכוין לסיים עם הכהנים כדי שיענו הקהל</tei:note>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_kohanim/yehi_ratzon/amen@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+                  <j:endDeclare target="#musaf_kohanim_yehi_ratzon_wording"/>
                   <tei:note type="instruction" xml:lang="de-Hebr" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n303.jpg">נאַכדעם דיא כהנים דען זעגען בעענדיגט, ספריכט דיא געמיינדע:</tei:note>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nesiat_kappayim/addir_bamarom@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
                   <tei:note type="instruction" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n303.jpg">והכהנים מחזירים פניהם כלפי ההיכל ואומרים:</tei:note>
