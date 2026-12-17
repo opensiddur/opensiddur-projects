@@ -1559,6 +1559,7 @@
                 </j:declare>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aleinu/aleinu"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aleinu/al_ken"/>
+                <j:endDeclare target="#second_day_musaf_aleinu_printing"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/malkhuyot_verses"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/malkhuyot_close"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/zikhronot_open"/>
@@ -1895,6 +1896,7 @@
                       <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/ochilah"/>
                       <tei:note type="instruction" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n247.jpg">סוגרים הארון.</tei:note>
                       <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aleinu/al_ken"/>
+                      <j:endDeclare target="#second_day_musaf_repetition_aleinu_printing"/>
                       <tei:div xml:id="second_day_malkhuyot_other_days">
                         <j:conditional xml:id="second_day_malkhuyot_other_days_condition">
                           <j:none>
@@ -2658,7 +2660,19 @@
                     </tei:fs>
                   </j:declare>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aleinu/aleinu"/>
+                  <j:declare xml:id="canonical_caller_wording_0">
+                    <tei:fs type="opensiddur:variant">
+                      <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/en/second_day_musaf_printing">
+                        <tei:binary value="true"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:aleinu/al_ken/en/second_day_musaf_repetition_printing">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                    </tei:fs>
+                  </j:declare>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:aleinu/al_ken" targetEnd="urn:x-opensiddur:text:prayer:aleinu/vehayah"/>
+                  <j:endDeclare target="#canonical_caller_wording_0"/>
+                  <j:endDeclare target="#second_day_musaf_concluding_aleinu_printing"/>
                   <j:conditional xml:id="d2_musaf_yatom_condition">
                     <j:all>
                       <tei:fs type="opensiddur:quorum">
