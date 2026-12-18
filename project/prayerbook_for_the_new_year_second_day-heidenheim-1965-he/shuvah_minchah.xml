@@ -38,9 +38,9 @@
       <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah">
         <tei:head>תְּפִלַּת מִנְחָה לְשַׁבַּת תְּשׁוּבָה</tei:head>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/opening_direction@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/vaani_tefillati@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:vaani_tefillati/minchah_shabbat_shuvah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/torah_direction@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/amidah_start@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/minchah_shabbat_shuvah/amidah_start@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
         <j:conditional xml:id="shuvah_printed_qedushah_minchah_silent">
           <tei:fs type="opensiddur:recitation">
             <tei:f name="repetition">
@@ -48,7 +48,7 @@
             </tei:f>
           </tei:fs>
         </j:conditional>
-        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/silent_qedushat_hashem@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/minchah_shabbat_shuvah/qedushat_hashem@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
         <j:endConditional target="#shuvah_printed_qedushah_minchah_silent"/>
         <j:conditional xml:id="shuvah_printed_qedushah_minchah_repeat">
           <j:all>
@@ -64,9 +64,9 @@
             </tei:fs>
           </j:all>
         </j:conditional>
-        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/repetition_qedushah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/minchah_shabbat_shuvah_repetition/qedushah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
         <j:endConditional target="#shuvah_printed_qedushah_minchah_repeat"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/amidah_middle@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/minchah_shabbat_shuvah/amidah_middle@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
         <j:declare xml:id="shuvah_minchah_modim_wording">
           <tei:fs type="opensiddur:variant">
             <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/opening/he/second_day_evening_printing">
@@ -162,8 +162,8 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/ukhetov@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
         <j:endDeclare target="#shuvah_minchah_hodaah_tail_wording"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/sim_shalom@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/closing_amidah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/minchah_shabbat_shuvah/sim_shalom@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/minchah_shabbat_shuvah/closing_amidah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/closing_direction@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
       </tei:div>
     </tei:body>

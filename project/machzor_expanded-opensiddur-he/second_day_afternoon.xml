@@ -37,8 +37,8 @@
         <tei:div corresp="urn:x-opensiddur:text:siddur:rosh_hashanah/day_two/minchah">
           <tei:head xml:lang="he">תְּפִלַּת מִנְחָה לְיוֹם שֵׁנִי שֶׁל רֹאשׁ הַשָּׁנָה</tei:head>
           <tei:head xml:lang="en">Second-day afternoon prayer</tei:head>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah/ashrei"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/conclusion/uva_letziyyon"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ashrei/minchah_rosh_hashanah"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:uva_letziyon"/>
           <j:conditional xml:id="rh2_minha_half_qaddish">
             <tei:fs type="opensiddur:quorum">
               <tei:f name="minyan">
@@ -47,8 +47,8 @@
             </tei:fs>
           </j:conditional>
           <tei:note type="instruction" xml:lang="en">The reader says half Kaddish.</tei:note>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah/kaddish_preface"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah/half_kaddish"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:veattah_yigdal_na/minchah_rosh_hashanah"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:chatzi_kaddish/minchah_rosh_hashanah"/>
           <j:endConditional target="#rh2_minha_half_qaddish"/>
           <tei:div xml:id="rh2_minha_silent_amidah">
             <tei:div>
@@ -62,12 +62,12 @@
                   </tei:f>
                 </tei:fs>
               </j:declare>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/adonai_sefatai"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/avot"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/gevurot"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/qedushat_hashem"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/qedushat_hayom"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/avodah"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/adonai_sefatai"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/avot"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/gevurot"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/qedushat_hashem"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/qedushat_hayom"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/avodah"/>
               <j:declare xml:id="shacharit_amidah_hodaah_wording">
                 <tei:fs type="opensiddur:variant">
                   <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/opening/he/second_day_evening_printing">
@@ -183,8 +183,8 @@
               </j:declare>
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/shalom"/>
               <j:endDeclare target="#shacharit_amidah_sim_shalom_printed_wording_69"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/elohai_netzor"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/yehi_ratzon_temple"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/elohai_netzor"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/yehi_ratzon_temple"/>
               <j:endDeclare target="#rh2_minha_silent_amidah_settings"/>
             </tei:div>
           </tei:div>
@@ -210,8 +210,8 @@
                   </tei:f>
                 </tei:fs>
               </j:declare>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/avot"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/gevurot"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/avot"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/gevurot"/>
               <tei:div xml:id="rh2_minha_qedushah">
                 <tei:div>
                   <j:declare xml:id="rh2_minha_qedushah_settings">
@@ -246,9 +246,9 @@
                   <j:endDeclare target="#rh2_minha_qedushah_settings"/>
                 </tei:div>
               </tei:div>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/qedushat_hashem/uvekhen_ten_pachdekha" targetEnd="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/qedushat_hashem/qadosh_attah"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/qedushat_hayom"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/silent_amidah/avodah"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/qedushat_hashem/uvekhen_ten_pachdekha" targetEnd="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/qedushat_hashem/qadosh_attah"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/qedushat_hayom"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/avodah"/>
               <j:declare xml:id="second_day_minchah_hodaah_wording">
                 <tei:fs type="opensiddur:variant">
                   <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/opening/he/second_day_evening_printing">
@@ -420,7 +420,7 @@
               </j:all>
             </j:conditional>
             <tei:div>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/conclusion/full_kaddish"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish_shalem/musaf_rosh_hashanah"/>
             </tei:div>
             <j:endConditional target="#rh2_minha_full_kaddish_condition"/>
           </tei:div>
