@@ -68,8 +68,7 @@
           <j:endConditional target="#penitential_fifth_day_opening_instruction_expanded"/>
         </tei:div>
         <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_fifth_day/selach_lanu_avinu">
-          <tei:pb n="140" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n282_medium.jpg"/>
-          <tei:p>Pardon us, our Father! for in the greatness of our folly we have gone astray. Forgive us, O our King! for our iniquities are numerous. </tei:p>
+          <j:transclude target="urn:x-opensiddur:text:prayer:selach_lanu_avinu"/>
         </tei:div>
         <j:transclude target="urn:x-opensiddur:text:poem:am_adonai_chizqu_venitchazzeqah"/>
         <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_fifth_day/pair_after_am">
@@ -97,17 +96,15 @@
           <j:transclude target="urn:x-opensiddur:text:prayer:vayaavor"/>
           <j:endConditional target="#penitential_fifth_day_pair_after_am_expanded"/>
         </tei:div>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_fifth_day/elekha_nasanu">
+        <tei:div corresp="urn:x-opensiddur:text:prayer:selichot/penitential_fifth_day/elekha_nasanu">
           <tei:pb n="141" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n284_medium.jpg"/>
           <tei:p>Unto thee lift we up our eyes, O thou that dwellest in the heavens. Hear us, when we call, O <j:divineName>God</j:divineName> of our righteousness; thou hast enlarged us when we were in distress: have mercy upon us, and hear our prayer. Repent, ye, repent ye, thou hast said, and from the beginning thou hast assured us of the value of repentance. Thy mercy is great, O <j:divineName>Lord</j:divineName>, quicken me according to thy judgment. Enter not into judgment with us, for in thy sight shall no man living be justified. Like a father hath compassion on his children, so have thou compassion on us, O <j:divineName>Lord</j:divineName>! Salvation belongeth unto the <j:divineName>Eternal</j:divineName>! thy blessing be upon thy people. Selah! The <j:divineName>Lord</j:divineName> of Hosts is with us, the <j:divineName>God</j:divineName> of Jacob is our refuge. Selah! O <j:divineName>Lord</j:divineName> of Hosts! happy is the man that trusteth in thee. Save us, O <j:divineName>Eternal</j:divineName>! Let the King hear us when we call. </tei:p>
         </tei:div>
         <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_fifth_day/selach_na">
-          <tei:pb n="141" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n284_medium.jpg"/>
-          <tei:p>“Pardon, I beseech thee, the iniquity of this people, according to the greatness of thy beneficence, and as thou hast been indulgent to this people from Egypt even until hitherto: (as it is said), And the <j:divineName>Lord</j:divineName> said, I have pardoned according to thy word.” </tei:p>
+          <j:transclude target="urn:x-opensiddur:text:prayer:selach_na"/>
         </tei:div>
         <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_fifth_day/hatteh_elohai">
-          <tei:pb n="141" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n284_medium.jpg"/>
-          <tei:p>O my <j:divineName>God</j:divineName>! incline thine ear and hear, open thy eyes and behold our desolations, and the city which is called by thy name; for we do not presume to present our supplications before thee on account of our righteousness, but in reliance on thy abundant mercy. O <j:divineName>Lord</j:divineName>! hear: O <j:divineName>Lord</j:divineName>! pardon: O <j:divineName>Lord</j:divineName>! be graciously attentive and grant our request: delay not for thine own sake, O my <j:divineName>God</j:divineName>! for thy city and thy people are called by thy name. </tei:p>
+          <j:transclude target="urn:x-opensiddur:text:prayer:hatteh_elohai_oznekha"/>
         </tei:div>
         <j:transclude target="urn:x-opensiddur:text:poem:attah_haroeh_beelbon_neelamim"/>
         <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_fifth_day/pair_after_attah">
@@ -134,7 +131,7 @@
           <j:transclude target="urn:x-opensiddur:text:prayer:vayaavor"/>
           <j:endConditional target="#penitential_fifth_day_pair_after_atah_expanded"/>
         </tei:div>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_fifth_day/elekha_shivaati">
+        <tei:div corresp="urn:x-opensiddur:text:prayer:selichot/penitential_fifth_day/elekha_shivaati">
           <tei:pb n="143" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n288_medium.jpg"/>
           <tei:p>Unto thee, O <j:divineName>Lord</j:divineName>, have I cried; and in the morning shall my prayer prevent thee. Unto thee we lift up our eyes, O thou who dwellest in heaven. Unto thee, O <j:divineName>Lord</j:divineName>, I lift up my soul; have mercy upon us, O <j:divineName>Lord</j:divineName>, have mercy upon us: for we are exceedingly filled with contempt. </tei:p>
         </tei:div>
@@ -160,7 +157,7 @@
           </j:conditional>
           <tei:div>
             <tei:milestone unit="prayer" corresp="urn:x-opensiddur:text:siddur:selichot/penitential_fifth_day/verses_after_elekha/expanded"/>
-            <tei:p><j:transclude target="urn:x-opensiddur:text:prayer:selichot/rachamekha_rabbim" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:kerachem_av" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:selichot/ki_lo_al_tzidqoteinu" type="inline"/> </tei:p>
+            <tei:p><j:transclude target="urn:x-opensiddur:text:prayer:selichot/rachamekha_rabbim" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:adonai_boqer_tishma_qoli/repeat" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:hatteh_elohai_oznekha/repeat" type="inline"/> </tei:p>
             <tei:milestone unit="prayer"/>
           </tei:div>
           <j:endConditional target="#penitential_fifth_day_verses_after_eleikha_expanded"/>
@@ -190,7 +187,7 @@
           <j:transclude target="urn:x-opensiddur:text:prayer:vayaavor"/>
           <j:endConditional target="#penitential_fifth_day_pair_after_oznekha_expanded"/>
         </tei:div>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_fifth_day/shuv_mecharon">
+        <tei:div corresp="urn:x-opensiddur:text:prayer:selichot/penitential_fifth_day/shuv_mecharon">
           <tei:pb n="144" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n290_medium.jpg"/>
           <tei:p>Return from thy fierce wrath, and alter the evil decree concerning thy people. Turn us, O <j:divineName>God</j:divineName> of our salvation, and cause thine anger toward us to cease. Return, O <j:divineName>Lord</j:divineName>, unto the many thousands of Israel! Take with you words, and turn to the <j:divineName>Lord</j:divineName>; say unto him, take away all iniquity and receive us graciously; so will we render the calves of our lips. </tei:p>
         </tei:div>
@@ -216,7 +213,7 @@
           </j:conditional>
           <tei:div>
             <tei:milestone unit="prayer" corresp="urn:x-opensiddur:text:siddur:selichot/penitential_fifth_day/verses_after_shuv/expanded"/>
-            <tei:p><j:transclude target="urn:x-opensiddur:text:prayer:selichot/rachamekha_rabbim" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:kerachem_av" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:selichot/ki_lo_al_tzidqoteinu" type="inline"/> </tei:p>
+            <tei:p><j:transclude target="urn:x-opensiddur:text:prayer:selichot/rachamekha_rabbim" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:adonai_boqer_tishma_qoli/repeat" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:hatteh_elohai_oznekha/repeat" type="inline"/> </tei:p>
             <tei:milestone unit="prayer"/>
           </tei:div>
           <j:endConditional target="#penitential_fifth_day_verses_after_shuv_expanded"/>
@@ -246,7 +243,7 @@
           <j:transclude target="urn:x-opensiddur:text:prayer:vayaavor"/>
           <j:endConditional target="#penitential_fifth_day_pair_after_teshuvah_expanded"/>
         </tei:div>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_fifth_day/tavo_lefanekha">
+        <tei:div corresp="urn:x-opensiddur:text:prayer:selichot/penitential_fifth_day/tavo_lefanekha">
           <tei:pb n="145" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n292_medium.jpg"/>
           <tei:p>Let our prayer come before thee; and hide not thyself from our supplication. Let the sighing of the prisoner come before thee; according to the greatness of thy power preserve thou those that are appointed to die. Thou shalt arise and have mercy upon Zion, for the time to favour her, yea, the set time is come. </tei:p>
         </tei:div>
@@ -272,7 +269,7 @@
           </j:conditional>
           <tei:div>
             <tei:milestone unit="prayer" corresp="urn:x-opensiddur:text:siddur:selichot/penitential_fifth_day/verses_after_tavo/expanded"/>
-            <tei:p><j:transclude target="urn:x-opensiddur:text:prayer:selichot/rachamekha_rabbim" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:kerachem_av" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:selichot/ki_lo_al_tzidqoteinu" type="inline"/> </tei:p>
+            <tei:p><j:transclude target="urn:x-opensiddur:text:prayer:selichot/rachamekha_rabbim" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:adonai_boqer_tishma_qoli/repeat" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:hatteh_elohai_oznekha/repeat" type="inline"/> </tei:p>
             <tei:milestone unit="prayer"/>
           </tei:div>
           <j:endConditional target="#penitential_fifth_day_verses_after_tavo_expanded"/>
@@ -302,7 +299,7 @@
           <j:transclude target="urn:x-opensiddur:text:prayer:vayaavor"/>
           <j:endConditional target="#penitential_fifth_day_pair_after_helqi_expanded"/>
         </tei:div>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_fifth_day/veattah_yigdal">
+        <tei:div corresp="urn:x-opensiddur:text:prayer:selichot/penitential_fifth_day/veattah_yigdal">
           <tei:pb n="147" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n296_medium.jpg"/>
           <tei:p>And now, I beseech thee, let the power of my <j:divineName>Lord</j:divineName> be great, according as thou hast spoken, saying, The <j:divineName>Lord</j:divineName> is merciful and gracious, long-suffering, and abundant in goodness and truth. Heal us, O <j:divineName>Lord</j:divineName>, and we shall be healed; save us, and we shall be saved, for thou art our praise. </tei:p>
         </tei:div>
@@ -328,7 +325,7 @@
           </j:conditional>
           <tei:div>
             <tei:milestone unit="prayer" corresp="urn:x-opensiddur:text:siddur:selichot/penitential_fifth_day/verses_after_yigdal/expanded"/>
-            <tei:p><j:transclude target="urn:x-opensiddur:text:prayer:selichot/rachamekha_rabbim" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:kerachem_av" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:selichot/ki_lo_al_tzidqoteinu" type="inline"/> </tei:p>
+            <tei:p><j:transclude target="urn:x-opensiddur:text:prayer:selichot/rachamekha_rabbim" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:adonai_boqer_tishma_qoli/repeat" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:hatteh_elohai_oznekha/repeat" type="inline"/> </tei:p>
             <tei:milestone unit="prayer"/>
           </tei:div>
           <j:endConditional target="#penitential_fifth_day_verses_after_yigdal_expanded"/>
@@ -358,7 +355,7 @@
           <j:transclude target="urn:x-opensiddur:text:prayer:vayaavor"/>
           <j:endConditional target="#penitential_fifth_day_pair_after_omets_expanded"/>
         </tei:div>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_fifth_day/haazinah_tefillatenu">
+        <tei:div corresp="urn:x-opensiddur:text:prayer:selichot/penitential_fifth_day/haazinah_tefillatenu">
           <tei:pb n="148" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n298_medium.jpg"/>
           <tei:p>Give ear, O <j:divineName>Lord</j:divineName>, to our prayer, and attend to the voice of our supplication. Hear, O <j:divineName>Lord</j:divineName>, when we cry with our voice; have mercy also upon us, and answer us. Hear the right, O <j:divineName>Lord</j:divineName>, attend unto our cry; hear, O <j:divineName>Lord</j:divineName>, and have mercy upon us: <j:divineName>Lord</j:divineName>, be thou our helper: </tei:p>
         </tei:div>
@@ -384,7 +381,7 @@
           </j:conditional>
           <tei:div>
             <tei:milestone unit="prayer" corresp="urn:x-opensiddur:text:siddur:selichot/penitential_fifth_day/verses_after_haazinah/expanded"/>
-            <tei:p><j:transclude target="urn:x-opensiddur:text:prayer:selichot/rachamekha_rabbim" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:kerachem_av" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:selichot/ki_lo_al_tzidqoteinu" type="inline"/> </tei:p>
+            <tei:p><j:transclude target="urn:x-opensiddur:text:prayer:selichot/rachamekha_rabbim" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:adonai_boqer_tishma_qoli/repeat" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:hatteh_elohai_oznekha/repeat" type="inline"/> </tei:p>
             <tei:milestone unit="prayer"/>
           </tei:div>
           <j:endConditional target="#penitential_fifth_day_verses_after_haazinah_expanded"/>
@@ -439,17 +436,15 @@
           <j:transclude target="urn:x-opensiddur:text:prayer:vayaavor"/>
           <j:endConditional target="#penitential_fifth_day_pair_after_ezkerah_expanded"/>
         </tei:div>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_fifth_day/tavo_after_pizmon">
+        <tei:div corresp="urn:x-opensiddur:text:prayer:selichot/penitential_fifth_day/tavo">
           <tei:pb n="150" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n302_medium.jpg"/>
           <tei:p>Let our prayer come before thee unto thy holy temple. Let the sighing of the prisoner come before thee; according to the greatness of thy power, preserve thou those that are appointed to die. For he hath not despised nor abhorred the affliction of the afflicted; neither hath he hid his face from him; but when he cried unto him, he heard. Thy mercy is great, O <j:divineName>Lord</j:divineName>, quicken me according to thy judgment. Enter not into judgment with us, for in thy sight shall no man living be justified. Like a father hath compassion on his children, so have thou compassion on us, O <j:divineName>Lord</j:divineName>! Salvation belongeth unto the <j:divineName>Eternal</j:divineName>! thy blessing be upon thy people. Selah! The <j:divineName>Lord</j:divineName> of hosts, is with us, the <j:divineName>God</j:divineName> of Jacob is our refuge. Selah! O <j:divineName>Lord</j:divineName> of hosts! happy is the man that trusteth in thee. Save us, O <j:divineName>Eternal</j:divineName>. Let the King hear us when we call. </tei:p>
         </tei:div>
         <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_fifth_day/selach_na_after_pizmon">
-          <tei:pb n="150" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n302_medium.jpg"/>
-          <tei:p>“Pardon, I beseech thee, the iniquity of this people, according to the greatness of thy beneficence, and as thou hast been indulgent to this people from Egypt even until hitherto: (as it is said), And the <j:divineName>Lord</j:divineName> said, I have pardoned according to thy word.” </tei:p>
+          <j:transclude target="urn:x-opensiddur:text:prayer:selach_na"/>
         </tei:div>
         <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_fifth_day/hatteh_after_pizmon">
-          <tei:pb n="150" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n302_medium.jpg"/>
-          <tei:p>O my <j:divineName>God</j:divineName>! incline thine ear and hear, open thy eyes and behold our <tei:pb n="151" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n304_medium.jpg"/>desolations, and the city which is called by thy name; for we do not presume to present our supplications before thee on account of our righteousness, but in reliance on thy abundant mercy. O <j:divineName>Lord</j:divineName>! hear: O <j:divineName>Lord</j:divineName>! pardon: O <j:divineName>Lord</j:divineName>! be graciously attentive and grant our request: delay not for thine own sake, O my <j:divineName>God</j:divineName>! for thy city and thy people are called by thy name. </tei:p>
+          <j:transclude target="urn:x-opensiddur:text:prayer:hatteh_elohai_oznekha"/>
         </tei:div>
         <j:transclude target="urn:x-opensiddur:text:poem:ahavat_oz_vetoqef_hafekh"/>
         <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_fifth_day/pair_after_ahavat">
