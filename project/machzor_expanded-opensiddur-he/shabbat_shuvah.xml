@@ -349,7 +349,7 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/pesuqei_dezimrah/ki_ladonai@hasiddur_hashalem-birnbaum-1949-he"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:nishmat@hasiddur_hashalem-birnbaum-1949-he"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hael_betaatzumot@hasiddur_hashalem-birnbaum-1949-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/morn_open"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shokhen_ad/shacharit_shabbat_shuvah"/>
           <j:conditional xml:id="shuvah_exp_half_before_barekhu">
             <tei:fs type="opensiddur:quorum">
               <tei:f name="minyan">
@@ -368,28 +368,28 @@
               </tei:f>
             </tei:fs>
           </j:conditional>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/barekhu"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/barekhu_yitbarakh"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barekhu/shacharit_shabbat_shuvah"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:barekhu/shacharit_shabbat_shuvah/yitbarakh"/>
           <j:endConditional target="#shuvah_barekhu_minyan"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/yotzer_opening"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/or_olam_opening"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/or_olam"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/hakol_el_adon"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/lael_titbarakh"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/ofan"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/yotzer_close_ahavah"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/shema"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/emet_veyatziv"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/zulat"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/redemption"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yotzer_or/shacharit_shabbat_shuvah"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:or_olam_beotzar_chayyim/shacharit_shabbat_shuvah"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:poem:or_olam_qerao"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yotzer_or/shacharit_shabbat_shuvah/hakol_yodukha"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yotzer_or/shacharit_shabbat_shuvah/lael_asher_shavat"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:poem:chayalei_maalah"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yotzer_or/shacharit_shabbat_shuvah/lael_barukh"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/shacharit_shabbat_shuvah"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:emet_veyatziv/shacharit_shabbat_shuvah"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:poem:el_eloheinu_nashuv"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:emet_veyatziv/shacharit_shabbat_shuvah/ezrat"/>
           <tei:div>
             <tei:head>
               <tei:foreign xml:lang="he">תפלת לחש</tei:foreign>
               <tei:foreign xml:lang="en">Silent Amidah</tei:foreign>
             </tei:head>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/amidah_start"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/silent_qedushat_hashem"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/amidah_middle"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_shabbat_shuvah/amidah_start"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_shabbat_shuvah/qedushat_hashem"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_shabbat_shuvah/amidah_middle"/>
             <j:declare xml:id="shuvah_shacharit_modim_wording">
               <tei:fs type="opensiddur:variant">
                 <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/opening/he/second_day_evening_printing">
@@ -485,8 +485,8 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/ukhetov@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             <j:endDeclare target="#shuvah_shacharit_hodaah_tail_wording"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/sim_shalom"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/closing_amidah"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_shabbat_shuvah/sim_shalom"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_shabbat_shuvah/closing_amidah"/>
           </tei:div>
           <tei:div>
             <tei:head>
@@ -507,9 +507,9 @@
                 </tei:fs>
               </j:all>
             </j:conditional>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/amidah_start"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/repetition_qedushah"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/amidah_middle"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_shabbat_shuvah/amidah_start"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_shabbat_shuvah_repetition/qedushah"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_shabbat_shuvah/amidah_middle"/>
             <j:declare xml:id="shuvah_shacharit_modim_wording_2">
               <tei:fs type="opensiddur:variant">
                 <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/opening/he/second_day_evening_printing">
@@ -624,8 +624,8 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/ukhetov@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             <j:endDeclare target="#shuvah_shacharit_hodaah_tail_wording_2"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/cantor_blessing"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/sim_shalom"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_shabbat_shuvah/cantor_blessing"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_shabbat_shuvah/sim_shalom"/>
             <j:endConditional target="#shuvah_exp_shacharit_repeat"/>
           </tei:div>
           <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah">
@@ -657,8 +657,8 @@
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:av_harachamim/heitivah@hasiddur_hashalem-birnbaum-1949-he"/>
               <tei:note type="instruction" xml:lang="en">The ark is opened. Reader and Congregation:</tei:note>
               <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/torah/opening/vayehi">
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/vayehi_binsoa@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/day_two/torah/torah_barukh_shenatan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hotzaat_sefer_torah/vayehi_binsoa@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hotzaat_sefer_torah/barukh_shenatan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               </tei:div>
               <j:conditional xml:id="shabbat_torah_festival_opening">
                 <tei:note type="instruction" xml:lang="en">On festivals occurring on weekdays add:</tei:note>
@@ -687,7 +687,7 @@
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:gaddelu_ladonai_itti@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <tei:note type="instruction" xml:lang="en">Congregation:</tei:note>
               <tei:div corresp="urn:x-opensiddur:text:siddur:shabbat/shacharit/torah/opening/lekha">
-                <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/lekha_adonai@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hotzaat_sefer_torah/lekha_adonai_haggedullah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               </tei:div>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hakol@hasiddur_hashalem-birnbaum-1949-he"/>
               <tei:note type="instruction" xml:lang="en">Reader:</tei:note>
@@ -714,9 +714,9 @@
               </tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/1@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/3"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/vayelekh/quotation/deuteronomy/31/1@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/vayelekh/quotation/deuteronomy/31/3"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             </tei:div>
             <tei:div>
               <tei:head>
@@ -725,9 +725,9 @@
               </tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/4@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/6"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/vayelekh/quotation/deuteronomy/31/4@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/vayelekh/quotation/deuteronomy/31/6"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             </tei:div>
             <tei:div>
               <tei:head>
@@ -736,9 +736,9 @@
               </tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/7@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/9"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/vayelekh/quotation/deuteronomy/31/7@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/vayelekh/quotation/deuteronomy/31/9"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             </tei:div>
             <tei:div>
               <tei:head>
@@ -747,9 +747,9 @@
               </tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/10@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/13"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/vayelekh/quotation/deuteronomy/31/10@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/vayelekh/quotation/deuteronomy/31/13"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             </tei:div>
             <tei:div>
               <tei:head>
@@ -758,9 +758,9 @@
               </tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/14@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/19"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/vayelekh/quotation/deuteronomy/31/14@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/vayelekh/quotation/deuteronomy/31/19"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             </tei:div>
             <tei:div>
               <tei:head>
@@ -769,9 +769,9 @@
               </tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/20@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/24"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/vayelekh/quotation/deuteronomy/31/20@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/vayelekh/quotation/deuteronomy/31/24"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             </tei:div>
             <tei:div>
               <tei:head>
@@ -780,9 +780,9 @@
               </tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/25@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/30"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/vayelekh/quotation/deuteronomy/31/25@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/vayelekh/quotation/deuteronomy/31/30"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             </tei:div>
             <j:conditional xml:id="shuvah_exp_torah_vayeilech_half_kaddish">
               <tei:fs type="opensiddur:quorum">
@@ -802,9 +802,9 @@
               </tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/28@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/vayelekh/quotation/deuteronomy/31/30"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/vayelekh/quotation/deuteronomy/31/28@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/vayelekh/quotation/deuteronomy/31/30"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             </tei:div>
             <j:endConditional target="#shuvah_exp_torah_vayeilech"/>
             <j:conditional xml:id="shuvah_exp_torah_haazinu">
@@ -825,9 +825,9 @@
               </tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/1@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/6"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haazinu/quotation/deuteronomy/32/1@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haazinu/quotation/deuteronomy/32/6"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             </tei:div>
             <tei:div>
               <tei:head>
@@ -836,9 +836,9 @@
               </tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/7@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/12"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haazinu/quotation/deuteronomy/32/7@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haazinu/quotation/deuteronomy/32/12"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             </tei:div>
             <tei:div>
               <tei:head>
@@ -847,9 +847,9 @@
               </tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/13@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/18"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haazinu/quotation/deuteronomy/32/13@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haazinu/quotation/deuteronomy/32/18"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             </tei:div>
             <tei:div>
               <tei:head>
@@ -858,9 +858,9 @@
               </tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/19@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/28"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haazinu/quotation/deuteronomy/32/19@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haazinu/quotation/deuteronomy/32/28"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             </tei:div>
             <tei:div>
               <tei:head>
@@ -869,9 +869,9 @@
               </tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/29@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/39"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haazinu/quotation/deuteronomy/32/29@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haazinu/quotation/deuteronomy/32/39"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             </tei:div>
             <tei:div>
               <tei:head>
@@ -880,9 +880,9 @@
               </tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/40@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/43"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haazinu/quotation/deuteronomy/32/40@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haazinu/quotation/deuteronomy/32/43"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             </tei:div>
             <tei:div>
               <tei:head>
@@ -891,9 +891,9 @@
               </tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/44@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/52"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haazinu/quotation/deuteronomy/32/44@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haazinu/quotation/deuteronomy/32/52"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             </tei:div>
             <j:conditional xml:id="shuvah_exp_torah_haazinu_half_kaddish">
               <tei:fs type="opensiddur:quorum">
@@ -913,19 +913,19 @@
               </tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/48@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/52"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haazinu/quotation/deuteronomy/32/48@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haazinu/quotation/deuteronomy/32/52"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             </tei:div>
             <j:endConditional target="#shuvah_exp_torah_haazinu"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/hagbah"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haftarah_before"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haftarah_hosea"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haftarah_joel"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/after_haftarah"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/congregation_prayers"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/vezot_hatorah"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_haftarah/shacharit_shabbat_shuvah/asher_bachar"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haftarah_hosea"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haftarah_joel"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_haftarah/shacharit_shabbat_shuvah/after"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yequm_purqan/shacharit_shabbat_shuvah"/>
             <j:endConditional target="#shuvah_exp_torah_minyan"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/ashrei"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ashrei/musaf_shabbat_shuvah"/>
             <j:conditional xml:id="shuvah_exp_torah_return_minyan">
               <tei:fs type="opensiddur:quorum">
                 <tei:f name="minyan">
@@ -933,7 +933,7 @@
                 </tei:f>
               </tei:fs>
             </j:conditional>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/torah_return"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hakhnasat_sefer_torah/shacharit_shabbat_shuvah"/>
             <j:endConditional target="#shuvah_exp_torah_return_minyan"/>
           </tei:div>
           <j:endDeclare target="#shuvah_time_shacharit"/>
@@ -972,16 +972,16 @@
               </tei:f>
             </tei:fs>
           </j:conditional>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/half_kaddish"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:chatzi_kaddish/musaf_shabbat_shuvah"/>
           <j:endConditional target="#shuvah_exp_musaf_half_kaddish"/>
           <tei:div>
             <tei:head>
               <tei:foreign xml:lang="he">תפלת לחש</tei:foreign>
               <tei:foreign xml:lang="en">Silent Amidah</tei:foreign>
             </tei:head>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/amidah_start"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/silent_qedushat_hashem"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/amidah_middle"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shabbat_shuvah/amidah_start"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shabbat_shuvah/qedushat_hashem"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shabbat_shuvah/amidah_middle"/>
             <j:declare xml:id="shuvah_musaf_modim_wording">
               <tei:fs type="opensiddur:variant">
                 <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/opening/he/second_day_evening_printing">
@@ -1077,8 +1077,8 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/ukhetov@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             <j:endDeclare target="#shuvah_musaf_hodaah_tail_wording"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/sim_shalom"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/closing_amidah"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shabbat_shuvah/sim_shalom"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shabbat_shuvah/closing_amidah"/>
           </tei:div>
           <tei:div>
             <tei:head>
@@ -1099,8 +1099,8 @@
                 </tei:fs>
               </j:all>
             </j:conditional>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/amidah_start"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/repetition_qedushah"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shabbat_shuvah/amidah_start"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shabbat_shuvah_repetition/qedushah"/>
             <j:conditional xml:id="shuvah_expanded_musaf_poem">
               <tei:note type="instruction">
                 <tei:seg xml:lang="he">לפי מנהג המקום</tei:seg>
@@ -1119,10 +1119,10 @@
                 </tei:fs>
               </j:none>
             </j:conditional>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/eloheikhem_shofet"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shabbat_shuvah/eloheikhem_shofet"/>
             <j:endConditional target="#shuvah_expanded_musaf_poem"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/repetition_qedushah_close"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/amidah_middle"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shabbat_shuvah_repetition/qedushah_close"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shabbat_shuvah/amidah_middle"/>
             <j:declare xml:id="shuvah_musaf_modim_wording_2">
               <tei:fs type="opensiddur:variant">
                 <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/opening/he/second_day_evening_printing">
@@ -1237,8 +1237,8 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/ukhetov@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             <j:endDeclare target="#shuvah_musaf_hodaah_tail_wording_2"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/cantor_blessing"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/musaf/shuvah/sim_shalom"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shabbat_shuvah/cantor_blessing"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shabbat_shuvah/sim_shalom"/>
             <j:endConditional target="#shuvah_exp_musaf_repeat"/>
           </tei:div>
           <j:conditional xml:id="shuvah_exp_musaf_complete_kaddish">
@@ -1367,9 +1367,9 @@
               </tei:f>
             </tei:fs>
           </j:declare>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/minchah/ashrei"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/conclusion/uva_letziyyon"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/vaani_tefillati"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:ashrei/minchah_rosh_hashanah"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:uva_letziyon"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:vaani_tefillati/minchah_shabbat_shuvah"/>
           <j:conditional xml:id="shuvah_exp_minha_torah_minyan">
             <tei:fs type="opensiddur:quorum">
               <tei:f name="minyan">
@@ -1383,7 +1383,7 @@
               <tei:foreign xml:lang="en">Torah reading at Minḥah</tei:foreign>
             </tei:head>
             <tei:note type="instruction" xml:lang="he">מוציאים את ספר התורה.</tei:note>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:chol/shacharit/torah/vayehi_binsoa"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hotzaat_sefer_torah/vayehi_binsoa"/>
             <j:conditional xml:id="shuvah_exp_minha_vayeilech">
               <tei:note type="instruction">
                 <tei:seg xml:lang="he">פרשת האזינו</tei:seg>
@@ -1402,9 +1402,9 @@
               </tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/1@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/3"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haazinu/quotation/deuteronomy/32/1@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haazinu/quotation/deuteronomy/32/3"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             </tei:div>
             <tei:div>
               <tei:head>
@@ -1413,9 +1413,9 @@
               </tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/4@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/6"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haazinu/quotation/deuteronomy/32/4@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haazinu/quotation/deuteronomy/32/6"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             </tei:div>
             <tei:div>
               <tei:head>
@@ -1424,9 +1424,9 @@
               </tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/7@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:siddur:shabbat/shacharit/shuvah/torah/haazinu/quotation/deuteronomy/32/12"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haazinu/quotation/deuteronomy/32/7@prayerbook_for_the_new_year_second_day-heidenheim-1965-he" targetEnd="urn:x-opensiddur:text:prayer:qeriat_hatorah/shacharit_shabbat_shuvah/haazinu/quotation/deuteronomy/32/12"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             </tei:div>
             <j:endConditional target="#shuvah_exp_minha_vayeilech"/>
             <j:conditional xml:id="shuvah_exp_minha_haazinu">
@@ -1447,9 +1447,9 @@
               </tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/33/1-7@tanakh-miqra_al_pi_hamasorah-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             </tei:div>
             <tei:div>
               <tei:head>
@@ -1458,9 +1458,9 @@
               </tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/33/8-12@tanakh-miqra_al_pi_hamasorah-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             </tei:div>
             <tei:div>
               <tei:head>
@@ -1469,9 +1469,9 @@
               </tei:head>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barekhu@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:qeriat_hatorah/barukh_hamevorakh@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/before_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_bachar@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:bible:deuteronomy/33/13-17@tanakh-miqra_al_pi_hamasorah-he"/>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/torah/after_blessing@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkhot_hatorah/shacharit_rosh_hashanah/asher_natan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             </tei:div>
             <j:endConditional target="#shuvah_exp_minha_haazinu"/>
             <tei:note type="instruction" xml:lang="he">מחזירים את ספר התורה להיכל.</tei:note>
@@ -1494,9 +1494,9 @@
               <tei:foreign xml:lang="he">תפלת לחש</tei:foreign>
               <tei:foreign xml:lang="en">Silent Amidah</tei:foreign>
             </tei:head>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/amidah_start"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/silent_qedushat_hashem"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/amidah_middle"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/minchah_shabbat_shuvah/amidah_start"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/minchah_shabbat_shuvah/qedushat_hashem"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/minchah_shabbat_shuvah/amidah_middle"/>
             <j:declare xml:id="shuvah_minchah_modim_wording">
               <tei:fs type="opensiddur:variant">
                 <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/opening/he/second_day_evening_printing">
@@ -1592,8 +1592,8 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/ukhetov@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             <j:endDeclare target="#shuvah_minchah_hodaah_tail_wording"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/sim_shalom"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/closing_amidah"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/minchah_shabbat_shuvah/sim_shalom"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/minchah_shabbat_shuvah/closing_amidah"/>
           </tei:div>
           <tei:div>
             <tei:head>
@@ -1614,9 +1614,9 @@
                 </tei:fs>
               </j:all>
             </j:conditional>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/amidah_start"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/repetition_qedushah"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/amidah_middle"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/minchah_shabbat_shuvah/amidah_start"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/minchah_shabbat_shuvah_repetition/qedushah"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/minchah_shabbat_shuvah/amidah_middle"/>
             <j:declare xml:id="shuvah_minchah_modim_wording_2">
               <tei:fs type="opensiddur:variant">
                 <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/opening/he/second_day_evening_printing">
@@ -1731,7 +1731,7 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/ukhetov@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
             <j:endDeclare target="#shuvah_minchah_hodaah_tail_wording_2"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/sim_shalom"/>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/minchah_shabbat_shuvah/sim_shalom"/>
             <j:endConditional target="#shuvah_exp_minha_repeat"/>
           </tei:div>
           <j:conditional xml:id="shuvah_exp_minha_complete_kaddish">
