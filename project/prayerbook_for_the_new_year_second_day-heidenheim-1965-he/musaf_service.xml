@@ -777,7 +777,18 @@
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
                     <j:endDeclare target="#musaf_repetition_modim_wording"/>
                     <tei:note type="description" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n299.jpg">מודים דרבנן.</tei:note>
-                    <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/repetition/modim_derabbanan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+                    <j:declare xml:id="musaf_repetition_modim_derabbanan_wording">
+                      <tei:fs type="opensiddur:variant">
+                        <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim_derabbanan/he/second_day_musaf_repetition_printing">
+                          <tei:binary value="true"/>
+                        </tei:f>
+                        <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim_derabbanan/he/second_day_shacharit_repetition_printing">
+                          <tei:binary value="false"/>
+                        </tei:f>
+                      </tei:fs>
+                    </j:declare>
+                    <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/modim_derabbanan@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+                    <j:endDeclare target="#musaf_repetition_modim_derabbanan_wording"/>
                   </tei:div>
                   <j:declare xml:id="musaf_repetition_hodaah_tail_wording">
                     <tei:fs type="opensiddur:variant">
