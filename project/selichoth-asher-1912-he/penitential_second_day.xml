@@ -68,8 +68,15 @@
           <j:endConditional target="#penitential_second_day_opening_instruction_expanded"/>
         </tei:div>
         <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_second_day/selach_lanu_avinu">
-          <tei:pb n="104" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n209_medium.jpg"/>
-          <tei:lg><tei:l>סְלַח־לָנוּ אָבִינוּ כִּי־בְרֹב אִוַּלְתֵּנוּ שָׁגִינוּ ·</tei:l> <tei:l>מְחַל־לָנוּ מַלְכֵּנוּ כִּי־רַבּוּ עֲוֹנֵינוּ׃</tei:l> </tei:lg>
+          <j:declare xml:id="wording_selach_lanu_avinu">
+            <tei:fs type="opensiddur:variant">
+              <tei:f name="urn:x-opensiddur:condition:prayer:selach_lanu_avinu/tzom_gedaliah">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:declare>
+          <j:transclude target="urn:x-opensiddur:text:prayer:selach_lanu_avinu"/>
+          <j:endDeclare target="#wording_selach_lanu_avinu"/>
         </tei:div>
         <j:transclude target="urn:x-opensiddur:text:poem:shicharnukha_biqqashnukha_yotzer_harim"/>
         <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_second_day/after_shicharnukha">
@@ -97,25 +104,30 @@
           <j:transclude target="urn:x-opensiddur:text:prayer:vayaavor"/>
           <j:endConditional target="#penitential_second_day_after_shiharnukha_expanded"/>
         </tei:div>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_second_day/elohim_boshnu">
+        <tei:div corresp="urn:x-opensiddur:text:prayer:selichot/penitential_second_day/elohim_boshnu">
           <tei:pb n="104" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n209_medium.jpg"/>
           <tei:p><j:divineName>אֱלֹהִים</j:divineName> בּוֹשְׁנוּ בְּמַעֲשֵׂינוּ וְנִכְלַמְנוּ בַּעֲוֹנֵנוּ׃ בְּקָרְאֵנוּ עֲנֵנוּ <j:divineName>אֱלֹהֵי</j:divineName> צִדְקֵנוּ בַּצָּר הִרְחַבְתָּ־לָנוּ · חָנֵּנוּ וּשְׁמַע תְּפִלָּתֵנוּ׃ שִׁמְעָה תְפִלָּתֵנוּ <j:divineName>יְיָ</j:divineName> וְשַׁוְעָתֵנוּ הַאֲזִינָה · אֶל־דִּמְעָתֵנוּ אַל־תֶּחֱרַשׁ׃ </tei:p>
         </tei:div>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_second_day/rachamekha_rabbim">
-          <tei:pb n="104" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n209_medium.jpg"/>
-          <tei:p>רַחֲמֶיךָ רַבִּים <j:divineName>יְיָ</j:divineName> כְּמִשְׁפָּטֶיךָ חַיֵּינוּ׃ אַל־תָבֹא בְמִשְׁפָּט עִמָּנוּ · כִּי לֹא־יִצְדַּק לְפָנֶיךָ כָּל־חָי׃ </tei:p>
+        <tei:div corresp="urn:x-opensiddur:text:prayer:selichot/penitential_second_day/rachamekha_rabbim">
+          <tei:pb n="104" ed="1912 selichot/penitential_second_day" facs="https://archive.org/download/selichothdavidasher1912/page/n209_medium.jpg"/>
+          <tei:p><tei:pb n="113" ed="1912 selichot/penitential_second_day/rachamekha_after_pizmon" facs="https://archive.org/download/selichothdavidasher1912/page/n227_medium.jpg"/>רַחֲמֶיךָ רַבִּים <j:divineName>יְיָ</j:divineName> כְּמִשְׁפָּטֶיךָ חַיֵּינוּ׃ אַל־תָבֹא בְמִשְׁפָּט עִמָּנוּ · כִּי לֹא־יִצְדַּק לְפָנֶיךָ כָּל־חָי׃ </tei:p>
         </tei:div>
         <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_second_day/kerachem_av">
-          <tei:pb n="104" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n209_medium.jpg"/>
-          <tei:p>כְּרַחֵם אָב עַל־בָּנִים כֵּן תְּרַחֵם <j:divineName>יְיָ</j:divineName> עָלֵינוּ׃ לַ<j:divineName>יְיָ</j:divineName> הַיְשׁוּעָה עַל־עַמְּךָ בִרְכָתֶךָ סֶלָה׃ <j:divineName>יְיָ</j:divineName> <j:divineName>צְבָאוֹת</j:divineName> <tei:pb n="105" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n211_medium.jpg"/>עִמָּנוּ מִשְׂגָּב לָנוּ <j:divineName>אֱלֹהֵי</j:divineName> יַעֲקֹב סֶלָה׃ <j:divineName>יְיָ</j:divineName> <j:divineName>צְבָאוֹת</j:divineName> אַשְׁרֵי אָדָם בֹּטֵחַ בָּךְ׃ <j:divineName>יְיָ</j:divineName> הוֹשִׁיעָה הַמֶּלֶךְ יַעֲנֵנוּ בְיוֹם־קָרְאֵנוּ׃ </tei:p>
+          <j:transclude target="urn:x-opensiddur:text:prayer:adonai_boqer_tishma_qoli/repeat"/>
         </tei:div>
         <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_second_day/selach_na">
-          <tei:pb n="105" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n211_medium.jpg"/>
-          <tei:p>סְלַח־נָא לַעֲוֹן הָעָם הַזֶּה כְּגֹדֶל חַסְדֶּךָ וְכַאֲשֶׁר נָשָׂאתָה לָעָם הַזֶּה מִמִּצְרַיִם וְעַד־הֵנָּה וְשָׁם נֶאֱמַר׃ וַיֹּאמֶר <j:divineName>יְיָ</j:divineName> סָלַחְתִּי כִּדְבָרֶךָ׃ </tei:p>
+          <j:transclude target="urn:x-opensiddur:text:prayer:selach_na"/>
         </tei:div>
         <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_second_day/hatteh_elohai">
-          <tei:pb n="105" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n211_medium.jpg"/>
-          <tei:p>הַטֵּה <j:divineName>אֱלֹהַי</j:divineName> אָזְנְךָ וּשְׁמַע פְּקָחָה עֵינֶיךָ וּרְאֵה שִׁמְמָתֵינוּ וְהָעִיר אֲשֶׁר־נִקְרָא שִׁמְךָ עָלֶיהָ׃ כִּי לֹא עַל־צִדְקָתֵינוּ אֲנַחְנוּ מַפִּילִים תַּחֲנוּנֵינוּ לְפָנֶיךָ כִּי עַל־רַחֲמֶיךָ הָרַבִּים׃ <j:divineName>אֲדֹנָי</j:divineName> שְׁמָעָה <j:divineName>אֲדֹנָי</j:divineName> סְלָחָה <j:divineName>אֲדֹנָי</j:divineName> הַקְשִׁיבָה וַעֲשֵׂה אַל־תְּאַחַר לְמַעַנְךָ <j:divineName>אֱלֹהַי</j:divineName> כִּי־שִׁמְךָ נִקְרָא עַל־עִירְךָ וְעַל־עַמֶּךָ׃ </tei:p>
+          <j:declare xml:id="wording_hatteh_elohai">
+            <tei:fs type="opensiddur:variant">
+              <tei:f name="urn:x-opensiddur:condition:prayer:hatteh_elohai_oznekha/sixth_day">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:declare>
+          <j:transclude target="urn:x-opensiddur:text:prayer:hatteh_elohai_oznekha"/>
+          <j:endDeclare target="#wording_hatteh_elohai"/>
         </tei:div>
         <j:transclude target="urn:x-opensiddur:text:poem:elohai_boshti_venikhlamti_leharim_panai"/>
         <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_second_day/pair_after_elohai_boshti">
@@ -142,7 +154,7 @@
           <j:transclude target="urn:x-opensiddur:text:prayer:vayaavor"/>
           <j:endConditional target="#penitential_second_day_pair_after_elohai_boshti_expanded"/>
         </tei:div>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_second_day/tashev_enosh">
+        <tei:div corresp="urn:x-opensiddur:text:prayer:selichot/penitential_second_day/tashev_enosh">
           <tei:pb n="106" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n213_medium.jpg"/>
           <tei:p>תָּשֵׁב אֱנוֹשׁ עַד־דַּכָּא וַתֹּאמֶר שׁוּבוּ בְנֵי־אָדָם׃ אֶרְפָּא מְשׁוּבָתָם אֹהֲבֵם נְדָבָה כִּי־שָׁב אַפִּי מִמֶּנּוּ׃ הֲשִׁיבֵנוּ <j:divineName>יְיָ</j:divineName> אֵלֶיךָ וְנָשׁוּבָה · חַדֵּשׁ יָמֵינוּ כְּקֶדֶם׃ </tei:p>
         </tei:div>
@@ -168,7 +180,7 @@
           </j:conditional>
           <tei:div>
             <tei:milestone unit="prayer" corresp="urn:x-opensiddur:text:siddur:selichot/penitential_second_day/verses_after_tashev/expanded"/>
-            <tei:p><j:transclude target="urn:x-opensiddur:text:prayer:selichot/rachamekha_rabbim" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:kerachem_av" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:selichot/ki_lo_al_tzidqoteinu" type="inline"/> </tei:p>
+            <tei:p><j:transclude target="urn:x-opensiddur:text:prayer:selichot/rachamekha_rabbim" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:adonai_boqer_tishma_qoli/repeat" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:hatteh_elohai_oznekha/repeat" type="inline"/> </tei:p>
             <tei:milestone unit="prayer"/>
           </tei:div>
           <j:endConditional target="#penitential_second_day_verses_after_tashev_expanded"/>
@@ -198,7 +210,7 @@
           <j:transclude target="urn:x-opensiddur:text:prayer:vayaavor"/>
           <j:endConditional target="#penitential_second_day_pair_after_ashem_expanded"/>
         </tei:div>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_second_day/attah_adonai">
+        <tei:div corresp="urn:x-opensiddur:text:prayer:selichot/penitential_second_day/attah_adonai">
           <tei:pb n="107" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n215_medium.jpg"/>
           <tei:p>אַתָּה <j:divineName>יְיָ</j:divineName> לֹא־תִכְלָא רַחֲמֶיךָ מִמֶּנּוּ חַסְדְּךָ וַאֲמִתְּךָ תָּמִיד יִצְּרוּנוּ׃ שׁוּבָה יִשְׂרָאֵל עַד־<j:divineName>יְיָ</j:divineName>־<j:divineName>אֱלֹהֶיךָ</j:divineName> כִּי כָשַׁלְתָּ בַּעֲוֹנֶךָ׃ כִּי שֹׁמֵעַ אֶל־אֶבְיוֹנִים <j:divineName>יְיָ</j:divineName> וְאֶת־אֲסִירָיו לֹא־בָזָה׃ </tei:p>
         </tei:div>
@@ -224,7 +236,7 @@
           </j:conditional>
           <tei:div>
             <tei:milestone unit="prayer" corresp="urn:x-opensiddur:text:siddur:selichot/penitential_second_day/verses_after_attah/expanded"/>
-            <tei:p><j:transclude target="urn:x-opensiddur:text:prayer:selichot/rachamekha_rabbim" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:kerachem_av" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:selichot/ki_lo_al_tzidqoteinu" type="inline"/> </tei:p>
+            <tei:p><j:transclude target="urn:x-opensiddur:text:prayer:selichot/rachamekha_rabbim" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:adonai_boqer_tishma_qoli/repeat" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:hatteh_elohai_oznekha/repeat" type="inline"/> </tei:p>
             <tei:milestone unit="prayer"/>
           </tei:div>
           <j:endConditional target="#penitential_second_day_verses_after_atah_expanded"/>
@@ -254,7 +266,7 @@
           <j:transclude target="urn:x-opensiddur:text:prayer:vayaavor"/>
           <j:endConditional target="#penitential_second_day_pair_after_anahnu_expanded"/>
         </tei:div>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_second_day/heitivah">
+        <tei:div corresp="urn:x-opensiddur:text:prayer:selichot/penitential_second_day/heitivah">
           <tei:pb n="108" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n217_medium.jpg"/>
           <tei:p>הֵיטִיבָה בִרְצוֹנְךָ אֶת־צִיּוֹן תִּבְנֶה חוֹמוֹת יְרוּשָׁלָם׃ הוֹשִׁיעֵנוּ <j:divineName>אֱלֹהִים</j:divineName> כִּי־בָאוּ מַיִם עַד־נָפֶשׁ׃ הַרְאֵנוּ <j:divineName>יְיָ</j:divineName> חַסְדֶּךָ וְיֶשְׁעֲךָ תִּתֶּן־לָנוּ׃ </tei:p>
         </tei:div>
@@ -280,7 +292,7 @@
           </j:conditional>
           <tei:div>
             <tei:milestone unit="prayer" corresp="urn:x-opensiddur:text:siddur:selichot/penitential_second_day/verses_after_heitivah/expanded"/>
-            <tei:p><j:transclude target="urn:x-opensiddur:text:prayer:selichot/rachamekha_rabbim" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:kerachem_av" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:selichot/ki_lo_al_tzidqoteinu" type="inline"/> </tei:p>
+            <tei:p><j:transclude target="urn:x-opensiddur:text:prayer:selichot/rachamekha_rabbim" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:adonai_boqer_tishma_qoli/repeat" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:hatteh_elohai_oznekha/repeat" type="inline"/> </tei:p>
             <tei:milestone unit="prayer"/>
           </tei:div>
           <j:endConditional target="#penitential_second_day_verses_after_heitivah_expanded"/>
@@ -310,7 +322,7 @@
           <j:transclude target="urn:x-opensiddur:text:prayer:vayaavor"/>
           <j:endConditional target="#penitential_second_day_pair_after_orkha_expanded"/>
         </tei:div>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_second_day/ki_immekha">
+        <tei:div corresp="urn:x-opensiddur:text:prayer:selichot/penitential_second_day/ki_immekha">
           <tei:pb n="110" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n221_medium.jpg"/>
           <tei:p>כִּי עִמְּךָ הַסְּלִיחָה לְמַעַן תִּוָּרֵא׃ זֹאת נָשִׁיב אֶל־לִבֵּנוּ עַל־כֵּן נוֹחִיל לוֹ׃ כִּי עִם <j:divineName>יְיָ</j:divineName> הַחֶסֶד וְהַרְבֵּה עִמּוֹ פְדוּת׃ טוֹב <j:divineName>יְיָ</j:divineName> לְקֹוָו לְנֶפֶשׁ תִּדְרְשֶׁנּוּ׃ </tei:p>
         </tei:div>
@@ -336,7 +348,7 @@
           </j:conditional>
           <tei:div>
             <tei:milestone unit="prayer" corresp="urn:x-opensiddur:text:siddur:selichot/penitential_second_day/verses_after_ki_immekha/expanded"/>
-            <tei:p><j:transclude target="urn:x-opensiddur:text:prayer:selichot/rachamekha_rabbim" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:kerachem_av" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:selichot/ki_lo_al_tzidqoteinu" type="inline"/> </tei:p>
+            <tei:p><j:transclude target="urn:x-opensiddur:text:prayer:selichot/rachamekha_rabbim" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:adonai_boqer_tishma_qoli/repeat" type="inline"/> <j:transclude target="urn:x-opensiddur:text:prayer:hatteh_elohai_oznekha/repeat" type="inline"/> </tei:p>
             <tei:milestone unit="prayer"/>
           </tei:div>
           <j:endConditional target="#penitential_second_day_verses_after_ki_immekha_expanded"/>
@@ -406,25 +418,29 @@
           <j:transclude target="urn:x-opensiddur:text:prayer:vayaavor"/>
           <j:endConditional target="#penitential_second_day_pair_after_bein_keseh_expanded"/>
         </tei:div>
-        <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_second_day/chonnenu">
+        <tei:div corresp="urn:x-opensiddur:text:prayer:selichot/penitential_second_day/chonnenu">
           <tei:pb n="113" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n227_medium.jpg"/>
           <tei:p>חָנֵּנוּ <j:divineName>אֱלֹהִים</j:divineName> כְּחַסְדֶּךָ כְּרֹב רַחֲמֶיךָ מְחֵה פְשָׁעֵינוּ׃ הֶרֶב כַּבְּסֵנוּ מֵעֲוֹנֵנוּ וּמֵחַטָּאתֵנוּ טַהֲרֵנוּ׃ זִבְחֵי <j:divineName>אֱלֹהִים</j:divineName> רוּחַ נִשְׁבָּרָה לֵב־נִשְׁבָּר וְנִדְכֶּה <j:divineName>אֱלֹהִים</j:divineName> לֹא־תִבְזֶה׃ אָז תַּחְפֹּץ זִבְחֵי־צֶדֶק עֹלָה וְכָלִיל · אָז יַעֲלוּ עַל־מִזְבַּחֲךָ פָרִים׃ תִּתֵּן אֱמֶת לְיַעֲקֹב חֶסֶד לְאַבְרָהָם אֲשֶׁר־נִשְׁבַּעְתָּ לַאֲבֹתֵינוּ מִימֵי קֶדֶם׃ </tei:p>
         </tei:div>
         <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_second_day/rachamekha_after_pizmon">
-          <tei:pb n="113" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n227_medium.jpg"/>
-          <tei:p>רַחֲמֶיךָ רַבִּים <j:divineName>יְיָ</j:divineName> כְּמִשְׁפָּטֶיךָ חַיֵּינוּ׃ אַל־תָּבֹא בְמִשְׁפָּט עִמָּנוּ · כִּי לֹא־יִצְדַּק לְפָנֶיךָ כָּל־חָי׃ </tei:p>
+          <j:transclude target="urn:x-opensiddur:text:prayer:selichot/penitential_second_day/rachamekha_rabbim"/>
         </tei:div>
         <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_second_day/kerachem_after_pizmon">
-          <tei:pb n="113" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n227_medium.jpg"/>
-          <tei:p>כְּרַחֵם אָב עַל בָּנִים כֵּן תְּרַחֵם <j:divineName>יְיָ</j:divineName> עָלֵינוּ׃ לַ<j:divineName>יְיָ</j:divineName> הַיְשׁוּעָה עַל־עַמְּךָ בִרְכָתֶךָ סֶלָה׃ <j:divineName>יְיָ</j:divineName> <j:divineName>צְבָאוֹת</j:divineName> עִמָּנוּ מִשְׂגָּב לָנוּ <j:divineName>אֱלֹהֵי</j:divineName> יַעֲקֹב סֶלָה׃ <j:divineName>יְיָ</j:divineName> <j:divineName>צְבָאוֹת</j:divineName> אַשְׁרֵי אָדָם בֹּטֵחַ בָּךְ׃ <j:divineName>יְיָ</j:divineName> הוֹשִׁיעָה הַמֶּלֶךְ יַעֲנֵנוּ בְיוֹם־קָרְאֵנוּ׃ </tei:p>
+          <j:transclude target="urn:x-opensiddur:text:prayer:adonai_boqer_tishma_qoli/repeat"/>
         </tei:div>
         <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_second_day/selach_after_pizmon">
-          <tei:pb n="113" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n227_medium.jpg"/>
-          <tei:p>סְלַח־נָא לַעֲוֹן הָעָם הַזֶּה כְּגֹדֶל חַסְדֶּךָ וְכַאֲשֶׁר נָשָׂאתָה לָעָם הַזֶּה מִמִּצְרַיִם וְעַד־הֵנָּה וְשָׁם נֶאֱמַר׃ וַיֹּאמֶר <j:divineName>יְיָ</j:divineName> סָלַחְתִּי כִּדְבָרֶךָ׃ </tei:p>
+          <j:transclude target="urn:x-opensiddur:text:prayer:selach_na"/>
         </tei:div>
         <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_second_day/hatteh_after_pizmon">
-          <tei:pb n="113" ed="1912" facs="https://archive.org/download/selichothdavidasher1912/page/n227_medium.jpg"/>
-          <tei:p>הַטֵּה <j:divineName>אֱלֹהַי</j:divineName> אָזְנְךָ וּשְׁמַע פְּקָחָה עֵינֶיךָ וּרְאֵה שִׁמְמָתֵינוּ וְהָעִיר אֲשֶׁר־נִקְרָא שִׁמְךָ עָלֶיהָ׃ כִּי לֹא עַל־צִדְקָתֵינוּ אֲנַחְנוּ מַפִּילִים תַּחֲנוּנֵינוּ לְפָנֶיךָ כִּי עַל־רַחֲמֶיךָ הָרַבִּים׃ <j:divineName>אֲדֹנָי</j:divineName> שְׁמָעָה <j:divineName>אֲדֹנָי</j:divineName> סְלָחָה <j:divineName>אֲדֹנָי</j:divineName> הַקְשִׁיבָה וַעֲשֵׂה אַל־תְּאַחַר לְמַעַנְךָ <j:divineName>אֱלֹהַי</j:divineName> כִּי־שִׁמְךָ נִקְרָא עַל־עִירְךָ וְעַל־עַמֶּךָ׃ </tei:p>
+          <j:declare xml:id="wording_hatteh_after_pizmon">
+            <tei:fs type="opensiddur:variant">
+              <tei:f name="urn:x-opensiddur:condition:prayer:hatteh_elohai_oznekha/sixth_day">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:declare>
+          <j:transclude target="urn:x-opensiddur:text:prayer:hatteh_elohai_oznekha"/>
+          <j:endDeclare target="#wording_hatteh_after_pizmon"/>
         </tei:div>
         <j:transclude target="urn:x-opensiddur:text:poem:el_har_hamor_givat_horiyah"/>
         <tei:div corresp="urn:x-opensiddur:text:siddur:selichot/penitential_second_day/pair_after_el_har">
