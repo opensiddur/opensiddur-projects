@@ -40,7 +40,21 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/opening_direction@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:vaani_tefillati/minchah_shabbat_shuvah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/torah_direction@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/minchah_shabbat_shuvah/amidah_start@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+        <j:declare xml:id="shuvah_minchah_wording_1">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_shabbat_shuvah/amidah_start/shacharit_shabbat_shuvah">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_shabbat_shuvah/amidah_start/musaf_shabbat_shuvah">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_shabbat_shuvah/amidah_start/minchah_shabbat_shuvah">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_shabbat_shuvah/amidah_start@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+        <j:endDeclare target="#shuvah_minchah_wording_1"/>
         <j:conditional xml:id="shuvah_printed_qedushah_minchah_silent">
           <tei:fs type="opensiddur:recitation">
             <tei:f name="repetition">
@@ -48,7 +62,21 @@
             </tei:f>
           </tei:fs>
         </j:conditional>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/minchah_shabbat_shuvah/qedushat_hashem@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+        <j:declare xml:id="shuvah_minchah_wording_2">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_shabbat_shuvah/qedushat_hashem/shacharit_shabbat_shuvah">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_shabbat_shuvah/qedushat_hashem/musaf_shabbat_shuvah">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_shabbat_shuvah/qedushat_hashem/minchah_shabbat_shuvah">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_shabbat_shuvah/qedushat_hashem@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+        <j:endDeclare target="#shuvah_minchah_wording_2"/>
         <j:endConditional target="#shuvah_printed_qedushah_minchah_silent"/>
         <j:conditional xml:id="shuvah_printed_qedushah_minchah_repeat">
           <j:all>
@@ -162,8 +190,36 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/ukhetov@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
         <j:endDeclare target="#shuvah_minchah_hodaah_tail_wording"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/minchah_shabbat_shuvah/sim_shalom@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/minchah_shabbat_shuvah/closing_amidah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+        <j:declare xml:id="shuvah_minchah_wording_3">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_shabbat_shuvah/sim_shalom/shacharit_shabbat_shuvah">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_shabbat_shuvah/sim_shalom/musaf_shabbat_shuvah">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_shabbat_shuvah/sim_shalom/minchah_shabbat_shuvah">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_shabbat_shuvah/sim_shalom@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+        <j:endDeclare target="#shuvah_minchah_wording_3"/>
+        <j:declare xml:id="shuvah_minchah_wording_4">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_shabbat_shuvah/closing_amidah/shacharit_shabbat_shuvah">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_shabbat_shuvah/closing_amidah/musaf_shabbat_shuvah">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_shabbat_shuvah/closing_amidah/minchah_shabbat_shuvah">
+              <tei:binary value="true"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_shabbat_shuvah/closing_amidah@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+        <j:endDeclare target="#shuvah_minchah_wording_4"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:siddur:shabbat/minchah/shuvah/closing_direction@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
       </tei:div>
     </tei:body>
