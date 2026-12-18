@@ -222,7 +222,18 @@
               </tei:fs>
             </j:all>
           </j:conditional>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/el_melekh_neeman/shacharit_rosh_hashanah_day_two@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+          <j:declare xml:id="morning_prayers_service_wording_1">
+            <tei:fs type="opensiddur:variant">
+              <tei:f name="urn:x-opensiddur:condition:prayer:shema/el_melekh_neeman/arvit_rosh_hashanah">
+                <tei:binary value="false"/>
+              </tei:f>
+              <tei:f name="urn:x-opensiddur:condition:prayer:shema/el_melekh_neeman/shacharit_rosh_hashanah_day_two">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:declare>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/el_melekh_neeman@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+          <j:endDeclare target="#morning_prayers_service_wording_1"/>
           <j:endConditional target="#second_day_shema_individual"/>
           <j:declare xml:id="shacharit_shema_yisrael_wording">
             <tei:fs type="opensiddur:variant">
@@ -254,7 +265,21 @@
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shema/shacharit_rosh_hashanah/vayomer@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
           <tei:note type="instruction" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n97.jpg">יש לצרף <j:divineName>אלהיכם</j:divineName> לאמת, אכן יתן רוח מעט שלא יבולע הא׳.</tei:note>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:emet_veyatziv@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/adonai_sefatai@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+          <j:declare xml:id="morning_prayers_service_wording_2">
+            <tei:fs type="opensiddur:variant">
+              <tei:f name="urn:x-opensiddur:condition:prayer:amidah/adonai_sefatai/arvit_rosh_hashanah">
+                <tei:binary value="false"/>
+              </tei:f>
+              <tei:f name="urn:x-opensiddur:condition:prayer:amidah/adonai_sefatai/shacharit_rosh_hashanah">
+                <tei:binary value="true"/>
+              </tei:f>
+              <tei:f name="urn:x-opensiddur:condition:prayer:amidah/adonai_sefatai/musaf_rosh_hashanah">
+                <tei:binary value="false"/>
+              </tei:f>
+            </tei:fs>
+          </j:declare>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
+          <j:endDeclare target="#morning_prayers_service_wording_2"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/avot@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/gevurot@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/qedushat_hashem@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
