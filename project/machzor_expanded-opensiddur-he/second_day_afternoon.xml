@@ -62,7 +62,21 @@
                   </tei:f>
                 </tei:fs>
               </j:declare>
-              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/adonai_sefatai"/>
+              <j:declare xml:id="second_day_afternoon_wording_1">
+                <tei:fs type="opensiddur:variant">
+                  <tei:f name="urn:x-opensiddur:condition:prayer:amidah/adonai_sefatai/arvit_rosh_hashanah">
+                    <tei:binary value="false"/>
+                  </tei:f>
+                  <tei:f name="urn:x-opensiddur:condition:prayer:amidah/adonai_sefatai/shacharit_rosh_hashanah">
+                    <tei:binary value="true"/>
+                  </tei:f>
+                  <tei:f name="urn:x-opensiddur:condition:prayer:amidah/adonai_sefatai/musaf_rosh_hashanah">
+                    <tei:binary value="false"/>
+                  </tei:f>
+                </tei:fs>
+              </j:declare>
+              <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai"/>
+              <j:endDeclare target="#second_day_afternoon_wording_1"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/avot"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/gevurot"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/qedushat_hashem"/>

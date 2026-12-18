@@ -35,11 +35,24 @@
   <tei:text>
     <tei:body>
       <tei:div corresp="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai">
-        <tei:pb ed="1965" n="6" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n13_medium.jpg"/>
         <tei:p>
+          <tei:choice>
+            <j:option corresp="urn:x-opensiddur:condition:prayer:amidah/adonai_sefatai/arvit_rosh_hashanah">
+              <tei:pb ed="1965 rosh_hashanah/day_two/arvit/service" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n13_medium.jpg" n="6"/>
+            </j:option>
+            <j:option corresp="urn:x-opensiddur:condition:prayer:amidah/adonai_sefatai/shacharit_rosh_hashanah">
+              <tei:pb ed="1965 rosh_hashanah/day_two/shacharit/prayers" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n99.jpg" n="43"/>
+              <tei:pb ed="1965 rosh_hashanah/day_two/shacharit/prayers" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n99.jpg" n="43"/>
+            </j:option>
+            <j:option corresp="urn:x-opensiddur:condition:prayer:amidah/adonai_sefatai/musaf_rosh_hashanah">
+              <tei:pb ed="1965 rosh_hashanah/day_two/musaf" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n201.jpg" n="97"/>
+              <tei:pb ed="1965 rosh_hashanah/day_two/musaf" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n201.jpg" n="97"/>
+              <tei:pb ed="1965 rosh_hashanah/day_two/musaf" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n201.jpg" n="97"/>
+            </j:option>
+          </tei:choice>
           <tei:milestone unit="chapter" n="51"/>
           <tei:milestone unit="verse" n="17" corresp="urn:x-opensiddur:text:bible:psalms/51/17"/>
-          <tei:seg source="urn:x-opensiddur:text:bible:psalms/51/17" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n13_medium.jpg"><j:divineName>אֲדֹנָי</j:divineName> שְׂפָתַי תִּפְתָּח וּפִי יַגִּיד תְּהִלָּתֶךָ:</tei:seg>
+          <tei:seg source="urn:x-opensiddur:text:bible:psalms/51/17" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n13_medium.jpg"><j:divineName>אֲדֹנָי</j:divineName> שְׂפָתַי תִּפְתָּח וּפִי יַגִּיד <tei:choice><j:option corresp="urn:x-opensiddur:condition:prayer:amidah/adonai_sefatai/arvit_rosh_hashanah">תְּהִלָּתֶךָ:</j:option><j:option corresp="urn:x-opensiddur:condition:prayer:amidah/adonai_sefatai/shacharit_rosh_hashanah">תְּהִלָּתֶֽךָ:</j:option><j:option corresp="urn:x-opensiddur:condition:prayer:amidah/adonai_sefatai/musaf_rosh_hashanah">תְּהִלָּתֶֽךָ׃</j:option></tei:choice></tei:seg>
           <tei:milestone unit="verse"/>
           <tei:milestone unit="chapter"/>
         </tei:p>
