@@ -418,7 +418,21 @@
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah_repetition/qedushah@prayerbook_for_the_new_year-heidenheim-1965-he"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah_repetition/qedushat_hashem@prayerbook_for_the_new_year-heidenheim-1965-he"/>
         <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah_repetition/qedushat_hayom@prayerbook_for_the_new_year-heidenheim-1965-he"/>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah_repetition/avodah@prayerbook_for_the_new_year-heidenheim-1965-he"/>
+        <j:declare xml:id="shacharit_wording_2">
+          <tei:fs type="opensiddur:variant">
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_rosh_hashanah/avodah/shacharit_rosh_hashanah">
+              <tei:binary value="false"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_rosh_hashanah/avodah/shacharit_rosh_hashanah_repetition">
+              <tei:binary value="true"/>
+            </tei:f>
+            <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_rosh_hashanah/avodah/musaf_rosh_hashanah">
+              <tei:binary value="false"/>
+            </tei:f>
+          </tei:fs>
+        </j:declare>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/avodah@prayerbook_for_the_new_year-heidenheim-1965-he"/>
+        <j:endDeclare target="#shacharit_wording_2"/>
         <tei:div corresp="urn:x-opensiddur:text:siddur:rosh_hashanah/shacharit/repetition/hodaah">
           <j:declare xml:id="repetition_modim_wording">
             <tei:fs type="opensiddur:variant">

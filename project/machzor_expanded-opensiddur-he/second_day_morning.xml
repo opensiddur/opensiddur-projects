@@ -1138,7 +1138,18 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
                   <j:endDeclare target="#repetition_hodaah_tail_wording"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah_repetition_day_two/birkat_kohanim"/>
-                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah_repetition_day_two/sim_shalom"/>
+                  <j:declare xml:id="second_day_morning_wording_3">
+                    <tei:fs type="opensiddur:variant">
+                      <tei:f name="urn:x-opensiddur:condition:prayer:amidah/musaf_rosh_hashanah/sim_shalom/musaf_rosh_hashanah">
+                        <tei:binary value="false"/>
+                      </tei:f>
+                      <tei:f name="urn:x-opensiddur:condition:prayer:amidah/musaf_rosh_hashanah/sim_shalom/shacharit_rosh_hashanah_repetition_day_two">
+                        <tei:binary value="true"/>
+                      </tei:f>
+                    </tei:fs>
+                  </j:declare>
+                  <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah/sim_shalom"/>
+                  <j:endDeclare target="#second_day_morning_wording_3"/>
                 </tei:div>
                 <j:endDeclare target="#second_day_printed_performance"/>
                 <j:endDeclare target="#second_day_shacharit_repetition_settings"/>
@@ -1686,7 +1697,7 @@
                     </tei:f>
                   </tei:fs>
                 </j:declare>
-                <j:declare xml:id="second_day_morning_wording_3">
+                <j:declare xml:id="second_day_morning_wording_4">
                   <tei:fs type="opensiddur:variant">
                     <tei:f name="urn:x-opensiddur:condition:prayer:amidah/adonai_sefatai/arvit_rosh_hashanah">
                       <tei:binary value="false"/>
@@ -1700,9 +1711,31 @@
                   </tei:fs>
                 </j:declare>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai"/>
-                <j:endDeclare target="#second_day_morning_wording_3"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah/avot"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah/gevurot"/>
+                <j:endDeclare target="#second_day_morning_wording_4"/>
+                <j:declare xml:id="second_day_morning_wording_5">
+                  <tei:fs type="opensiddur:variant">
+                    <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_rosh_hashanah/avot/shacharit_rosh_hashanah">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_rosh_hashanah/avot/musaf_rosh_hashanah">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:declare>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/avot"/>
+                <j:endDeclare target="#second_day_morning_wording_5"/>
+                <j:declare xml:id="second_day_morning_wording_6">
+                  <tei:fs type="opensiddur:variant">
+                    <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_rosh_hashanah/gevurot/shacharit_rosh_hashanah">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_rosh_hashanah/gevurot/musaf_rosh_hashanah">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:declare>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/gevurot"/>
+                <j:endDeclare target="#second_day_morning_wording_6"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah/attah_qadosh"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah/uvekhen_ten_pachdekha"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah/uvekhen_ten_kavod"/>
@@ -1826,7 +1859,21 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah/shofarot_close"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah/trumpet_verse"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah/shofarot_blessing"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah/avodah"/>
+                <j:declare xml:id="second_day_morning_wording_7">
+                  <tei:fs type="opensiddur:variant">
+                    <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_rosh_hashanah/avodah/shacharit_rosh_hashanah">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_rosh_hashanah/avodah/shacharit_rosh_hashanah_repetition">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_rosh_hashanah/avodah/musaf_rosh_hashanah">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:declare>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/avodah"/>
+                <j:endDeclare target="#second_day_morning_wording_7"/>
                 <j:declare xml:id="musaf_hodaah_wording">
                   <tei:fs type="opensiddur:variant">
                     <tei:f name="urn:x-opensiddur:condition:prayer:amidah/hodaah/modim/opening/he/second_day_evening_printing">
@@ -1931,8 +1978,30 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/hodaah/hatov_shimkha@prayerbook_for_the_new_year_second_day-heidenheim-1965-he"/>
                 <j:endDeclare target="#musaf_hodaah_wording"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah/sim_shalom"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah/elohai_netzor"/>
-                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah/yehi_ratzon_temple"/>
+                <j:declare xml:id="second_day_morning_wording_8">
+                  <tei:fs type="opensiddur:variant">
+                    <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_rosh_hashanah/elohai_netzor/shacharit_rosh_hashanah">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_rosh_hashanah/elohai_netzor/musaf_rosh_hashanah">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:declare>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/elohai_netzor"/>
+                <j:endDeclare target="#second_day_morning_wording_8"/>
+                <j:declare xml:id="second_day_morning_wording_9">
+                  <tei:fs type="opensiddur:variant">
+                    <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_rosh_hashanah/yehi_ratzon_temple/shacharit_rosh_hashanah">
+                      <tei:binary value="false"/>
+                    </tei:f>
+                    <tei:f name="urn:x-opensiddur:condition:prayer:amidah/shacharit_rosh_hashanah/yehi_ratzon_temple/musaf_rosh_hashanah">
+                      <tei:binary value="true"/>
+                    </tei:f>
+                  </tei:fs>
+                </j:declare>
+                <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/shacharit_rosh_hashanah/yehi_ratzon_temple"/>
+                <j:endDeclare target="#second_day_morning_wording_9"/>
                 <j:endDeclare target="#day_two_private_musaf_amidah_settings"/>
               </tei:div>
               <tei:div xml:id="day_two_repetition_musaf_first_blessing">
@@ -2065,8 +2134,19 @@
                         <j:endConditional target="#second_day_musaf_tisgav_condition"/>
                         <j:endConditional target="#second_day_musaf_tisgav_local_recitation_condition"/>
                       </tei:div>
-                      <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah_repetition/uvekhen_ten_pachdekha"/>
-                      <j:declare xml:id="second_day_morning_wording_4">
+                      <j:declare xml:id="second_day_morning_wording_10">
+                        <tei:fs type="opensiddur:variant">
+                          <tei:f name="urn:x-opensiddur:condition:prayer:amidah/musaf_rosh_hashanah/uvekhen_ten_pachdekha/musaf_rosh_hashanah">
+                            <tei:binary value="false"/>
+                          </tei:f>
+                          <tei:f name="urn:x-opensiddur:condition:prayer:amidah/musaf_rosh_hashanah/uvekhen_ten_pachdekha/musaf_rosh_hashanah_repetition">
+                            <tei:binary value="true"/>
+                          </tei:f>
+                        </tei:fs>
+                      </j:declare>
+                      <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah/uvekhen_ten_pachdekha"/>
+                      <j:endDeclare target="#second_day_morning_wording_10"/>
+                      <j:declare xml:id="second_day_morning_wording_11">
                         <tei:fs type="opensiddur:variant">
                           <tei:f name="urn:x-opensiddur:condition:prayer:amidah/musaf_rosh_hashanah/uvekhen_ten_kavod/musaf_rosh_hashanah">
                             <tei:binary value="false"/>
@@ -2080,8 +2160,8 @@
                         </tei:fs>
                       </j:declare>
                       <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah/uvekhen_ten_kavod"/>
-                      <j:endDeclare target="#second_day_morning_wording_4"/>
-                      <j:declare xml:id="second_day_morning_wording_5">
+                      <j:endDeclare target="#second_day_morning_wording_11"/>
+                      <j:declare xml:id="second_day_morning_wording_12">
                         <tei:fs type="opensiddur:variant">
                           <tei:f name="urn:x-opensiddur:condition:prayer:amidah/musaf_rosh_hashanah/uvekhen_tzaddiqim/musaf_rosh_hashanah">
                             <tei:binary value="false"/>
@@ -2092,7 +2172,7 @@
                         </tei:fs>
                       </j:declare>
                       <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah/uvekhen_tzaddiqim"/>
-                      <j:endDeclare target="#second_day_morning_wording_5"/>
+                      <j:endDeclare target="#second_day_morning_wording_12"/>
                       <tei:div xml:id="second_day_musaf_veyeetayu">
                         <j:conditional xml:id="second_day_musaf_veyeetayu_local_recitation_condition">
                           <j:any>
@@ -2129,7 +2209,7 @@
                         <j:endConditional target="#second_day_musaf_veyeetayu_local_recitation_condition"/>
                       </tei:div>
                       <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah_repetition/vetimlokh"/>
-                      <j:declare xml:id="second_day_morning_wording_6">
+                      <j:declare xml:id="second_day_morning_wording_13">
                         <tei:fs type="opensiddur:variant">
                           <tei:f name="urn:x-opensiddur:condition:prayer:amidah/musaf_rosh_hashanah/qadosh_attah/musaf_rosh_hashanah">
                             <tei:binary value="false"/>
@@ -2140,10 +2220,10 @@
                         </tei:fs>
                       </j:declare>
                       <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah/qadosh_attah"/>
-                      <j:endDeclare target="#second_day_morning_wording_6"/>
+                      <j:endDeclare target="#second_day_morning_wording_13"/>
                     </tei:div>
                     <tei:div xml:id="day_two_musaf_malkhuyot_continued">
-                      <j:declare xml:id="second_day_morning_wording_7">
+                      <j:declare xml:id="second_day_morning_wording_14">
                         <tei:fs type="opensiddur:variant">
                           <tei:f name="urn:x-opensiddur:condition:prayer:amidah/musaf_rosh_hashanah/attah_vechartanu/musaf_rosh_hashanah">
                             <tei:binary value="false"/>
@@ -2154,8 +2234,8 @@
                         </tei:fs>
                       </j:declare>
                       <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah/attah_vechartanu"/>
-                      <j:endDeclare target="#second_day_morning_wording_7"/>
-                      <j:declare xml:id="second_day_morning_wording_8">
+                      <j:endDeclare target="#second_day_morning_wording_14"/>
+                      <j:declare xml:id="second_day_morning_wording_15">
                         <tei:fs type="opensiddur:variant">
                           <tei:f name="urn:x-opensiddur:condition:prayer:amidah/musaf_rosh_hashanah/vattitten_lanu/musaf_rosh_hashanah">
                             <tei:binary value="false"/>
@@ -2166,9 +2246,20 @@
                         </tei:fs>
                       </j:declare>
                       <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah/vattitten_lanu"/>
-                      <j:endDeclare target="#second_day_morning_wording_8"/>
+                      <j:endDeclare target="#second_day_morning_wording_15"/>
                       <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_shalosh_regalim/umippenei"/>
-                      <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah_repetition/festival_offering"/>
+                      <j:declare xml:id="second_day_morning_wording_16">
+                        <tei:fs type="opensiddur:variant">
+                          <tei:f name="urn:x-opensiddur:condition:prayer:amidah/musaf_rosh_hashanah/festival_offering/musaf_rosh_hashanah">
+                            <tei:binary value="false"/>
+                          </tei:f>
+                          <tei:f name="urn:x-opensiddur:condition:prayer:amidah/musaf_rosh_hashanah/festival_offering/musaf_rosh_hashanah_repetition">
+                            <tei:binary value="true"/>
+                          </tei:f>
+                        </tei:fs>
+                      </j:declare>
+                      <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah/festival_offering"/>
+                      <j:endDeclare target="#second_day_morning_wording_16"/>
                       <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah/offering_formula"/>
                       <tei:div xml:id="second_day_standard_musaf_offerings">
                         <j:conditional xml:id="second_day_standard_musaf_offerings_condition">
@@ -2500,7 +2591,7 @@
                       </tei:div>
                       <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah_repetition/jeremiah_31_19"/>
                       <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/musaf/repetition/zikhronot_close"/>
-                      <j:declare xml:id="second_day_morning_wording_9">
+                      <j:declare xml:id="second_day_morning_wording_17">
                         <tei:fs type="opensiddur:variant">
                           <tei:f name="urn:x-opensiddur:condition:prayer:amidah/musaf_rosh_hashanah/covenant_verse/musaf_rosh_hashanah">
                             <tei:binary value="false"/>
@@ -2511,7 +2602,7 @@
                         </tei:fs>
                       </j:declare>
                       <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/musaf_rosh_hashanah/covenant_verse"/>
-                      <j:endDeclare target="#second_day_morning_wording_9"/>
+                      <j:endDeclare target="#second_day_morning_wording_17"/>
                       <j:conditional xml:id="d2_zikhronot_brit_milah_condition">
                         <j:all>
                           <tei:fs type="opensiddur:override">
@@ -3141,7 +3232,18 @@
                     <tei:div xml:id="d2_musaf_full_kaddish">
                       <tei:note type="description" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-sheni-shel-rosh-hashanah-day-two-jenny-marmorstein-1965/page/n307.jpg">חזן</tei:note>
                       <j:transclude type="external" target="urn:x-opensiddur:text:prayer:veattah_yigdal_na/musaf_rosh_hashanah"/>
-                      <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish_shalem/musaf_rosh_hashanah"/>
+                      <j:declare xml:id="second_day_morning_wording_18">
+                        <tei:fs type="opensiddur:variant">
+                          <tei:f name="urn:x-opensiddur:condition:prayer:kaddish_shalem/shacharit_rosh_hashanah/shacharit_rosh_hashanah">
+                            <tei:binary value="false"/>
+                          </tei:f>
+                          <tei:f name="urn:x-opensiddur:condition:prayer:kaddish_shalem/shacharit_rosh_hashanah/musaf_rosh_hashanah">
+                            <tei:binary value="true"/>
+                          </tei:f>
+                        </tei:fs>
+                      </j:declare>
+                      <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kaddish_shalem/shacharit_rosh_hashanah"/>
+                      <j:endDeclare target="#second_day_morning_wording_18"/>
                     </tei:div>
                   </tei:div>
                 </tei:div>
