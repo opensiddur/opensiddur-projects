@@ -2,7 +2,7 @@
   <tei:teiHeader>
     <tei:fileDesc>
       <tei:titleStmt>
-        <tei:title type="main" xml:lang="he">קדיש יתום</tei:title>
+        <tei:title type="main">קדיש יתום</tei:title>
         <tei:respStmt>
           <tei:resp key="trc">AI-assisted image transcription</tei:resp>
           <tei:name ref="urn:x-opensiddur:contributor:opensiddur.org/codex">Codex</tei:name>
@@ -13,7 +13,7 @@
         </tei:respStmt>
       </tei:titleStmt>
       <tei:editionStmt>
-        <tei:edition>Documentary readings of printed pages 77–79.</tei:edition>
+        <tei:edition>JLPTEI source witness. Per-scan acceptance and review evidence are recorded in sources/marmorstein_yom_kippur_eve/batches/.</tei:edition>
       </tei:editionStmt>
       <tei:publicationStmt>
         <tei:distributor>
@@ -27,6 +27,7 @@
       <tei:sourceDesc>
         <tei:bibl>
           <tei:ptr target="/prayerbook_for_the_eve_of_atonement-heidenheim-1965-he/index#eve_source_bibl"/>
+          <tei:biblScope unit="pages" from="78" to="78"/>
         </tei:bibl>
       </tei:sourceDesc>
     </tei:fileDesc>
@@ -34,11 +35,8 @@
   <tei:text>
     <tei:body>
       <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/arvit/ending/mourners_kaddish">
-        <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/arvit/ending/mourners_kaddish/row01"/>
-        <tei:p>
-          <tei:note type="instruction" xml:lang="he">קַדּישׁ יָתום.</tei:note>
-        </tei:p>
-        <tei:milestone unit="prayer-part"/>
+        <tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n153.jpg" n="78"/>
+        <tei:p><tei:note type="instruction" xml:lang="he">קַדּישׁ יָתום.</tei:note><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/arvit/ending/mourners_kaddish/row01"/><tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n153.jpg" n="78" type="context"/> <tei:milestone unit="prayer-part"/></tei:p>
       </tei:div>
     </tei:body>
   </tei:text>
