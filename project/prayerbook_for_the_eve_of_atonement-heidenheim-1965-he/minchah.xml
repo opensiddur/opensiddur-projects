@@ -1,4 +1,3 @@
-<?xml version='1.0' encoding='UTF-8'?>
 <tei:TEI xmlns:tei="http://www.tei-c.org/ns/1.0" xmlns:j="http://jewishliturgy.org/ns/jlptei/2" xml:lang="he">
   <tei:teiHeader>
     <tei:fileDesc>
@@ -504,8 +503,8 @@
           <tei:milestone unit="stanza"/>
           <tei:pb facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n25_medium.jpg" n="14" xml:id="eve_minchah_viddui_s26"/>
           <j:conditional xml:id="eve_diplomatic_frankfurt_reference">
-            <tei:fs type="opensiddur:paratext">
-              <tei:f name="performance-rubrics">
+            <tei:fs type="opensiddur:variant">
+              <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/eve/minchah/as_printed">
                 <tei:binary value="true"/>
               </tei:f>
             </tei:fs>
@@ -534,13 +533,13 @@
           <tei:p xml:id="ordinary_penalties_4">וְעַל חֲטָאִים <tei:choice><tei:abbr>שֶׁ״חַ</tei:abbr><tei:expan>שֶׁאָֽנוּ חַיָּבִים</tei:expan></tei:choice> עֲלֵיהֶם מִיתָה בִּידֵי שָׁמָֽיִם:</tei:p>
           <tei:milestone unit="stanza"/>
           <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/ordinary_penalties_5"/>
-          <tei:p xml:id="ordinary_penalties_5">וְעַל חֲטָאִים <tei:choice><tei:abbr>שֶׁ״חַ</tei:abbr><tei:expan>שֶׁאָֽנוּ חַיָּבִים</tei:expan></tei:choice> עֲלֵיהֶם כָּרֵת וַעֲרִירִי<j:conditional xml:id="eve_reading_arirut"><tei:fs type="opensiddur:paratext"><tei:f name="performance-rubrics"><tei:binary value="true"/></tei:f></tei:fs></j:conditional><tei:seg type="variant"> (נ״א וַעֲרִירוּת)</tei:seg><j:endConditional target="#eve_reading_arirut"/>:</tei:p>
+          <tei:p xml:id="ordinary_penalties_5">וְעַל חֲטָאִים <tei:choice><tei:abbr>שֶׁ״חַ</tei:abbr><tei:expan>שֶׁאָֽנוּ חַיָּבִים</tei:expan></tei:choice> עֲלֵיהֶם כָּרֵת וַעֲרִירִי<j:conditional xml:id="eve_reading_arirut"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/eve/minchah/as_printed"><tei:binary value="true"/></tei:f></tei:fs></j:conditional><tei:seg type="variant"> (נ״א וַעֲרִירוּת)</tei:seg><j:endConditional target="#eve_reading_arirut"/>:</tei:p>
           <tei:milestone unit="stanza"/>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_chet/refrain@prayerbook_for_the_eve_of_atonement-heidenheim-1965-he"/>
           <j:endConditional target="#eve_gate_ordinary_penalties_1"/>
           <j:conditional xml:id="eve_frankfurt_expanded">
-            <tei:fs type="opensiddur:paratext">
-              <tei:f name="performance-rubrics">
+            <tei:fs type="opensiddur:variant">
+              <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/eve/minchah/as_printed">
                 <tei:binary value="false"/>
               </tei:f>
             </tei:fs>
@@ -559,8 +558,8 @@
           <tei:p xml:id="capital_penalties">וְעַל חֲטָאִים <tei:choice><tei:abbr>שֶׁ״חַ</tei:abbr><tei:expan>שֶׁאָֽנוּ חַיָּבִים</tei:expan></tei:choice> עֲלֵיהֶם אַרְבַּע מִיתוֹת בֵּית דִּין סְקִילָה. שְׂרֵפָה. הֶֽרֶג. וְחֶֽנֶק. עַל מִצְוֹת עֲשֵׂה וְעַל מִצְוֹת לֹא תַעֲשֶׂה. בֵּין שֶׁיֶּשׁ־בָּהּ קוּם עֲשֵׂה. וּבֵין שֶׁאֵין בָּהּ קוּם עֲשֵׂה. אֶת־שֶׁגְּלֽוּיִם לָֽנוּ וְאֶת־שֶׁאֵינָם גְּלֽוּיִם לָֽנוּ. אֶת־שֶׁגְּלֽוּיִם לָֽנוּ כְּבָר אֲמַרְנוּם לְפָנֶֽיךָ. וְהוֹדִֽינוּ לְךָ עֲלֵיהֶם. וְאֶת־שֶׁאֵינָם גְּלֽוּיִם לָֽנוּ לְפָנֶֽיךָ הֵם גְּלֽוּיִם וִידוּעִים. כַּדָּבָר שֶׁנֶּאֱמַר <tei:milestone unit="chapter" corresp="urn:x-opensiddur:text:prayer:al_chet/capital_penalties/quotation/deuteronomy/29"/><tei:milestone unit="verse" corresp="urn:x-opensiddur:text:prayer:al_chet/capital_penalties/quotation/deuteronomy/29/28"/><tei:seg type="quotation" source="urn:x-opensiddur:text:bible:deuteronomy/29/28">הַנִּסְתָּרֹת לַ<j:divineName>ייָ</j:divineName> <j:divineName>אֱלֹהֵֽינוּ</j:divineName>. וְהַנִּגְלֹת</tei:seg><tei:milestone unit="verse"/><tei:milestone unit="chapter"/></tei:p>
           <tei:milestone unit="prayer-part"/>
           <j:conditional xml:id="eve_frankfurt_documentary">
-            <tei:fs type="opensiddur:paratext">
-              <tei:f name="performance-rubrics">
+            <tei:fs type="opensiddur:variant">
+              <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/eve/minchah/as_printed">
                 <tei:binary value="true"/>
               </tei:f>
             </tei:fs>
