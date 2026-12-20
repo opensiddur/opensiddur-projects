@@ -2,7 +2,7 @@
   <tei:teiHeader>
     <tei:fileDesc>
       <tei:titleStmt>
-        <tei:title type="main" xml:lang="he">Frankfurt confession order</tei:title>
+        <tei:title type="main" xml:lang="en">Frankfurt confession order</tei:title>
         <tei:respStmt>
           <tei:resp key="trc">AI-assisted image transcription</tei:resp>
           <tei:name ref="urn:x-opensiddur:contributor:opensiddur.org/codex">Codex</tei:name>
@@ -13,7 +13,7 @@
         </tei:respStmt>
       </tei:titleStmt>
       <tei:editionStmt>
-        <tei:edition>Lower alternative band of printed page 14.</tei:edition>
+        <tei:edition>JLPTEI source witness. Per-scan acceptance and review evidence are recorded in sources/marmorstein_yom_kippur_eve/batches/.</tei:edition>
       </tei:editionStmt>
       <tei:publicationStmt>
         <tei:distributor>
@@ -27,62 +27,28 @@
       <tei:sourceDesc>
         <tei:bibl>
           <tei:ptr target="/prayerbook_for_the_eve_of_atonement-heidenheim-1965-he/index#eve_source_bibl"/>
+          <tei:biblScope unit="pages" from="14" to="14"/>
         </tei:bibl>
       </tei:sourceDesc>
     </tei:fileDesc>
   </tei:teiHeader>
   <tei:text>
     <tei:body>
-      <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/frankfurt_penalties">
-        <j:conditional xml:id="eve_diplomatic_frankfurt_penalties_title">
-          <tei:fs type="opensiddur:variant">
-            <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/eve/minchah/as_printed">
-              <tei:binary value="true"/>
-            </tei:f>
-          </tei:fs>
-        </j:conditional>
-        <tei:p xml:id="frankfurt_penalties_title">
-          <tei:note type="instruction" xml:lang="de-Hebr"><tei:milestone unit="rubric" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/frankfurt_penalties_title"/>אין פֿפֿד״מ אונד מעהרערען געמיינדען ווירד נאַך דיעזער אָרדנונג געבעטעט.<tei:milestone unit="rubric"/></tei:note>
-        </tei:p>
-        <j:endConditional target="#eve_diplomatic_frankfurt_penalties_title"/>
+      <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/frankfurt_penalties" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n25.jpg">
+        <tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n25.jpg" n="14"/>
+        <tei:p><j:conditional xml:id="frankfurt_penalties_segment_0"><j:all><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/eve/minchah/as_printed"><tei:binary value="true"/></tei:f></tei:fs></j:all></j:conditional><tei:note type="instruction" xml:lang="de-Hebr">אין פֿפֿד״מ אונד מעהרערען געמיינדען ווירד נאַך דיעזער אָרדנונג געבעטעט.</tei:note> <j:endConditional target="#frankfurt_penalties_segment_0"/></tei:p>
         <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/frankfurt_penalties_1"/>
-        <tei:p xml:id="frankfurt_penalties_1">וְעַל חֲטָאִים שֶׁאָֽנוּ חַיָּבִים עֲלֵיהֶם אָשָׁם:</tei:p>
-        <tei:milestone unit="stanza"/>
+        <tei:p><tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n25.jpg" n="14"/>וְעַל חֲטָאִים שֶׁאָֽנוּ חַיָּבִים עֲלֵיהֶם אָשָׁם: </tei:p>
         <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/frankfurt_penalties_2"/>
-        <tei:p xml:id="frankfurt_penalties_2">וְעַל חֲטָאִים שֶׁאָֽנוּ חַיָּבִים עֲלֵיהֶם אָשָׁם תָּלוּי:</tei:p>
-        <tei:milestone unit="stanza"/>
+        <tei:p><tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n25.jpg" n="14"/>וְעַל חֲטָאִים שֶׁאָֽנוּ חַיָּבִים עֲלֵיהֶם אָשָׁם תָּלוּי: </tei:p>
         <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/frankfurt_penalties_3"/>
-        <tei:p xml:id="frankfurt_penalties_3">וְעַל חֲטָאִים שֶׁאָֽנוּ חַיָּבִים עֲלֵיהֶם כָּרֵת:</tei:p>
-        <tei:milestone unit="stanza"/>
+        <tei:p><tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n25.jpg" n="14"/>וְעַל חֲטָאִים שֶׁאָֽנוּ חַיָּבִים עֲלֵיהֶם כָּרֵת: </tei:p>
         <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/frankfurt_penalties_4"/>
-        <tei:p xml:id="frankfurt_penalties_4">וְעַל חֲטָאִים שֶׁאָֽנוּ חַיָּבִים עֲלֵיהֶם מִיתָה בִּידֵי שָׁמָֽיִם:</tei:p>
-        <tei:milestone unit="stanza"/>
+        <tei:p><tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n25.jpg" n="14"/>וְעַל חֲטָאִים שֶׁאָֽנוּ חַיָּבִים עֲלֵיהֶם מִיתָה בִּידֵי שָׁמָֽיִם: </tei:p>
         <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/frankfurt_penalties_5"/>
-        <tei:p xml:id="frankfurt_penalties_5">וְעַל חֲטָאִים שֶׁאָֽנוּ חַיָּבִים עֲלֵיהֶם מַלְקוּת אַרְבָּעִים:</tei:p>
-        <tei:milestone unit="stanza"/>
-        <tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/frankfurt_penalties_6"/>
-        <tei:p xml:id="frankfurt_penalties_6">וְעַל חֲטָאִים שֶׁאָֽנוּ חַיָּבִים עֲלֵיהֶם מַכַּת מַרְדּוּת:</tei:p>
-        <tei:milestone unit="stanza"/>
-        <j:conditional xml:id="eve_diplomatic_frankfurt_penalties_7">
-          <tei:fs type="opensiddur:variant">
-            <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/eve/minchah/as_printed">
-              <tei:binary value="true"/>
-            </tei:f>
-          </tei:fs>
-        </j:conditional>
-        <tei:p xml:id="frankfurt_penalties_7">
-          <tei:note type="instruction" xml:lang="he"><tei:milestone unit="rubric" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/minchah/frankfurt_penalties_7"/>ועל כלם וכו׳.<tei:milestone unit="rubric"/></tei:note>
-        </tei:p>
-        <j:endConditional target="#eve_diplomatic_frankfurt_penalties_7"/>
-        <j:conditional xml:id="eve_expanded_frankfurt_penalties_7">
-          <tei:fs type="opensiddur:variant">
-            <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/eve/minchah/as_printed">
-              <tei:binary value="false"/>
-            </tei:f>
-          </tei:fs>
-        </j:conditional>
-        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_chet/refrain@prayerbook_for_the_eve_of_atonement-heidenheim-1965-he"/>
-        <j:endConditional target="#eve_expanded_frankfurt_penalties_7"/>
+        <tei:p><tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n25.jpg" n="14"/>וְעַל חֲטָאִים שֶׁאָֽנוּ חַיָּבִים עֲלֵיהֶם מַלְקוּת אַרְבָּעִים: </tei:p>
+        <tei:p><tei:milestone unit="stanza" corresp="urn:x-opensiddur:text:prayer:al_chet/frankfurt_penalties_6"/><tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n25.jpg" n="14"/>וְעַל חֲטָאִים שֶׁאָֽנוּ חַיָּבִים עֲלֵיהֶם מַכַּת מַרְדּוּת: </tei:p>
+        <tei:p><j:conditional xml:id="frankfurt_penalties_segment_7"><j:all><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/eve/minchah/as_printed"><tei:binary value="true"/></tei:f></tei:fs></j:all></j:conditional><tei:note type="instruction" xml:lang="he">ועל כלם וכו׳.</tei:note> <j:endConditional target="#frankfurt_penalties_segment_7"/><j:conditional xml:id="frankfurt_penalties_segment_8"><j:all><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/eve/minchah/as_printed"><tei:binary value="false"/></tei:f></tei:fs></j:all></j:conditional><tei:milestone unit="stanza"/><j:transclude type="inline" target="urn:x-opensiddur:text:prayer:al_chet/refrain@prayerbook_for_the_eve_of_atonement-heidenheim-1965-he"/> <j:endConditional target="#frankfurt_penalties_segment_8"/></tei:p>
       </tei:div>
     </tei:body>
   </tei:text>
