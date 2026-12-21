@@ -291,11 +291,21 @@
         </tei:div>
         <tei:div>
           <tei:note type="instruction" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-kipur-jenny-marmorstein-1965/page/n73.jpg">פותחים החלון.</tei:note>
-          <tei:note type="description" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-kipur-jenny-marmorstein-1965/page/n73.jpg" corresp="urn:x-opensiddur:instruction:role/reader_and_congregation"><tei:choice><tei:abbr>חו״ק</tei:abbr><tei:expan>חזן וקהל</tei:expan></tei:choice></tei:note>
+          <tei:note type="description" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-kipur-jenny-marmorstein-1965/page/n73.jpg" corresp="urn:x-opensiddur:instruction:role/reader_and_congregation">
+            <tei:choice>
+              <tei:abbr>חו״ק</tei:abbr>
+              <tei:expan>חזן וקהל</tei:expan>
+            </tei:choice>
+          </tei:note>
           <j:transclude type="external" target="urn:x-opensiddur:text:poem:qadosh_addir_baaliyyato/barukh_shem@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
         </tei:div>
         <tei:div>
-          <tei:note type="description" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-kipur-jenny-marmorstein-1965/page/n73.jpg" corresp="urn:x-opensiddur:instruction:role/reader_and_congregation"><tei:choice><tei:abbr>קו״ח</tei:abbr><tei:expan>קהל וחזן</tei:expan></tei:choice></tei:note>
+          <tei:note type="description" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-kipur-jenny-marmorstein-1965/page/n73.jpg" corresp="urn:x-opensiddur:instruction:role/reader_and_congregation">
+            <tei:choice>
+              <tei:abbr>קו״ח</tei:abbr>
+              <tei:expan>קהל וחזן</tei:expan>
+            </tei:choice>
+          </tei:note>
           <j:transclude type="external" target="urn:x-opensiddur:text:poem:qadosh_addir_baaliyyato/malkhuto@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
         </tei:div>
         <tei:div>
@@ -569,29 +579,117 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushat_hashem/attah_qadosh@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
           </tei:div>
           <tei:div>
-            <j:declare xml:id="reprise_uvekhen_pachdekha_initial_printing_1"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_uvekhen_pachdekha/initial"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_uvekhen_pachdekha/repetition"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uvekhen_ten_pachdekha@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
-          <j:endDeclare target="#reprise_uvekhen_pachdekha_initial_printing_1"/></tei:div>
+            <j:declare xml:id="reprise_uvekhen_pachdekha_initial_printing_1">
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_uvekhen_pachdekha/initial">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_uvekhen_pachdekha/repetition">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+            </j:declare>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uvekhen_ten_pachdekha@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <j:endDeclare target="#reprise_uvekhen_pachdekha_initial_printing_1"/>
+          </tei:div>
           <tei:div>
-            <j:declare xml:id="reprise_uvekhen_kavod_initial_printing_1"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_uvekhen_kavod/initial"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_uvekhen_kavod/repetition"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uvekhen_ten_kavod@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
-          <j:endDeclare target="#reprise_uvekhen_kavod_initial_printing_1"/></tei:div>
+            <j:declare xml:id="reprise_uvekhen_kavod_initial_printing_1">
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_uvekhen_kavod/initial">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_uvekhen_kavod/repetition">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+            </j:declare>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uvekhen_ten_kavod@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <j:endDeclare target="#reprise_uvekhen_kavod_initial_printing_1"/>
+          </tei:div>
           <tei:div>
-            <j:declare xml:id="reprise_uvekhen_tzaddiqim_initial_printing_1"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_uvekhen_tzaddiqim/initial"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_uvekhen_tzaddiqim/repetition"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uvekhen_tzaddiqim@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
-          <j:endDeclare target="#reprise_uvekhen_tzaddiqim_initial_printing_1"/></tei:div>
+            <j:declare xml:id="reprise_uvekhen_tzaddiqim_initial_printing_1">
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_uvekhen_tzaddiqim/initial">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_uvekhen_tzaddiqim/repetition">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+            </j:declare>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/uvekhen_tzaddiqim@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <j:endDeclare target="#reprise_uvekhen_tzaddiqim_initial_printing_1"/>
+          </tei:div>
           <tei:div>
-            <j:declare xml:id="reprise_vetimlokh_initial_printing_1"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_vetimlokh/initial"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_vetimlokh/repetition"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/vetimlokh_attah_hashem@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
-          <j:endDeclare target="#reprise_vetimlokh_initial_printing_1"/></tei:div>
+            <j:declare xml:id="reprise_vetimlokh_initial_printing_1">
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_vetimlokh/initial">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_vetimlokh/repetition">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+            </j:declare>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/vetimlokh_attah_hashem@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <j:endDeclare target="#reprise_vetimlokh_initial_printing_1"/>
+          </tei:div>
           <tei:div>
-            <j:declare xml:id="reprise_qadosh_attah_initial_printing_1"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_qadosh_attah/initial"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_qadosh_attah/repetition"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushat_hashem/hamelekh_haqadosh@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
-          <j:endDeclare target="#reprise_qadosh_attah_initial_printing_1"/></tei:div>
+            <j:declare xml:id="reprise_qadosh_attah_initial_printing_1">
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_qadosh_attah/initial">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_qadosh_attah/repetition">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+            </j:declare>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/qedushat_hashem/hamelekh_haqadosh@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <j:endDeclare target="#reprise_qadosh_attah_initial_printing_1"/>
+          </tei:div>
           <tei:div>
-            <j:declare xml:id="reprise_attah_vechartanu_initial_printing_1"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_attah_vechartanu/initial"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_attah_vechartanu/repetition"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/attah_vechartanu_mikol@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
-          <j:endDeclare target="#reprise_attah_vechartanu_initial_printing_1"/></tei:div>
+            <j:declare xml:id="reprise_attah_vechartanu_initial_printing_1">
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_attah_vechartanu/initial">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_attah_vechartanu/repetition">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+            </j:declare>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/attah_vechartanu_mikol@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <j:endDeclare target="#reprise_attah_vechartanu_initial_printing_1"/>
+          </tei:div>
           <tei:div>
-            <j:declare xml:id="reprise_vattitten_lanu_initial_printing_1"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_vattitten_lanu/initial"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_vattitten_lanu/repetition"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/vattitten_lanu_hashem@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
-          <j:endDeclare target="#reprise_vattitten_lanu_initial_printing_1"/></tei:div>
+            <j:declare xml:id="reprise_vattitten_lanu_initial_printing_1">
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_vattitten_lanu/initial">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_vattitten_lanu/repetition">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+            </j:declare>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/vattitten_lanu_hashem@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <j:endDeclare target="#reprise_vattitten_lanu_initial_printing_1"/>
+          </tei:div>
           <tei:div>
-            <j:declare xml:id="reprise_yaaleh_veyavo_initial_printing_1"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_yaaleh_veyavo/initial"><tei:binary value="true"/></tei:f><tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_yaaleh_veyavo/repetition"><tei:binary value="false"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:yaaleh_veyavo@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
-          <j:endDeclare target="#reprise_yaaleh_veyavo_initial_printing_1"/></tei:div>
+            <j:declare xml:id="reprise_yaaleh_veyavo_initial_printing_1">
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_yaaleh_veyavo/initial">
+                  <tei:binary value="true"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:siddur:yom_kippur/daytime/printing/reprise_yaaleh_veyavo/repetition">
+                  <tei:binary value="false"/>
+                </tei:f>
+              </tei:fs>
+            </j:declare>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:yaaleh_veyavo@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <j:endDeclare target="#reprise_yaaleh_veyavo_initial_printing_1"/>
+          </tei:div>
           <tei:div>
             <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/mechal_laavonoteinu@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
           </tei:div>
