@@ -37,7 +37,20 @@
       <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_attah_yodea">
         <tei:div>
           <tei:pb ed="1965" facs="https://archive.org/download/mahzor-lyom-kipur-jenny-marmorstein-1965/page/n531.jpg" n="274"/>
-          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_attah_yodea/row_1"><j:declare xml:id="minchah_attah_yodea_service_rows_wording_1"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:prayer:attah_yodea/shacharit_yom_kippur"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:attah_yodea/minchah_yom_kippur"><tei:binary value="true"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:attah_yodea@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/><j:endDeclare target="#minchah_attah_yodea_service_rows_wording_1"/></tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_attah_yodea/row_1">
+            <j:declare xml:id="minchah_attah_yodea_service_rows_wording_1">
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:prayer:attah_yodea/shacharit_yom_kippur">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:attah_yodea/minchah_yom_kippur">
+                  <tei:binary value="true"/>
+                </tei:f>
+              </tei:fs>
+            </j:declare>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:attah_yodea@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <j:endDeclare target="#minchah_attah_yodea_service_rows_wording_1"/>
+          </tei:div>
         </tei:div>
       </tei:div>
     </tei:body>

@@ -36,8 +36,36 @@
     <tei:body>
       <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_veattah_yigdal">
         <tei:div>
-          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_veattah_yigdal/row_1"><tei:note type="instruction" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-kipur-jenny-marmorstein-1965/page/n523.jpg">תפלה לשליח צבור <tei:seg type="optional-page-reference" resp="urn:x-opensiddur:contributor:opensiddur.org/codex" xml:lang="de-Hebr">זיעהע זייטע <tei:ref type="page" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/musaf/opening/reader_preparation@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/></tei:seg>.</tei:note><tei:note type="instruction" xml:lang="en" facs="https://archive.org/download/mahzor-lyom-kipur-jenny-marmorstein-1965/page/n523.jpg">The Reader says half Kaddish.</tei:note><j:declare xml:id="minchah_veattah_yigdal_service_rows_wording_1"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:prayer:veattah_yigdal_na/musaf_yom_kippur"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:veattah_yigdal_na/minchah_yom_kippur"><tei:binary value="true"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:veattah_yigdal_na/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/><j:endDeclare target="#minchah_veattah_yigdal_service_rows_wording_1"/></tei:div>
-          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_veattah_yigdal/row_2"><j:declare xml:id="minchah_veattah_yigdal_service_rows_wording_2"><tei:fs type="opensiddur:variant"><tei:f name="urn:x-opensiddur:condition:prayer:veattah_yigdal_na/musaf_yom_kippur"><tei:binary value="false"/></tei:f><tei:f name="urn:x-opensiddur:condition:prayer:veattah_yigdal_na/minchah_yom_kippur"><tei:binary value="true"/></tei:f></tei:fs></j:declare><j:transclude type="external" target="urn:x-opensiddur:text:prayer:veattah_yigdal_na/row_2@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/><j:endDeclare target="#minchah_veattah_yigdal_service_rows_wording_2"/></tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_veattah_yigdal/row_1">
+            <tei:note type="instruction" xml:lang="he" facs="https://archive.org/download/mahzor-lyom-kipur-jenny-marmorstein-1965/page/n523.jpg">תפלה לשליח צבור <tei:seg type="optional-page-reference" resp="urn:x-opensiddur:contributor:opensiddur.org/codex" xml:lang="de-Hebr">זיעהע זייטע <tei:ref type="page" target="urn:x-opensiddur:text:siddur:yom_kippur/daytime/musaf/opening/reader_preparation@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/></tei:seg>.</tei:note>
+            <tei:note type="instruction" xml:lang="en" facs="https://archive.org/download/mahzor-lyom-kipur-jenny-marmorstein-1965/page/n523.jpg">The Reader says half Kaddish.</tei:note>
+            <j:declare xml:id="minchah_veattah_yigdal_service_rows_wording_1">
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:prayer:veattah_yigdal_na/musaf_yom_kippur">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:veattah_yigdal_na/minchah_yom_kippur">
+                  <tei:binary value="true"/>
+                </tei:f>
+              </tei:fs>
+            </j:declare>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:veattah_yigdal_na/row_1@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <j:endDeclare target="#minchah_veattah_yigdal_service_rows_wording_1"/>
+          </tei:div>
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/minchah/rows/minchah_veattah_yigdal/row_2">
+            <j:declare xml:id="minchah_veattah_yigdal_service_rows_wording_2">
+              <tei:fs type="opensiddur:variant">
+                <tei:f name="urn:x-opensiddur:condition:prayer:veattah_yigdal_na/musaf_yom_kippur">
+                  <tei:binary value="false"/>
+                </tei:f>
+                <tei:f name="urn:x-opensiddur:condition:prayer:veattah_yigdal_na/minchah_yom_kippur">
+                  <tei:binary value="true"/>
+                </tei:f>
+              </tei:fs>
+            </j:declare>
+            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:veattah_yigdal_na/row_2@prayerbook_for_the_day_of_atonement-heidenheim-1965-he"/>
+            <j:endDeclare target="#minchah_veattah_yigdal_service_rows_wording_2"/>
+          </tei:div>
         </tei:div>
       </tei:div>
     </tei:body>
