@@ -2,7 +2,7 @@
   <tei:teiHeader>
     <tei:fileDesc>
       <tei:titleStmt>
-        <tei:title type="main" xml:lang="he">אנו עזי פנים</tei:title>
+        <tei:title type="main">אנו עזי פנים</tei:title>
         <tei:respStmt>
           <tei:resp key="trc">AI-assisted image transcription</tei:resp>
           <tei:name ref="urn:x-opensiddur:contributor:opensiddur.org/codex">Codex</tei:name>
@@ -13,7 +13,7 @@
         </tei:respStmt>
       </tei:titleStmt>
       <tei:editionStmt>
-        <tei:edition>Documentary readings through printed page 62.</tei:edition>
+        <tei:edition>JLPTEI source witness. Per-scan acceptance and review evidence are recorded in sources/marmorstein_yom_kippur_eve/batches/.</tei:edition>
       </tei:editionStmt>
       <tei:publicationStmt>
         <tei:distributor>
@@ -27,6 +27,7 @@
       <tei:sourceDesc>
         <tei:bibl>
           <tei:ptr target="/prayerbook_for_the_eve_of_atonement-heidenheim-1965-he/index#eve_source_bibl"/>
+          <tei:biblScope unit="pages" from="62" to="62"/>
         </tei:bibl>
       </tei:sourceDesc>
     </tei:fileDesc>
@@ -35,35 +36,12 @@
     <tei:body>
       <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/arvit/selichot_following/anu_azzei_fanim">
         <tei:div corresp="urn:x-opensiddur:text:prayer:anu_azzei_fanim/arvit_leil_yom_kippur_selichot">
+          <tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n121.jpg" n="62" type="context"/>
           <tei:div corresp="urn:x-opensiddur:text:prayer:anu_azzei_fanim/arvit_leil_yom_kippur_selichot/frankfurt">
-            <j:conditional xml:id="anu_azzei_fanim_frankfurt">
-              <tei:fs type="opensiddur:rite">
-                <tei:f name="frankfurt_am_main">
-                  <tei:binary value="true"/>
-                </tei:f>
-              </tei:fs>
-            </j:conditional>
-            <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:anu_azzei_fanim/arvit_leil_yom_kippur_selichot/frankfurt/frankfurt_direction"/>
-            <tei:p xml:id="eve_anu_azzei_fanim_frankfurt_frankfurt_direction">
-              <tei:note type="instruction" xml:lang="en">
-                <tei:seg type="optional-page-reference">In Frankfurt a. M. <tei:foreign xml:lang="he">אנא תבא לפניך</tei:foreign>, page <tei:ref type="page" target="urn:x-opensiddur:text:siddur:yom_kippur/eve/arvit/confession/ana_tavo@prayerbook_for_the_eve_of_atonement-heidenheim-1965-he"/>, is now said.</tei:seg>
-              </tei:note>
-            </tei:p>
-            <tei:milestone unit="prayer-part"/>
-            <j:endConditional target="#anu_azzei_fanim_frankfurt"/>
+            <tei:p><j:conditional xml:id="evening_anu_azzei_fanim_segment_0"><j:all><tei:fs type="opensiddur:rite"><tei:f name="frankfurt_am_main"><tei:binary value="true"/></tei:f></tei:fs></j:all></j:conditional><tei:note type="instruction" xml:lang="en"><tei:seg type="optional-page-reference">In Frankfurt a. M. <tei:foreign xml:lang="he">אנא תבא לפניך</tei:foreign>, page <tei:ref type="page" target="urn:x-opensiddur:text:siddur:yom_kippur/eve/arvit/confession/ana_tavo@prayerbook_for_the_eve_of_atonement-heidenheim-1965-he"/>, is now said.</tei:seg></tei:note><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:anu_azzei_fanim/arvit_leil_yom_kippur_selichot/frankfurt/frankfurt_direction"/><tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n121.jpg" n="62" type="context"/> <tei:milestone unit="prayer-part"/><j:endConditional target="#evening_anu_azzei_fanim_segment_0"/></tei:p>
           </tei:div>
           <tei:div corresp="urn:x-opensiddur:text:prayer:anu_azzei_fanim/arvit_leil_yom_kippur_selichot/customary">
-            <j:conditional xml:id="anu_azzei_fanim_customary">
-              <tei:fs type="opensiddur:rite">
-                <tei:f name="frankfurt_am_main">
-                  <tei:binary value="false"/>
-                </tei:f>
-              </tei:fs>
-            </j:conditional>
-            <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:anu_azzei_fanim/arvit_leil_yom_kippur_selichot/customary/ordinary_response"/>
-            <tei:p xml:id="eve_anu_azzei_fanim_customary_ordinary_response">אָֽנוּ עַזֵּי פָּנִים וְאַתָּה רַחוּם וְחַנּוּן. אָֽנוּ קְשֵׁי עֹֽרֶף וְאַתָּה אֶֽרֶךְ אַפַּֽיִם. אָֽנוּ מְלֵאֵי עָוֹן וְאַתָּה מָלֵא רַחֲמִים. אָֽנוּ יָמֵֽינוּ כְּצֵל עוֹבֵר, וְאַתָּה הוּא וּשְׁנוֹתֶֽיךָ לֹא יִתָּֽמּוּ:</tei:p>
-            <tei:milestone unit="prayer-part"/>
-            <j:endConditional target="#anu_azzei_fanim_customary"/>
+            <tei:p><j:conditional xml:id="evening_anu_azzei_fanim_segment_1"><j:all><tei:fs type="opensiddur:rite"><tei:f name="frankfurt_am_main"><tei:binary value="false"/></tei:f></tei:fs></j:all></j:conditional><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:anu_azzei_fanim/arvit_leil_yom_kippur_selichot/customary/ordinary_response"/><tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n121.jpg" n="62" type="context"/>אָֽנוּ עַזֵּי פָּנִים וְאַתָּה רַחוּם וְחַנּוּן. אָֽנוּ קְשֵׁי עֹֽרֶף וְאַתָּה אֶֽרֶךְ אַפַּֽיִם. אָֽנוּ מְלֵאֵי עָוֹן וְאַתָּה מָלֵא רַחֲמִים. אָֽנוּ יָמֵֽינוּ כְּצֵל עוֹבֵר, וְאַתָּה הוּא וּשְׁנוֹתֶֽיךָ לֹא יִתָּֽמּוּ: <tei:milestone unit="prayer-part"/><j:endConditional target="#evening_anu_azzei_fanim_segment_1"/></tei:p>
           </tei:div>
         </tei:div>
       </tei:div>
