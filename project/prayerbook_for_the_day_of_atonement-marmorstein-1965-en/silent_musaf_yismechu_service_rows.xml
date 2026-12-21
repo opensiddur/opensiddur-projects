@@ -35,26 +35,28 @@
   <tei:text>
     <tei:body>
       <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/musaf/opening/rows/silent_musaf_yismechu">
+        <j:conditional xml:id="silent_musaf_yismechu_service_rows_condition">
+          <j:all>
+            <tei:fs type="opensiddur:holiday-aggregate">
+              <tei:f name="shabbat">
+                <tei:binary value="true"/>
+              </tei:f>
+            </tei:fs>
+          </j:all>
+        </j:conditional>
+        <tei:pb ed="1965" facs="https://archive.org/download/mahzor-lyom-kipur-jenny-marmorstein-1965/page/n332.jpg" n="168"/>
         <tei:div>
-          <j:conditional xml:id="documentary_row_silent_musaf_yismechu_condition">
-            <j:all>
-              <tei:fs type="opensiddur:holiday-aggregate">
-                <tei:f name="shabbat">
-                  <tei:binary value="true"/>
-                </tei:f>
-              </tei:fs>
-            </j:all>
-          </j:conditional>
-          <tei:pb ed="1965" facs="https://archive.org/download/mahzor-lyom-kipur-jenny-marmorstein-1965/page/n332.jpg" n="168"/>
-          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/musaf/opening/rows/silent_musaf_yismechu/row_1"><tei:div corresp="urn:x-opensiddur:text:prayer:amidah/yismechu_vemalkhutekha/row_1">
-            <tei:p><tei:milestone unit="prayer-part"/><tei:pb ed="1965" facs="https://archive.org/download/mahzor-lyom-kipur-jenny-marmorstein-1965/page/n332.jpg" n="168"/><tei:seg type="prayer">Let those who observe the Sabbath and call it a delight, the
+          <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/daytime/musaf/opening/rows/silent_musaf_yismechu/row_1">
+            <tei:div corresp="urn:x-opensiddur:text:prayer:amidah/yismechu_vemalkhutekha/row_1">
+              <tei:p>Let those who observe the Sabbath and call it a delight, the
 people who sanctify the seventh day, rejoice in Thy Kingdom. Let them
 all be satisfied and find delight out of Thine abundance. Thou hast
 favoured the seventh day and sanctified it, the most precious of days
-hast Thou called it, a reminder of the work of creation.</tei:seg> <tei:milestone unit="prayer-part"/></tei:p>
-          </tei:div></tei:div>
-          <j:endConditional target="#documentary_row_silent_musaf_yismechu_condition"/>
+hast Thou called it, a reminder of the work of creation.  </tei:p>
+            </tei:div>
+          </tei:div>
         </tei:div>
+        <j:endConditional target="#silent_musaf_yismechu_service_rows_condition"/>
       </tei:div>
     </tei:body>
   </tei:text>
