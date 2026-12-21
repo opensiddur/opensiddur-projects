@@ -2,7 +2,7 @@
   <tei:teiHeader>
     <tei:fileDesc>
       <tei:titleStmt>
-        <tei:title type="main" xml:lang="en">Vayekhulu and Me’ein Sheva</tei:title>
+        <tei:title type="main">Vayekhulu and Me’ein Sheva</tei:title>
         <tei:respStmt>
           <tei:resp key="trc">AI-assisted image transcription</tei:resp>
           <tei:name ref="urn:x-opensiddur:contributor:opensiddur.org/codex">Codex</tei:name>
@@ -13,7 +13,7 @@
         </tei:respStmt>
       </tei:titleStmt>
       <tei:editionStmt>
-        <tei:edition>Adjudicated documentary evening source readings.</tei:edition>
+        <tei:edition>JLPTEI source witness. Per-scan acceptance and review evidence are recorded in sources/marmorstein_yom_kippur_eve/batches/.</tei:edition>
       </tei:editionStmt>
       <tei:publicationStmt>
         <tei:distributor>
@@ -27,6 +27,7 @@
       <tei:sourceDesc>
         <tei:bibl>
           <tei:ptr target="/prayerbook_for_the_eve_of_atonement-marmorstein-1965-en/index#eve_source_bibl"/>
+          <tei:biblScope unit="pages" from="33" to="33"/>
         </tei:bibl>
       </tei:sourceDesc>
     </tei:fileDesc>
@@ -34,35 +35,11 @@
   <tei:text>
     <tei:body>
       <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/arvit/shabbat_conclusion">
-        <j:conditional xml:id="eve_arvit_vayekhulu_choice">
-          <tei:note type="instruction" xml:lang="en">On the Sabbath</tei:note>
-          <tei:fs type="opensiddur:holiday-aggregate">
-            <tei:f name="shabbat">
-              <tei:binary value="true"/>
-            </tei:f>
-          </tei:fs>
-        </j:conditional>
-        <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:vayekhulu/arvit_leil_yom_kippur"/>
-        <tei:p xml:id="eve_arvit_vayekhulu">
-          <tei:seg type="prayer" source="urn:x-opensiddur:text:prayer:kiddush/vayekhulu"><tei:milestone unit="chapter" corresp="urn:x-opensiddur:text:prayer:vayekhulu/arvit_leil_yom_kippur/quotation/genesis/2"/><tei:milestone unit="verse" corresp="urn:x-opensiddur:text:prayer:vayekhulu/arvit_leil_yom_kippur/quotation/genesis/2/1"/><tei:seg type="quotation" source="urn:x-opensiddur:text:bible:genesis/2/1">The heavens and the earth were completed and all their hosts.</tei:seg><tei:milestone unit="verse"/> <tei:milestone unit="verse" corresp="urn:x-opensiddur:text:prayer:vayekhulu/arvit_leil_yom_kippur/quotation/genesis/2/2"/><tei:seg type="quotation" source="urn:x-opensiddur:text:bible:genesis/2/2"><j:divineName>God</j:divineName> completed by the seventh day His work that He had done and on the seventh day He ceased from all His work which He had done.</tei:seg><tei:milestone unit="verse"/> <tei:milestone unit="verse" corresp="urn:x-opensiddur:text:prayer:vayekhulu/arvit_leil_yom_kippur/quotation/genesis/2/3"/><tei:seg type="quotation" source="urn:x-opensiddur:text:bible:genesis/2/3">And <j:divineName>God</j:divineName> blessed the seventh day and sanctified it, for on it did He cease from all His work which <j:divineName>God</j:divineName> as Creator had done.</tei:seg><tei:milestone unit="verse"/><tei:milestone unit="chapter"/></tei:seg>
-        </tei:p>
-        <tei:milestone unit="prayer-part"/>
-        <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:meein_sheva/arvit_leil_yom_kippur/me_ein_sheva_open"/>
-        <tei:p xml:id="eve_arvit_me_ein_sheva_open">
-          <tei:seg type="prayer" source="urn:x-opensiddur:text:prayer:amidah/birkat_petichah_lemeein_sheva">Blessed art Thou O <j:divineName>Lord</j:divineName> our <j:divineName>God</j:divineName> and <j:divineName>God</j:divineName> of our fathers, <j:divineName>God</j:divineName> of Abraham, <j:divineName>God</j:divineName> of Isaac and <j:divineName>God</j:divineName> of Jacob, great, mighty and awe-inspiring <j:divineName>God</j:divineName>, supreme <j:divineName>God</j:divineName>, owner of heavens and earth.</tei:seg>
-        </tei:p>
-        <tei:milestone unit="prayer-part"/>
-        <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:meein_sheva/arvit_leil_yom_kippur/magen_avot"/>
-        <tei:p xml:id="eve_arvit_magen_avot">
-          <tei:seg type="prayer" source="urn:x-opensiddur:text:prayer:amidah/magen_avot">Shield of the fathers through His word, reviver of the dead through His speech, the holy King whom none resembles who gives rest to His people on the day of His holy Sabbath, for He delighted in them to give them rest. Before Him we serve in fear and awe and we constantly give thanks to His Name every day with appropriate blessings. He is <j:divineName>God</j:divineName> of thanks, <j:divineName>Lord</j:divineName> of peace, who sanctifies the Sabbath, blesses the seventh day and grants peace in sanctity to the people on whom delight has been poured, in memory of the work of creation.</tei:seg>
-        </tei:p>
-        <tei:milestone unit="prayer-part"/>
-        <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:meein_sheva/arvit_leil_yom_kippur/me_ein_sheva_retzeh"/>
-        <tei:p xml:id="eve_arvit_me_ein_sheva_retzeh">
-          <tei:seg type="prayer" source="urn:x-opensiddur:text:prayer:meein_sheva/retzeh">Our <j:divineName>God</j:divineName> and <j:divineName>God</j:divineName> of our fathers take pleasure in our rest. Sanctify us through Thy commandments and grant our portion in Thy Torah, satisfy us with Thy goodness and gladden us with Thy help and purify our heart to serve Thee in truth. And grant us, O <j:divineName>Lord</j:divineName> our <j:divineName>God</j:divineName>, in love and favour Thy holy Sabbath so that Israel, who sanctifies Thy Name, may rest on it. Blessed art Thou, O <j:divineName>Lord</j:divineName>, who sanctifies the Sabbath.</tei:seg>
-        </tei:p>
-        <tei:milestone unit="prayer-part"/>
-        <j:endConditional target="#eve_arvit_vayekhulu_choice"/>
+        <tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n64.jpg" n="33" type="context"/>
+        <tei:p><j:conditional xml:id="evening_shabbat_conclusion_segment_0"><tei:note type="instruction" xml:lang="en">On the Sabbath</tei:note><j:all><tei:fs type="opensiddur:holiday-aggregate"><tei:f name="shabbat"><tei:binary value="true"/></tei:f></tei:fs></j:all></j:conditional><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:vayekhulu/arvit_leil_yom_kippur"/><tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n64.jpg" n="33" type="context"/><tei:milestone unit="chapter" n="2" corresp="urn:x-opensiddur:text:prayer:vayekhulu/arvit_leil_yom_kippur/quotation/genesis/2"/><tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n64.jpg" n="33" type="context"/><tei:milestone unit="verse" n="1" corresp="urn:x-opensiddur:text:prayer:vayekhulu/arvit_leil_yom_kippur/quotation/genesis/2/1"/><tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n64.jpg" n="33" type="context"/><tei:seg source="urn:x-opensiddur:text:bible:genesis/2/1" type="quotation">The heavens and the earth were completed and all their hosts.</tei:seg><tei:milestone unit="verse"/> <tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n64.jpg" n="33" type="context"/><tei:milestone unit="verse" n="2" corresp="urn:x-opensiddur:text:prayer:vayekhulu/arvit_leil_yom_kippur/quotation/genesis/2/2"/><tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n64.jpg" n="33" type="context"/><tei:seg source="urn:x-opensiddur:text:bible:genesis/2/2" type="quotation"><j:divineName>God</j:divineName> completed by the seventh day His work that He had done and on the seventh day He ceased from all His work which He had done.</tei:seg><tei:milestone unit="verse"/> <tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n64.jpg" n="33" type="context"/><tei:milestone unit="verse" n="3" corresp="urn:x-opensiddur:text:prayer:vayekhulu/arvit_leil_yom_kippur/quotation/genesis/2/3"/><tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n64.jpg" n="33" type="context"/><tei:seg source="urn:x-opensiddur:text:bible:genesis/2/3" type="quotation">And <j:divineName>God</j:divineName> blessed the seventh day and sanctified it, for on it did He cease from all His work which <j:divineName>God</j:divineName> as Creator had done.</tei:seg><tei:milestone unit="verse"/><tei:milestone unit="chapter"/> <tei:milestone unit="prayer-part"/><j:endConditional target="#evening_shabbat_conclusion_segment_0"/></tei:p>
+        <tei:p><j:conditional xml:id="evening_shabbat_conclusion_segment_3"><j:all><tei:fs type="opensiddur:holiday-aggregate"><tei:f name="shabbat"><tei:binary value="true"/></tei:f></tei:fs></j:all></j:conditional><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:meein_sheva/arvit_leil_yom_kippur/me_ein_sheva_open"/><tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n64.jpg" n="33" type="context"/><tei:seg source="urn:x-opensiddur:text:prayer:amidah/birkat_petichah_lemeein_sheva" type="prayer">Blessed art Thou O <j:divineName>Lord</j:divineName> our <j:divineName>God</j:divineName> and <j:divineName>God</j:divineName> of our fathers, <j:divineName>God</j:divineName> of Abraham, <j:divineName>God</j:divineName> of Isaac and <j:divineName>God</j:divineName> of Jacob, great, mighty and awe-inspiring <j:divineName>God</j:divineName>, supreme <j:divineName>God</j:divineName>, owner of heavens and earth.</tei:seg> <tei:milestone unit="prayer-part"/><j:endConditional target="#evening_shabbat_conclusion_segment_3"/></tei:p>
+        <tei:p><j:conditional xml:id="evening_shabbat_conclusion_segment_4"><j:all><tei:fs type="opensiddur:holiday-aggregate"><tei:f name="shabbat"><tei:binary value="true"/></tei:f></tei:fs></j:all></j:conditional><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:meein_sheva/arvit_leil_yom_kippur/magen_avot"/><tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n64.jpg" n="33" type="context"/><tei:seg source="urn:x-opensiddur:text:prayer:amidah/magen_avot" type="prayer">Shield of the fathers through His word, reviver of the dead through His speech, the holy King whom none resembles who gives rest to His people on the day of His holy Sabbath, for He delighted in them to give them rest. Before Him we serve in fear and awe and we constantly give thanks to His Name every day with appropriate blessings. He is <j:divineName>God</j:divineName> of thanks, <j:divineName>Lord</j:divineName> of peace, who sanctifies the Sabbath, blesses the seventh day and grants peace in sanctity to the people on whom delight has been poured, in memory of the work of creation.</tei:seg> <tei:milestone unit="prayer-part"/><j:endConditional target="#evening_shabbat_conclusion_segment_4"/></tei:p>
+        <tei:p><j:conditional xml:id="evening_shabbat_conclusion_segment_5"><j:all><tei:fs type="opensiddur:holiday-aggregate"><tei:f name="shabbat"><tei:binary value="true"/></tei:f></tei:fs></j:all></j:conditional><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:prayer:meein_sheva/arvit_leil_yom_kippur/me_ein_sheva_retzeh"/><tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n64.jpg" n="33" type="context"/><tei:seg source="urn:x-opensiddur:text:prayer:meein_sheva/retzeh" type="prayer">Our <j:divineName>God</j:divineName> and <j:divineName>God</j:divineName> of our fathers take pleasure in our rest. Sanctify us through Thy commandments and grant our portion in Thy Torah, satisfy us with Thy goodness and gladden us with Thy help and purify our heart to serve Thee in truth. And grant us, O <j:divineName>Lord</j:divineName> our <j:divineName>God</j:divineName>, in love and favour Thy holy Sabbath so that Israel, who sanctifies Thy Name, may rest on it. Blessed art Thou, O <j:divineName>Lord</j:divineName>, who sanctifies the Sabbath.</tei:seg> <tei:milestone unit="prayer-part"/><j:endConditional target="#evening_shabbat_conclusion_segment_5"/></tei:p>
       </tei:div>
     </tei:body>
   </tei:text>

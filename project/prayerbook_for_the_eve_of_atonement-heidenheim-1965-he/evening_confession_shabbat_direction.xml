@@ -2,7 +2,7 @@
   <tei:teiHeader>
     <tei:fileDesc>
       <tei:titleStmt>
-        <tei:title type="main" xml:lang="he">בשבת מדלגים</tei:title>
+        <tei:title type="main">בשבת מדלגים</tei:title>
         <tei:respStmt>
           <tei:resp key="trc">AI-assisted image transcription</tei:resp>
           <tei:name ref="urn:x-opensiddur:contributor:opensiddur.org/codex">Codex</tei:name>
@@ -13,7 +13,7 @@
         </tei:respStmt>
       </tei:titleStmt>
       <tei:editionStmt>
-        <tei:edition>Adjudicated documentary readings of printed pages 63–76.</tei:edition>
+        <tei:edition>JLPTEI source witness. Per-scan acceptance and review evidence are recorded in sources/marmorstein_yom_kippur_eve/batches/.</tei:edition>
       </tei:editionStmt>
       <tei:publicationStmt>
         <tei:distributor>
@@ -27,6 +27,7 @@
       <tei:sourceDesc>
         <tei:bibl>
           <tei:ptr target="/prayerbook_for_the_eve_of_atonement-heidenheim-1965-he/index#eve_source_bibl"/>
+          <tei:biblScope unit="pages" from="71" to="71"/>
         </tei:bibl>
       </tei:sourceDesc>
     </tei:fileDesc>
@@ -34,11 +35,8 @@
   <tei:text>
     <tei:body>
       <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/arvit/confession/shabbat_direction">
-        <tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/arvit/confession/shabbat_direction/continue_to_kaddish"/>
-        <tei:p xml:id="eve_confession_shabbat_direction_continue_to_kaddish">
-          <tei:note type="instruction" xml:lang="en">On the Sabbath, the following passages are omitted and the reader continues with the whole Kaddish<tei:seg type="optional-page-reference"> (page <tei:ref type="page" target="urn:x-opensiddur:text:siddur:yom_kippur/eve/arvit/ending/kaddish_titkabbal@prayerbook_for_the_eve_of_atonement-heidenheim-1965-he"/>)</tei:seg>.</tei:note>
-        </tei:p>
-        <tei:milestone unit="prayer-part"/>
+        <tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n139.jpg" n="71" type="context"/>
+        <tei:p><tei:note type="instruction" xml:lang="en">On the Sabbath, the following passages are omitted and the reader continues with the whole Kaddish<tei:seg type="optional-page-reference"> (page <tei:ref type="page" target="urn:x-opensiddur:text:siddur:yom_kippur/eve/arvit/ending/kaddish_titkabbal@prayerbook_for_the_eve_of_atonement-heidenheim-1965-he"/>)</tei:seg>.</tei:note><tei:milestone unit="prayer-part" corresp="urn:x-opensiddur:text:siddur:yom_kippur/eve/arvit/confession/shabbat_direction/continue_to_kaddish"/><tei:pb ed="1965" facs="https://archive.org/download/mahzor-larvit-yom-kipur-jenny-marmorstein-1965/page/n139.jpg" n="71" type="context"/> <tei:milestone unit="prayer-part"/></tei:p>
       </tei:div>
     </tei:body>
   </tei:text>
