@@ -26,6 +26,7 @@ Birnbaum's siddur, Hebrew facing English, with no date or place declared. Every 
 ## Expanded Yom Kippur Eve Minchah
 
 - Electronic book: [machzor_expanded-opensiddur-he-eve_of_atonement_minchah-v20261222.html](https://github.com/opensiddur/opensiddur-projects/releases/download/v20261222/machzor_expanded-opensiddur-he-eve_of_atonement_minchah-v20261222.html) (481.1 KB)
+- Printed book: [machzor_expanded-opensiddur-he-eve_of_atonement_minchah-v20261222.pdf](https://github.com/opensiddur/opensiddur-projects/releases/download/v20261222/machzor_expanded-opensiddur-he-eve_of_atonement_minchah-v20261222.pdf) (592.2 KB)
 
 ## Prayerbook for the New Year — second-day afternoon prayer
 
