@@ -1,11 +1,15 @@
 # electronic.layout, which builds the book in parts, and electronic.pwa are read from 0.10.0.
 requires_processor: ">=0.10.0"
 
-description: Expanded Ashkenazi siddur in recitation order, with silent and repeated
-  Amidah occurrences and actual Torah and haftarah readings, built in parts as it is read,
-  so that it opens on a low-memory phone or tablet (opensiddur-processor#423). Needs
-  scripts; the undated book is the same text whole. The reader selects date, location and
-  service; unresolved alternatives retain their rubrics.
+# The description is read by the book's readers: on the web apps' landing page, in the installed
+# app and in the downloads list. This variant is built in parts as it is read, so that it opens
+# on a low-memory phone or tablet (opensiddur-processor#423), and needs scripts; `undated` is
+# the same text whole.
+description: >
+  The daily, Shabbat, Rosh Ḥodesh and festival services in the Ashkenazi rite, in Hebrew with
+  English translation. Each service is written out in the order it is said, with its Torah and
+  haftarah readings. Set your location, and it shows the prayers for today, or for any day
+  you choose.
 # Only the electronic book: its reader chooses the date, place and service on the device,
 # and an undated printed siddur, every day's alternatives with their rubrics, is not wanted.
 formats:
