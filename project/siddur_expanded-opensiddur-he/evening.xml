@@ -850,7 +850,7 @@
                   </tei:fs>
                 </j:declare>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai"/>
-                <tei:div>
+                <tei:div sameAs="urn:x-opensiddur:text:prayer:amidah/avot">
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/barukh_attah"/>
                   <j:conditional xml:id="occurrence_333_occurrence_286_occurrence_281_cond_avot_aseret" type="marked">
                     <tei:note type="instruction" xml:lang="en">Between Rosh Hashanah and Yom Kippur add:</tei:note>
@@ -864,7 +864,7 @@
                   <j:endConditional target="#occurrence_333_occurrence_286_occurrence_281_cond_avot_aseret"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/magen_avraham"/>
                 </tei:div>
-                <tei:div>
+                <tei:div sameAs="urn:x-opensiddur:text:prayer:amidah/gevurot">
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
                   <j:conditional xml:id="occurrence_333_occurrence_286_occurrence_282_cond_gevurot_geshem" type="marked">
                     <tei:note type="instruction" xml:lang="en">Between Sukkoth and Pesaḥ add:</tei:note>
@@ -1034,7 +1034,7 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yerushalayim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/david"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/tefillah"/>
-                <tei:div>
+                <tei:div sameAs="urn:x-opensiddur:text:prayer:amidah/avodah">
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/retzeh"/>
                   <j:conditional xml:id="occurrence_333_occurrence_286_occurrence_283_cond_avodah_yaaleh" type="marked">
                     <tei:note type="instruction" xml:lang="en">On Rosh Ḥodesh and Ḥol ha-Mo‘ed add:</tei:note>
@@ -1055,7 +1055,7 @@
                   <j:endConditional target="#occurrence_333_occurrence_286_occurrence_283_cond_avodah_yaaleh"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/vetechezeinah"/>
                 </tei:div>
-                <tei:div>
+                <tei:div sameAs="urn:x-opensiddur:text:prayer:amidah/hodaah">
                   <j:conditional xml:id="occurrence_333_occurrence_286_occurrence_285_cond_modim_derabbanan" type="marked">
                     <j:all>
                       <tei:fs type="opensiddur:recitation">
@@ -1082,7 +1082,7 @@
                       </tei:f>
                     </tei:fs>
                   </j:conditional>
-                  <tei:div>
+                  <tei:div sameAs="urn:x-opensiddur:text:prayer:al_hanissim/chanukah">
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hanissim/chanukah/al_hanissim"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hanissim/chanukah/bimei"/>
                   </tei:div>
@@ -1489,7 +1489,7 @@
                   </tei:fs>
                 </j:none>
               </j:conditional>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:poem:asher_heni">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">אֲשֶׁר הֵנִיא</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Asher Heni</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:poem:asher_heni/1"/>
@@ -1515,7 +1515,7 @@
               </tei:div>
               <j:endConditional target="#occurrence_333_occurrence_298_festival_purim_asher_heni"/>
               <tei:note type="instruction" xml:lang="en">On Purim morning:</tei:note>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:poem:shoshannat_yaaqov">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">שׁוֹשַׁנַּת יַעֲקֹב</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Shoshanat Yaakov</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:poem:shoshannat_yaaqov/shoshannat"/>
@@ -1543,7 +1543,7 @@
             <tei:div corresp="urn:x-opensiddur:text:siddur:chanukah">
               <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">חֲנֻכָּה</tei:head>
               <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">ḤANUKKAH</tei:head>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:hadlaqat_ner_chanukah">
                 <tei:head>הַדְלָקַת נֵר שֶׁל חֲנֻכָּה</tei:head>
                 <tei:head>LIGHTING THE ḤANUKKAH LIGHTS</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hadlaqat_ner_chanukah/blessing"/>
@@ -1561,7 +1561,7 @@
                 <tei:note type="instruction" xml:lang="en">While kindling the lights from left to right:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hanerot_halalu"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:poem:maoz_tzur">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">מָעוֹז צוּר</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">MAOZ TSUR</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:poem:maoz_tzur/1"/>
@@ -1591,13 +1591,13 @@
                   </tei:f>
                 </tei:fs>
               </j:conditional>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:sefirat_haomer">
                 <tei:head>סְפִירַת הָעֹמֶר</tei:head>
                 <tei:head>COUNTING OF THE OMER</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sefirat_haomer/preparation"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sefirat_haomer/blessing"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sefirat_haomer/counting"/>
-                <tei:div>
+                <tei:div sameAs="urn:x-opensiddur:text:prayer:sefirat_haomer/after_counting">
                   <tei:note type="instruction" xml:lang="en">After the counting:</tei:note>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sefirat_haomer/harachaman"/>
                   <tei:div>
@@ -1641,7 +1641,7 @@
                 </j:all>
               </j:any>
             </j:conditional>
-            <tei:div>
+            <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah">
               <tei:head>הַקָּפוֹת לְשִׂמְחַת תּוֹרָה</tei:head>
               <tei:head>HAKKAFOTH FOR SIMḤATH TORAH</tei:head>
               <tei:note type="instruction" xml:lang="en">Responsively</tei:note>
@@ -1664,44 +1664,44 @@
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/isaiah_2_3"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/father"/>
               <tei:note type="instruction" xml:lang="en">For each of the seven Hakkafoth a different group of worshipers is invited.</tei:note>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/1">
                 <tei:head>הקפה 1</tei:head>
                 <tei:head>First Hakkafah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_1a"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_1b"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/2">
                 <tei:head>הקפה 2</tei:head>
                 <tei:head>Second Hakkafah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_2"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/3">
                 <tei:head>הקפה 3</tei:head>
                 <tei:head>Third Hakkafah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_3"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/4">
                 <tei:head>הקפה 4</tei:head>
                 <tei:head>Fourth Hakkafah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_4"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/5">
                 <tei:head>הקפה 5</tei:head>
                 <tei:head>Fifth Hakkafah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_5"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/6">
                 <tei:head>הקפה 6</tei:head>
                 <tei:head>Sixth Hakkafah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_6"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/7">
                 <tei:head>הקפה 7</tei:head>
                 <tei:head>Seventh Hakkafah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_7a"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_7b"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:poem:sisu_vesimchu">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">שישו ושמחו</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Sisu Vesimchu</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:poem:sisu_vesimchu/text"/>
@@ -2274,7 +2274,7 @@
                   </tei:fs>
                 </j:declare>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/adonai_sefatai"/>
-                <tei:div>
+                <tei:div sameAs="urn:x-opensiddur:text:prayer:amidah/avot">
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/barukh_attah"/>
                   <j:conditional xml:id="occurrence_344_occurrence_286_occurrence_281_cond_avot_aseret" type="marked">
                     <tei:note type="instruction" xml:lang="en">Between Rosh Hashanah and Yom Kippur add:</tei:note>
@@ -2288,7 +2288,7 @@
                   <j:endConditional target="#occurrence_344_occurrence_286_occurrence_281_cond_avot_aseret"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avot/magen_avraham"/>
                 </tei:div>
-                <tei:div>
+                <tei:div sameAs="urn:x-opensiddur:text:prayer:amidah/gevurot">
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/gevurot/attah_gibbor"/>
                   <j:conditional xml:id="occurrence_344_occurrence_286_occurrence_282_cond_gevurot_geshem" type="marked">
                     <tei:note type="instruction" xml:lang="en">Between Sukkoth and Pesaḥ add:</tei:note>
@@ -2458,7 +2458,7 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/yerushalayim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/david"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/tefillah"/>
-                <tei:div>
+                <tei:div sameAs="urn:x-opensiddur:text:prayer:amidah/avodah">
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/retzeh"/>
                   <j:conditional xml:id="occurrence_344_occurrence_286_occurrence_283_cond_avodah_yaaleh" type="marked">
                     <tei:note type="instruction" xml:lang="en">On Rosh Ḥodesh and Ḥol ha-Mo‘ed add:</tei:note>
@@ -2479,7 +2479,7 @@
                   <j:endConditional target="#occurrence_344_occurrence_286_occurrence_283_cond_avodah_yaaleh"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:amidah/avodah/vetechezeinah"/>
                 </tei:div>
-                <tei:div>
+                <tei:div sameAs="urn:x-opensiddur:text:prayer:amidah/hodaah">
                   <j:conditional xml:id="occurrence_344_occurrence_286_occurrence_285_cond_modim_derabbanan" type="marked">
                     <j:all>
                       <tei:fs type="opensiddur:recitation">
@@ -2506,7 +2506,7 @@
                       </tei:f>
                     </tei:fs>
                   </j:conditional>
-                  <tei:div>
+                  <tei:div sameAs="urn:x-opensiddur:text:prayer:al_hanissim/chanukah">
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hanissim/chanukah/al_hanissim"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:al_hanissim/chanukah/bimei"/>
                   </tei:div>
@@ -2889,7 +2889,7 @@
                   </tei:fs>
                 </j:none>
               </j:conditional>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:poem:asher_heni">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">אֲשֶׁר הֵנִיא</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Asher Heni</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:poem:asher_heni/1"/>
@@ -2915,7 +2915,7 @@
               </tei:div>
               <j:endConditional target="#occurrence_344_occurrence_298_festival_purim_asher_heni"/>
               <tei:note type="instruction" xml:lang="en">On Purim morning:</tei:note>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:poem:shoshannat_yaaqov">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">שׁוֹשַׁנַּת יַעֲקֹב</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Shoshanat Yaakov</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:poem:shoshannat_yaaqov/shoshannat"/>
@@ -2943,7 +2943,7 @@
             <tei:div sameAs="urn:x-opensiddur:text:siddur:chanukah">
               <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">חֲנֻכָּה</tei:head>
               <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">ḤANUKKAH</tei:head>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:hadlaqat_ner_chanukah">
                 <tei:head>הַדְלָקַת נֵר שֶׁל חֲנֻכָּה</tei:head>
                 <tei:head>LIGHTING THE ḤANUKKAH LIGHTS</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hadlaqat_ner_chanukah/blessing"/>
@@ -2961,7 +2961,7 @@
                 <tei:note type="instruction" xml:lang="en">While kindling the lights from left to right:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hanerot_halalu"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:poem:maoz_tzur">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">מָעוֹז צוּר</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">MAOZ TSUR</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:poem:maoz_tzur/1"/>
@@ -2991,13 +2991,13 @@
                   </tei:f>
                 </tei:fs>
               </j:conditional>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:sefirat_haomer">
                 <tei:head>סְפִירַת הָעֹמֶר</tei:head>
                 <tei:head>COUNTING OF THE OMER</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sefirat_haomer/preparation"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sefirat_haomer/blessing"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sefirat_haomer/counting"/>
-                <tei:div>
+                <tei:div sameAs="urn:x-opensiddur:text:prayer:sefirat_haomer/after_counting">
                   <tei:note type="instruction" xml:lang="en">After the counting:</tei:note>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sefirat_haomer/harachaman"/>
                   <tei:div>
@@ -3041,7 +3041,7 @@
                 </j:all>
               </j:any>
             </j:conditional>
-            <tei:div>
+            <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah">
               <tei:head>הַקָּפוֹת לְשִׂמְחַת תּוֹרָה</tei:head>
               <tei:head>HAKKAFOTH FOR SIMḤATH TORAH</tei:head>
               <tei:note type="instruction" xml:lang="en">Responsively</tei:note>
@@ -3064,44 +3064,44 @@
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/isaiah_2_3"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/father"/>
               <tei:note type="instruction" xml:lang="en">For each of the seven Hakkafoth a different group of worshipers is invited.</tei:note>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/1">
                 <tei:head>הקפה 1</tei:head>
                 <tei:head>First Hakkafah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_1a"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_1b"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/2">
                 <tei:head>הקפה 2</tei:head>
                 <tei:head>Second Hakkafah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_2"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/3">
                 <tei:head>הקפה 3</tei:head>
                 <tei:head>Third Hakkafah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_3"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/4">
                 <tei:head>הקפה 4</tei:head>
                 <tei:head>Fourth Hakkafah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_4"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/5">
                 <tei:head>הקפה 5</tei:head>
                 <tei:head>Fifth Hakkafah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_5"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/6">
                 <tei:head>הקפה 6</tei:head>
                 <tei:head>Sixth Hakkafah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_6"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/7">
                 <tei:head>הקפה 7</tei:head>
                 <tei:head>Seventh Hakkafah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_7a"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_7b"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:poem:sisu_vesimchu">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">שישו ושמחו</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Sisu Vesimchu</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:poem:sisu_vesimchu/text"/>
@@ -4112,7 +4112,7 @@
                   </tei:fs>
                 </j:none>
               </j:conditional>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:poem:asher_heni">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">אֲשֶׁר הֵנִיא</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Asher Heni</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:poem:asher_heni/1"/>
@@ -4138,7 +4138,7 @@
               </tei:div>
               <j:endConditional target="#occurrence_350_occurrence_298_festival_purim_asher_heni"/>
               <tei:note type="instruction" xml:lang="en">On Purim morning:</tei:note>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:poem:shoshannat_yaaqov">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">שׁוֹשַׁנַּת יַעֲקֹב</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Shoshanat Yaakov</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:poem:shoshannat_yaaqov/shoshannat"/>
@@ -4166,7 +4166,7 @@
             <tei:div sameAs="urn:x-opensiddur:text:siddur:chanukah">
               <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">חֲנֻכָּה</tei:head>
               <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">ḤANUKKAH</tei:head>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:hadlaqat_ner_chanukah">
                 <tei:head>הַדְלָקַת נֵר שֶׁל חֲנֻכָּה</tei:head>
                 <tei:head>LIGHTING THE ḤANUKKAH LIGHTS</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hadlaqat_ner_chanukah/blessing"/>
@@ -4184,7 +4184,7 @@
                 <tei:note type="instruction" xml:lang="en">While kindling the lights from left to right:</tei:note>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hanerot_halalu"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:poem:maoz_tzur">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">מָעוֹז צוּר</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">MAOZ TSUR</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:poem:maoz_tzur/1"/>
@@ -4214,13 +4214,13 @@
                   </tei:f>
                 </tei:fs>
               </j:conditional>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:sefirat_haomer">
                 <tei:head>סְפִירַת הָעֹמֶר</tei:head>
                 <tei:head>COUNTING OF THE OMER</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sefirat_haomer/preparation"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sefirat_haomer/blessing"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sefirat_haomer/counting"/>
-                <tei:div>
+                <tei:div sameAs="urn:x-opensiddur:text:prayer:sefirat_haomer/after_counting">
                   <tei:note type="instruction" xml:lang="en">After the counting:</tei:note>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:sefirat_haomer/harachaman"/>
                   <tei:div>
@@ -4264,7 +4264,7 @@
                 </j:all>
               </j:any>
             </j:conditional>
-            <tei:div>
+            <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah">
               <tei:head>הַקָּפוֹת לְשִׂמְחַת תּוֹרָה</tei:head>
               <tei:head>HAKKAFOTH FOR SIMḤATH TORAH</tei:head>
               <tei:note type="instruction" xml:lang="en">Responsively</tei:note>
@@ -4287,44 +4287,44 @@
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/isaiah_2_3"/>
               <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/father"/>
               <tei:note type="instruction" xml:lang="en">For each of the seven Hakkafoth a different group of worshipers is invited.</tei:note>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/1">
                 <tei:head>הקפה 1</tei:head>
                 <tei:head>First Hakkafah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_1a"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_1b"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/2">
                 <tei:head>הקפה 2</tei:head>
                 <tei:head>Second Hakkafah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_2"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/3">
                 <tei:head>הקפה 3</tei:head>
                 <tei:head>Third Hakkafah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_3"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/4">
                 <tei:head>הקפה 4</tei:head>
                 <tei:head>Fourth Hakkafah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_4"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/5">
                 <tei:head>הקפה 5</tei:head>
                 <tei:head>Fifth Hakkafah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_5"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/6">
                 <tei:head>הקפה 6</tei:head>
                 <tei:head>Sixth Hakkafah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_6"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/7">
                 <tei:head>הקפה 7</tei:head>
                 <tei:head>Seventh Hakkafah</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_7a"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:haqqafot_simchat_torah/litany_7b"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:poem:sisu_vesimchu">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">שישו ושמחו</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Sisu Vesimchu</tei:head>
                 <j:transclude type="external" target="urn:x-opensiddur:text:poem:sisu_vesimchu/text"/>
@@ -5274,7 +5274,7 @@
             <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/psalm126"/>
             <j:endConditional target="#occurrence_360_festival_concluding_psalm126"/>
           </tei:div>
-          <tei:div>
+          <tei:div sameAs="urn:x-opensiddur:text:prayer:birkat_hamazon">
             <tei:head>בִּרְכַּת הַמָּזוֹן</tei:head>
             <tei:head>GRACE AFTER MEALS</tei:head>
             <j:conditional xml:id="occurrence_367_festival_concluding_zimmun">
@@ -5285,7 +5285,7 @@
               </tei:fs>
             </j:conditional>
             <tei:note type="description" xml:lang="en">When three men or more have eaten together, the following is used as an introduction to the grace. The addition is included when a minyan is present.</tei:note>
-            <tei:div>
+            <tei:div sameAs="urn:x-opensiddur:text:prayer:birkat_hamazon/zimmun">
               <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">זימון</tei:head>
               <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Zimmun</tei:head>
               <tei:note type="instruction" xml:lang="en">Leader:</tei:note>
@@ -5300,8 +5300,8 @@
             </tei:div>
             <j:endConditional target="#occurrence_367_festival_concluding_zimmun"/>
             <tei:note type="instruction" xml:lang="en">All:</tei:note>
-            <tei:div>
-              <tei:div>
+            <tei:div sameAs="urn:x-opensiddur:text:prayer:birkat_hamazon/core">
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:birkat_hamazon/four_blessings">
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/hazan"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/nodeh"/>
                 <j:conditional xml:id="occurrence_367_occurrence_366_occurrence_362_festival_concluding_grace_chanukah">
@@ -5408,10 +5408,10 @@
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/uveneh_yerushalayim"/>
                 <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/hatov_vehametiv"/>
               </tei:div>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">הרחמן</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Harachaman</tei:head>
-                <tei:div>
+                <tei:div sameAs="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/before_insert">
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yimlokh"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yitbarakh"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yishtabbach"/>
@@ -5445,7 +5445,7 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/all"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/bamarom"/>
                 </tei:div>
-                <tei:div>
+                <tei:div sameAs="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/after_insert">
                   <j:conditional xml:id="occurrence_367_occurrence_366_occurrence_365_occurrence_364_festival_concluding_har_shabbat">
                     <tei:note type="instruction" xml:lang="en">On Sabbath:</tei:note>
                     <tei:fs type="opensiddur:day-of-week">
@@ -5554,7 +5554,7 @@
                 </tei:f>
               </tei:fs>
             </j:conditional>
-            <tei:div>
+            <tei:div sameAs="urn:x-opensiddur:text:prayer:birkat_horim">
               <tei:head xml:lang="he">בִּרְכַּת הוֹרִים</tei:head>
               <tei:head xml:lang="en">PARENTAL BLESSING</tei:head>
               <j:conditional xml:id="occurrence_368_blessing_sons">
@@ -5738,7 +5738,7 @@
                 </tei:f>
               </tei:fs>
             </j:conditional>
-            <tei:div>
+            <tei:div sameAs="urn:x-opensiddur:text:prayer:ushpizin">
               <tei:head>אֻשְׁפִּיזִין</tei:head>
               <tei:head>GUESTS IN THE SUKKAH</tei:head>
               <tei:note type="instruction" xml:lang="en">Upon entering the Sukkah:</tei:note>
@@ -5944,7 +5944,7 @@
               <j:transclude type="external" target="urn:x-opensiddur:text:siddur:bayit/text/psalm126"/>
               <j:endConditional target="#occurrence_374_festival_concluding_psalm126"/>
             </tei:div>
-            <tei:div>
+            <tei:div sameAs="urn:x-opensiddur:text:prayer:birkat_hamazon">
               <tei:head>בִּרְכַּת הַמָּזוֹן</tei:head>
               <tei:head>GRACE AFTER MEALS</tei:head>
               <j:conditional xml:id="occurrence_381_festival_concluding_zimmun">
@@ -5955,7 +5955,7 @@
                 </tei:fs>
               </j:conditional>
               <tei:note type="description" xml:lang="en">When three men or more have eaten together, the following is used as an introduction to the grace. The addition is included when a minyan is present.</tei:note>
-              <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:birkat_hamazon/zimmun">
                 <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">זימון</tei:head>
                 <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Zimmun</tei:head>
                 <tei:note type="instruction" xml:lang="en">Leader:</tei:note>
@@ -5970,8 +5970,8 @@
               </tei:div>
               <j:endConditional target="#occurrence_381_festival_concluding_zimmun"/>
               <tei:note type="instruction" xml:lang="en">All:</tei:note>
-              <tei:div>
-                <tei:div>
+              <tei:div sameAs="urn:x-opensiddur:text:prayer:birkat_hamazon/core">
+                <tei:div sameAs="urn:x-opensiddur:text:prayer:birkat_hamazon/four_blessings">
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/hazan"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/nodeh"/>
                   <j:conditional xml:id="occurrence_381_occurrence_380_occurrence_376_festival_concluding_grace_chanukah">
@@ -6078,10 +6078,10 @@
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/uveneh_yerushalayim"/>
                   <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/hatov_vehametiv"/>
                 </tei:div>
-                <tei:div>
+                <tei:div sameAs="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman">
                   <tei:head xml:lang="he" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">הרחמן</tei:head>
                   <tei:head xml:lang="en" resp="urn:x-opensiddur:contributor:opensiddur.org/efraim-feinstein">Harachaman</tei:head>
-                  <tei:div>
+                  <tei:div sameAs="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/before_insert">
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yimlokh"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yitbarakh"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/yishtabbach"/>
@@ -6115,7 +6115,7 @@
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/all"/>
                     <j:transclude type="external" target="urn:x-opensiddur:text:prayer:birkat_hamazon/bamarom"/>
                   </tei:div>
-                  <tei:div>
+                  <tei:div sameAs="urn:x-opensiddur:text:prayer:birkat_hamazon/harachaman/after_insert">
                     <j:conditional xml:id="occurrence_381_occurrence_380_occurrence_379_occurrence_378_festival_concluding_har_shabbat">
                       <tei:note type="instruction" xml:lang="en">On Sabbath:</tei:note>
                       <tei:fs type="opensiddur:day-of-week">
