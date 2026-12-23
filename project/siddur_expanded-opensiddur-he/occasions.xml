@@ -95,7 +95,7 @@
           <tei:head xml:lang="he">הַדְלָקַת נֵר שֶׁל יוֹם טוֹב</tei:head>
           <tei:head xml:lang="en">LIGHTING THE FESTIVAL LIGHTS</tei:head>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hadlaqat_ner_yom_tov"/>
-          <j:conditional xml:id="occurrence_470_festival_candles_shehecheyanu">
+          <j:conditional xml:id="occurrence_291_festival_candles_shehecheyanu">
             <tei:note type="instruction" xml:lang="en">On the first night add:</tei:note>
             <j:any>
               <j:all>
@@ -159,11 +159,11 @@
             </j:any>
           </j:conditional>
           <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shehecheyanu"/>
-          <j:endConditional target="#occurrence_470_festival_candles_shehecheyanu"/>
+          <j:endConditional target="#occurrence_291_festival_candles_shehecheyanu"/>
         </tei:div>
         <j:endConditional target="#expanded_condition_2609"/>
         <tei:div corresp="urn:x-opensiddur:text:siddur:rosh_hashanah/tashlikh">
-          <j:conditional xml:id="occurrence_474_festival_rh_tashlikh_day">
+          <j:conditional xml:id="occurrence_292_festival_rh_tashlikh_day">
             <j:any>
               <j:all>
                 <tei:fs type="opensiddur:hebrew-date">
@@ -200,27 +200,11 @@
             </j:any>
           </j:conditional>
           <tei:note type="description" xml:lang="en">Performed on the afternoon of the first day of Rosh Hashanah, or on the second, should Sabbath commence the festival. Processions are formed to the banks of a river, where the following is recited:</tei:note>
-          <tei:div sameAs="urn:x-opensiddur:text:prayer:tashlikh">
-            <tei:head>תַּשְׁלִיךְ</tei:head>
-            <tei:head>TASHLIKH</tei:head>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/text/micah"/>
-            <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/text/min_hametzar"/>
-            <tei:div sameAs="urn:x-opensiddur:text:prayer:tashlikh/psalm33">
-              <tei:head>תהלים לג</tei:head>
-              <tei:head>Psalm 33</tei:head>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/text/psalm33"/>
-            </tei:div>
-            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tashlikh/isaiah_11_9"/>
-            <tei:div sameAs="urn:x-opensiddur:text:prayer:tashlikh/psalm130">
-              <tei:head>תהלים קל</tei:head>
-              <tei:head>Psalm 130</tei:head>
-              <j:transclude type="external" target="urn:x-opensiddur:text:siddur:rosh_hashanah/text/psalm130"/>
-            </tei:div>
-          </tei:div>
-          <j:endConditional target="#occurrence_474_festival_rh_tashlikh_day"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:tashlikh"/>
+          <j:endConditional target="#occurrence_292_festival_rh_tashlikh_day"/>
         </tei:div>
         <tei:div corresp="urn:x-opensiddur:text:siddur:yom_kippur/kapparot">
-          <j:conditional xml:id="occurrence_476_festival_rh_kapparot_day">
+          <j:conditional xml:id="occurrence_293_festival_rh_kapparot_day">
             <tei:fs type="opensiddur:hebrew-date">
               <tei:f name="month">
                 <tei:numeric value="7"/>
@@ -231,39 +215,8 @@
             </tei:fs>
           </j:conditional>
           <tei:note type="description" xml:lang="en">Consisting in waving a fowl three times around the head after the recitation of the following paragraph on the day previous to Yom Kippur</tei:note>
-          <tei:div sameAs="urn:x-opensiddur:text:prayer:kapparot">
-            <tei:head>כַּפָּרוֹת</tei:head>
-            <tei:head>KAPPAROTH</tei:head>
-            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kapparot/verses"/>
-            <j:conditional xml:id="occurrence_476_occurrence_475_festival_rh_fowl">
-              <j:any>
-                <tei:fs type="opensiddur:practice">
-                  <tei:f name="kapparot-object">
-                    <tei:symbol value="rooster"/>
-                  </tei:f>
-                </tei:fs>
-                <tei:fs type="opensiddur:practice">
-                  <tei:f name="kapparot-object">
-                    <tei:symbol value="hen"/>
-                  </tei:f>
-                </tei:fs>
-              </j:any>
-            </j:conditional>
-            <tei:note type="description" xml:lang="en">Waving a fowl over the heads:</tei:note>
-            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kapparot/fowl"/>
-            <j:endConditional target="#occurrence_476_occurrence_475_festival_rh_fowl"/>
-            <j:conditional xml:id="occurrence_476_occurrence_475_festival_rh_money">
-              <tei:note type="instruction" xml:lang="en">When money is used in the Kapparoth ceremony:</tei:note>
-              <tei:fs type="opensiddur:practice">
-                <tei:f name="kapparot-object">
-                  <tei:symbol value="money"/>
-                </tei:f>
-              </tei:fs>
-            </j:conditional>
-            <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kapparot/money"/>
-            <j:endConditional target="#occurrence_476_occurrence_475_festival_rh_money"/>
-          </tei:div>
-          <j:endConditional target="#occurrence_476_festival_rh_kapparot_day"/>
+          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:kapparot"/>
+          <j:endConditional target="#occurrence_293_festival_rh_kapparot_day"/>
         </tei:div>
         <j:conditional xml:id="expanded_condition_2610">
           <j:all>
@@ -293,12 +246,7 @@
             </j:any>
           </j:all>
         </j:conditional>
-        <tei:div sameAs="urn:x-opensiddur:text:prayer:hadlaqat_ner_yom_kippur">
-          <tei:head>הַדְלָקַת נֵר שֶׁל יוֹם הַכִּפּוּרִים</tei:head>
-          <tei:head>BLESSING OVER THE YOM KIPPUR LIGHTS</tei:head>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hadlaqat_ner_yom_kippur/blessing"/>
-          <j:transclude type="external" target="urn:x-opensiddur:text:prayer:shehecheyanu"/>
-        </tei:div>
+        <j:transclude type="external" target="urn:x-opensiddur:text:prayer:hadlaqat_ner_yom_kippur"/>
         <j:endConditional target="#expanded_condition_2610"/>
         <j:conditional xml:id="expanded_condition_2611">
           <tei:fs type="opensiddur:hebrew-date">
